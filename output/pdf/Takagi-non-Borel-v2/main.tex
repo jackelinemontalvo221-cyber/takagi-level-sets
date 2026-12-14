@@ -1,0 +1,1315 @@
+% Research draft. Compile twice with pdfLaTeX. No external figures or bibliography files.
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[english]{babel}
+\usepackage{amsmath,amsthm}
+\usepackage{newtxtext,newtxmath}
+\usepackage[final]{microtype}
+\usepackage[margin=29mm,top=28mm,bottom=28mm,headheight=15pt,headsep=15pt]{geometry}
+\usepackage{booktabs,array,enumitem,mathtools}
+\usepackage{xcolor,fancyhdr,needspace}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning}
+\definecolor{ink}{HTML}{143E50}
+\definecolor{link}{HTML}{0A5D72}
+\usepackage[colorlinks,linkcolor=link,citecolor=link,urlcolor=link,
+ pdftitle={The descriptive complexity of Takagi level sets},
+ pdfsubject={Research draft in real analysis and descriptive set theory},
+ pdfdisplaydoctitle=true,bookmarksnumbered=true]{hyperref}
+\usepackage{bookmark}
+
+\setlength{\parindent}{1.32em}
+\setlist{leftmargin=*,itemsep=2pt,topsep=4pt}
+\setlength{\emergencystretch}{1.25em}
+\linespread{1.035}
+\raggedbottom
+\clubpenalty=10000
+\widowpenalty=10000
+\displaywidowpenalty=10000
+\allowdisplaybreaks[1]
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\footnotesize\scshape The descriptive complexity of Takagi level sets}
+\fancyhead[R]{\small\thepage}
+\renewcommand{\headrulewidth}{.3pt}
+\fancypagestyle{first}{\fancyhf{}\renewcommand{\headrulewidth}{0pt}\fancyfoot[C]{\small\thepage}}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{prop}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{cor}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{example}[theorem]{Example}
+\newtheorem{remark}[theorem]{Remark}
+\numberwithin{equation}{section}
+\DeclareMathOperator{\dist}{dist}
+\DeclareMathOperator{\lcm}{lcm}
+\DeclareMathOperator{\ord}{ord}
+\DeclareMathOperator{\rk}{rk}
+\newcommand{\N}{\mathbb N}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\R}{\mathbb R}
+\newcommand{\Tr}{\mathsf{Tr}}
+\newcommand{\IF}{\mathsf{IF}}
+\newcommand{\WF}{\mathsf{WF}}
+\newcommand{\tree}{\mathcal T}
+\newcommand{\csp}{2^{\N}}
+\newcommand{\usp}{\N^{\N}}
+\newcommand{\SA}{\boldsymbol{\Sigma}^{1}_{1}}
+\newcommand{\PA}{\boldsymbol{\Pi}^{1}_{1}}
+\newcommand{\Cinf}{C_{\infty}}
+\newcommand{\w}[1]{\mathtt{#1}}
+\newcommand{\rest}{\mathbin{\upharpoonright}}
+\newcommand{\val}[1]{[#1]_4}
+\newcommand{\pair}[1]{\mathcal P(#1)}
+\newcommand{\leadin}[1]{\par\smallskip\noindent\textbf{#1.}\enspace}
+\newcommand{\paperdoi}[2]{\href{https://doi.org/#1}{#2}}
+\newcommand{\arx}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+\begin{document}
+\thispagestyle{first}
+\begin{center}
+{\small\scshape Research draft 2\quad$\cdot$\quad 13 December 2026\par}
+\vspace{11pt}
+{\LARGE\bfseries The descriptive complexity of Takagi level sets\par}
+% Add an author line and affiliation only after the authors approve them.
+\end{center}
+\vspace{3pt}
+\begin{abstract}
+\noindent
+For the classical Takagi function, we prove that the set of heights with an
+uncountable level set is complete analytic and that the set of heights with a
+countably infinite level set is complete coanalytic. This answers a question
+raised by Allaart in his correction to an earlier paper on level sets.
+We construct a continuous map from rooted trees on the natural numbers to
+heights. The successive times at which a binary prefix of a point in the level
+set has equally many zeros and ones recover the given tree. Every countable ordinal occurs as a return-time rank. Both completeness
+results persist on a compact set of irrational heights of Hausdorff dimension zero. The main step is
+a finite base-four word that creates one prescribed child while preserving all
+other active vertices and accounting for every possible horizontal prefix.
+\end{abstract}
+
+\section{Introduction and results}\label{sec:intro}
+Let $\phi(t)=\dist(t,\Z)$ and let
+\[
+ T(x)=\sum_{j=0}^{\infty}2^{-j}\phi(2^jx),\qquad
+ L(y)=\{x\in[0,1]:T(x)=y\}.
+\]
+The series converges uniformly. The inequality
+$\phi(t)+\tfrac12\phi(2t)\le\tfrac12$ gives $T\le 2/3$ by grouping successive
+pairs of terms. Equality holds at $1/3$, so the range is $Y=[0,2/3]$.
+We distinguish three subsets of the \emph{range},
+\[
+ I=\{y\in Y:|L(y)|\ge\aleph_0\},\qquad
+ U=\{y\in Y:|L(y)|>\aleph_0\},\qquad
+ \Cinf=I\setminus U .
+\]
+Thus $y\in\Cinf$ exactly when $|L(y)|=\aleph_0$.
+
+For each positive integer $k$, the condition $|L(y)|\ge k$ is $F_\sigma$.
+Indeed, requiring $k$ preimages with pairwise distances at least $1/n$ gives
+a compact condition, and we can take the union over $n\ge1$.
+Consequently $I$ is Borel. The difficulty is to separate the two kinds of
+infinite level sets inside $I$.
+
+Allaart's original analysis \cite[Lemma 4.3, Theorem 4.6 and Corollary 4.7]{A12}
+gave a low Borel classification of the two sets. In his correction
+\cite[p.~4 of the preprint]{A14}, he identified a gap and asked whether
+either set is Borel. The correction proves that $U$ is residual in $Y$.
+This category statement is compatible with the following result.
+
+\begin{theorem}\label{thm:main}
+For the classical Takagi function, $U$ is $\SA$-complete and
+$\Cinf$ is $\PA$-complete under continuous reductions.
+In particular, neither set is Borel.
+\end{theorem}
+
+Here $\N=\{0,1,\ldots\}$. An analytic set in a Polish space $X$ is a projection
+of a closed subset of $X\times\usp$. A coanalytic set is the complement of an
+analytic set. Completeness means membership in the given class together with
+continuous reducibility of every set in that class in Baire space $\usp$ to
+the set in question. Our proof gives the same reductions from Cantor space.
+
+\subsection{A tree carried by one level set}
+For a binary expansion $x=0.\varepsilon_1\varepsilon_2\ldots$ put
+\[
+ \delta_n(x)=\sum_{j=1}^n(1-2\varepsilon_j).
+\]
+We call $n\ge1$ a \emph{return} if $\delta_n(x)=0$. At a dyadic point we
+allow either expansion in $[0,1]$, using a single expansion throughout any
+one list. We use two trees, each with the empty list as root.
+\begin{itemize}
+\item $\mathcal R_0(y)$ consists of lists of the first $k$ returns of a
+point of $L(y)$, for all finite $k$. A list need not include all later returns.
+\item $\mathcal R(y)$ also allows the omission of intermediate returns.
+Every list must still be witnessed by one point and one expansion.
+\end{itemize}
+The order is extension of lists. On a well-founded tree define
+$\rk(s)=\sup\{\rk(t)+1:t\text{ is a child of }s\}$, with $\sup\varnothing=0$.
+The rank of the tree is the rank of its root. We write $r(y)=\rk\mathcal R(y)$
+when this is defined. This rank records balance times in binary expansions.
+It is distinct in definition from the Cantor--Bendixson rank of a closed set.
+
+Write $\Tr$ for the space of prefix-closed subsets of $\N^{<\N}$ containing
+the empty string. It is a closed subspace of $2^{\N^{<\N}}$ with the product
+topology. A tree is ill-founded if it has an infinite branch.
+Let $\IF$ be the ill-founded trees in $\Tr$ and $\WF=\Tr\setminus\IF$.
+
+\begin{theorem}[Realization of rooted trees]\label{thm:real}
+There is a continuous map $y\colon\Tr\to(1/4,1/2)$ with the following
+properties for every $\tree\in\Tr$.
+\begin{enumerate}[label=\textup{(\roman*)}]
+\item The tree $\mathcal R_0(y(\tree))$ is isomorphic to $\tree$.
+\item If $\tree$ is well founded, then
+\begin{equation}\label{eq:sum}
+ r(y(\tree))=\rk(\tree),\qquad
+ |L(y(\tree))|=\sum_{s\in\tree}2^{|s|+1}.
+\end{equation}
+If $\tree$ has an infinite branch, $|L(y(\tree))|=2^{\aleph_0}$.
+\item If $\tree$ has infinitely many nodes, $y(\tree)$ is irrational.
+\end{enumerate}
+\end{theorem}
+
+\begin{cor}\label{cor:ord}
+Every countable ordinal occurs as $r(y)$.
+For every nonzero countable ordinal one can take $y$ irrational
+and $L(y)$ countably infinite.
+\end{cor}
+\begin{proof}
+Label a well-order of type $\alpha$ by distinct natural numbers and take
+the tree of finite strictly decreasing sequences. By transfinite induction
+the rank of a nonempty node is the order type of the initial segment below
+its last element. The root has rank $\alpha$. If $0<\alpha<\omega$, add
+infinitely many new leaves to the root, using unused labels. This preserves
+the rank and makes the tree infinite. Apply Theorem~\ref{thm:real}.
+\end{proof}
+
+\subsection{Background and strategy}
+The distinction between finite, countably infinite and uncountable level
+sets is discussed in \cite[Problem 6.1]{AK} and \cite{LM}.
+For example, $L(1/2)$ is countably infinite \cite[Theorem 7.1]{LM}.
+Z.~He \cite[Theorem 2]{He} gives the height $22/315$ using integer states
+for a tilted Takagi function. Jiang \cite[Lemma 6]{Jiang} treats the
+Borel property of finite multiplicity classes. Our reductions use the
+whole interval of heights. They do not decide the cardinality problem
+for arbitrary rational input.
+
+For general continuous functions, the analytic upper bound for the set
+of values assumed uncountably often is classical \cite{MS}. There are
+also fixed dictionaries of finite words whose infinite concatenations
+form a complete analytic set \cite{Finkel,Lecomte}. Here the available
+words are constrained by the specific recursion of $T$. We return to the
+dictionary interpretation in Section~\ref{sec:dictionary}.
+
+The obstruction to coding a tree is that every preimage reads the
+\emph{same} height digits. To add a child at just one vertex, we must
+distinguish its prefixes from all the other prefixes, create a return
+at a common time, and leave the parent available for future children.
+We state the finite operation that does this in Section~\ref{sec:tree} and
+derive both theorems from it. Sections~\ref{sec:select}--\ref{sec:finish}
+construct the operation. The appendix gives a finite verification of
+the short transitions used in the construction.
+
+\section{From one finite operation to arbitrary trees}\label{sec:tree}
+
+\subsection{Reading a height}
+Let $F_e(t)=T(t)+et$ for $e\in\Z$ and $0\le t\le1$.
+If a binary interval has address $X$ written in $n$ bits, put
+\[
+ S_n(X)=\sum_{j=1}^n\min\{X\bmod 2^j,(-X)\bmod 2^j\}.
+\]
+Write $s_2(X)$ for the number of ones in the address. The first $n$ summands of
+$T$ are affine on the interval, with total slope $n-2s_2(X)$.
+Their scaled value at its left endpoint is $S_n(X)$, and the remaining
+tail is a scaled copy of $T$. Hence
+\begin{equation}\label{eq:cell}
+ 2^n F_e((X+t)/2^n)=eX+S_n(X)+F_{e+n-2s_2(X)}(t).
+\end{equation}
+
+A \emph{state} $(e,k)$ represents the equation $F_e(t)=k+\theta$, where $k$
+is an integer and $\theta\in(0,1)$ is the unread part of the height.
+In all digit operations we assume a non-dyadic height tail.
+Start with $(0,0)$. On reading a vertical bit $z$ and choosing a horizontal
+bit $b$, the new state is
+\begin{equation}\label{eq:bit}
+ f=e+1-2b,\qquad k'=2k+z-(e+1)b .
+\end{equation}
+This is \eqref{eq:cell} for $n=1$. A return occurs exactly when $f=0$.
+Since $F_{-e}(t)=F_e(1-t)-e$, we may replace $(f,k')$ by
+$(|f|,k'-\min(0,f))$. This reflects the remaining horizontal digits
+if $f<0$. More explicitly, the complementary horizontal bit from
+$(-e,k-e)$ gives $(-f,k'-f)$ by \eqref{eq:bit}. Both successors
+normalize to the same state, including when $f=0$. This bijection
+preserves every return time. At each step retain the identity and
+return list of every prefix, even if two states coincide. Thus a word
+acts on a multiset by acting on each copy separately.
+
+After normalization, $0\le k\le e$ is necessary by $0\le T\le2/3$.
+We call $(e,k)$ \emph{interior} if $0\le k<e$. Every interior state admits
+a solution for \emph{every} remaining tail in $(0,1)$, since $F_e$ takes
+the endpoint values $0,e$. In contrast, a candidate $(e,e)$ depends on
+the actual tail. We retain it until it can be excluded.
+
+From now on a vertical word is written in base four. Each digit is
+read as two binary bits, most significant first. Horizontal pairs are
+written in binary unless otherwise specified. A transition from a state
+through a word lists all remaining horizontal prefixes, with their
+multiplicities. For a word ending only in interior states this list is
+exact, independently of the unread non-dyadic tail.
+
+\subsection{The operation}
+For $i\ge3$ define
+\[
+ d_i=4^i,\qquad K_i=(d_i+2)/3,\qquad D_i=(d_i,K_i).
+\]
+The states $D_i$ will label the vertices already created. The sum in
+\eqref{eq:split} below denotes a multiset of outputs from a single input
+prefix.
+
+\begin{prop}[Selective branching]\label{prop:operation}
+There is an increasing sequence $\mathcal M=(m_j)_{j\ge1}$ of integers
+at least $3$ with the following properties.
+\begin{enumerate}[label=\textup{(\alph*)}]
+\item An initial word beginning with $\w1$ sends $(0,0)$ to two copies
+of $D_{m_1}$ with no return.
+\item For any nonempty finite $J\subset\mathcal M$, the word
+$\w1\w0^{\max J}$ fixes every $D_i$, $i\in J$, with one continuation
+and no return.
+\item For any nonempty finite $J\subset\mathcal M$, given $m\in J$
+and $N_1,N_2\in\mathcal M$ with
+$\max J<N_1<N_2$, a single word acts simultaneously by
+\begin{equation}\label{eq:split}
+ D_m\longmapsto D_{N_1}+2D_{N_2},\qquad
+ D_i\longmapsto D_i\quad (i\in J\setminus\{m\}).
+\end{equation}
+Each copy at $D_{N_2}$ makes exactly one return, at the same position
+in the word. No other path returns. The word begins with
+$\w3\w1^\ell\w2$ for some $\ell\ge2\max J$.
+\end{enumerate}
+All lists are exhaustive. Each word contains both binary digits.
+\end{prop}
+
+We first use the proposition as a finite statement. Its proof, including
+the exclusion of other paths, ends in Section~\ref{sec:finish}.
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[x=1cm,y=1cm,>=Stealth,
+ st/.style={font=\small,inner sep=3pt},
+ note/.style={font=\footnotesize,fill=white,inner sep=2pt}]
+\node[st] (p) at (0,1.15) {$D_m$};
+\node[st] (other) at (0,-.62) {$D_i$};
+\node[st] (keep) at (6.15,1.15) {$D_{N_1}$};
+\node[st] (new) at (6.15,.27) {$2D_{N_2}$};
+\node[st] (fixed) at (6.15,-.62) {$D_i$};
+\draw[->,semithick] (p) -- node[note,above] {no return} (keep);
+\draw[->,semithick,link] (p.south east) .. controls (1,.26) and (1.6,.27) .. (new.west);
+\node[note,text=link] at (3.3,.27) {one return at $\tau$};
+\draw[->,semithick] (other) -- node[note,above] {no return} (fixed);
+\node[st,anchor=west] at (6.8,1.15) {parent};
+\node[st,anchor=west,text=link] at (6.8,.27) {new child};
+\node[st,anchor=west] at (6.8,-.62) {other vertex};
+\end{tikzpicture}
+\caption{One height word acts on every current prefix. The two copies
+at the child give one new return time and two distinct prefixes.}
+\label{fig:operation}
+\end{figure}
+
+\subsection{The infinite construction}
+\begin{proof}[Proof of Theorem~\ref{thm:real} assuming Proposition~\ref{prop:operation}]
+Choose the index sequence and the words once and for all. Enumerate all
+nonempty finite strings $s$ of natural numbers by increasing
+$|s|+\sum_j s_j$, breaking ties lexicographically. Each weight occurs
+only finitely often, and every proper prefix occurs earlier.
+
+Start the height with the initial word and assign $m_1$ to the root.
+At each step let $J$ be the set of assigned indices. If the current
+string $s$ is absent from $\tree$, append the word in part (b).
+If $s\in\tree$, its parent already has an index $m$. Apply part (c)
+with the next two unused indices. Assign $N_1$ to the parent and $N_2$
+to $s$, retiring $m$ permanently. Each vertex keeps its index until the
+next time one of its own children is created.
+
+Let $y(\tree)$ be the value of the resulting infinite base-four fraction.
+Its first digit is $\w1$. Each appended word contains both binary digits,
+so every tail is non-dyadic and $1/4<y(\tree)<1/2$. The first $n$
+membership tests determine at least the first $n$ digits, giving a
+variation of at most $4^{-n}$ among trees agreeing on these tests.
+This proves continuity even though there is no uniform upper bound on
+the lengths of the words.
+
+\leadin{The invariant}
+Write $\tau_s$ for the absolute binary time of the return when $s$ is
+created. Distinct nonroot vertices have distinct times. At every word
+boundary, the vertex $s$ is represented by exactly $2^{|s|+1}$ horizontal
+prefixes. Their entire list of returns is
+\[
+ H(s)=(\tau_{s\rest 1},\ldots,\tau_{s\rest |s|}),\qquad
+ H(\varnothing)=().
+\]
+Here $s\rest j$ is the prefix of length $j$. This holds initially by
+part (a). When a child is created, each prefix of the parent has one
+extension staying at the parent and two extensions reaching the child,
+both with the same new return. All other prefixes extend uniquely
+without a return. This proves the invariant by induction and exhausts
+all prefixes that can occur in a solution.
+
+\leadin{Passage to points}
+Every listed prefix is extendible for the actual tail since its terminal
+state is interior. The closed binary intervals of any infinite compatible
+path meet $L(y(\tree))$ in nested nonempty compact sets of diameters
+tending to zero. This gives exactly one point. Distinct paths cannot
+represent the same point, since $T$ is dyadic at dyadic abscissae.
+Conversely, every point in the level set passes every finite test.
+
+From each listed prefix at the end of a complete operation, including
+initialization, there is a unique continuation with no further returns.
+At every later step take the unique extension staying at that vertex.
+Thus every $H(s)$ occurs, and the next return, if there is one, goes
+to a direct child of $s$. This identifies $\mathcal R_0(y(\tree))$ with
+$\tree$. If $\tree$ is well founded, every solution has a last return
+or none at all. Grouping solutions at the operation that made the last
+return, with the initial pair used for the root, gives \eqref{eq:sum}
+for the cardinality. If there is an infinite branch, follow its prescribed
+children, waiting at each vertex until the next child is created. At each
+such step one can independently choose one of two copies. These choices
+give continuum many distinct points.
+
+\leadin{Rank and irrationality}
+When $\tree$ is well founded, label each nonempty list in $\mathcal R$
+by the rank of the unique vertex determined by its last time. Give the
+empty list the rank of the root. Any one-term extension leads to a strict
+descendant, even if intermediate returns were omitted. These labels
+decrease strictly, so $\mathcal R$ is well founded and its rank is at
+most the label at the root, by well-founded induction. The subtree
+$\mathcal R_0$ gives the reverse inequality.
+
+An infinite tree requires infinitely many words of type (c). The largest
+active index increases at each such word. The resulting expansion
+contains infinitely many $\w3$'s and arbitrarily long runs of $\w1$'s.
+An eventually periodic expansion cannot have both properties. This proves
+irrationality.
+\end{proof}
+
+\begin{example}\label{ex:square}
+Use the lexicographic order on $\N^2$, with the first coordinate primary,
+and encode $(a,b)$ by
+$\pi(a,b)=(a+b)(a+b+1)/2+b$. For the tree of finite strictly descending
+sequences, the rank at a node ending in $(a,b)$ is $\omega a+b$.
+At $(a,0)$ with $a>0$ one takes the supremum over $(a-1,j)$, $j\in\N$.
+The root has rank $\omega^2$. This gives an irrational height $y_*$ with
+$|L(y_*)|=\aleph_0$ and $r(y_*)=\omega^2$. The explicit choices below
+specify the digits of such a height.
+\end{example}
+
+\subsection{The continuous reductions}
+\begin{proof}[Proof of Theorem~\ref{thm:main} from Theorem~\ref{thm:real}]
+The relation $\{(y,x)\in Y\times[0,1]:T(x)=y\}$ is closed. The
+Mazurkiewicz--Sierpi\'nski theorem on uncountable sections
+\cite[Theorem 1.16]{CLM} implies that $U$ is analytic. Since $I$ is
+Borel, $\Cinf=I\setminus U$ is coanalytic.
+
+For $\tree\in\Tr$ put
+\[
+ P(\tree)=\{\varnothing\}\cup\{(0)^\frown s:s\in\tree\}
+              \cup\{(j):j\ge1\}.
+\]
+This is continuous in the tree coordinates. It preserves the existence
+of a branch and always gives a tree with infinitely many vertices.
+The extra leaves are needed here because the tree consisting of the
+root alone gives just two preimages. With $g=y\circ P$ we obtain
+\begin{equation}\label{eq:reduction}
+ g^{-1}(U)=\IF,\qquad g^{-1}(\Cinf)=\WF .
+\end{equation}
+
+For completeness, let $B$ be the projection of a closed set
+$F\subseteq\usp\times\usp$. For $x\in\usp$ put a nonempty string $s$
+of length $n$ into $\tree_x$ if the product of the cylinders determined
+by $x\rest n$ and $s$ meets $F$. Include the empty root unconditionally.
+Each membership test is locally constant in $x$. A branch $b$ gives
+$(x,b)\in F$ by closedness, and any witness in $F$ gives a branch.
+Hence $x\in B$ exactly when $\tree_x\in\IF$. This also works with
+$\csp$ in the first coordinate. Composing with \eqref{eq:reduction}
+proves the two completeness assertions.
+
+Recall that closed projections are closed under countable unions
+and intersections, by tagging a witness or coding a sequence of witnesses.
+Hence the sets that are closed projections and whose complements are
+also closed projections form a $\sigma$-algebra containing the open sets.
+
+To see non-Borelness directly, code arbitrary sets of equal-length
+nonempty pairs of natural-number strings by $c\in\usp$, using positive
+entries for membership in a fixed enumeration. Put $(c,x)\in\mathcal A$
+when some $b\in\usp$ satisfies all the tests
+$(x\rest n,b\rest n)\in c$, $n\ge1$, where membership refers to the code.
+The relation before projection is closed. The cylinder argument just
+given shows that every analytic subset of $\usp$ is a section
+$\mathcal A_c$. If $\IF$ were Borel, the same tree construction applied
+to these joint tests would make $\mathcal A$ Borel. Then
+$\{x:(x,x)\notin\mathcal A\}$ would be Borel and hence analytic, so
+would equal $\mathcal A_c$ for some $c$. Substitution of $c$ is a
+contradiction. Now use \eqref{eq:reduction}.
+\end{proof}
+
+\section{Making a return at a chosen vertex}\label{sec:select}
+
+We now construct the words of Proposition~\ref{prop:operation}. The construction
+first separates one state from the others by congruences. It then makes
+a single return on two of the three new prefixes. A further common word
+is needed to put all prefixes back into states of the form $D_i$.
+
+\subsection{Rules for keeping all branches}
+If the normalized input is $(d,k)$, a base-four height digit $c$ gives
+the following states before reflection, by two applications of \eqref{eq:bit}.
+\begin{equation}\label{eq:pairs}
+\begin{array}{c|c@{\qquad}c|c}
+\text{horizontal}&\text{state}&\text{horizontal}&\text{state}\\ \hline
+\w{00}&(d+2,4k+c)&\w{01}&(d,4k+c-d-2)\\
+\w{10}&(d,4k+c-2d-2)&\w{11}&(d-2,4k+c-3d-2)
+\end{array}
+\end{equation}
+The decisions inside a pair matter. The next observation will let us
+check long words without enumerating their prefixes.
+
+\begin{lemma}\label{lem:mainpath}
+At an interior state $(d,k)$ and vertical bit $z$, exactly one horizontal
+bit gives an interior successor. It is $0$ if $2k+z\le d$ and $1$ otherwise.
+There is a second candidate precisely when $2k+z=d+1$.
+In that case the interior successor is $(d-1,0)$ and the other candidate
+is $(d+1,d+1)$.
+\end{lemma}
+\begin{proof}
+In \eqref{eq:bit} the integer before subtracting $(d+1)b$ lies between
+$0$ and $2d-1$. For $b=0$ it must be at most $d+1$, and for $b=1$
+it must be at least $d+1$. At the common boundary $d\ge2$.
+\end{proof}
+
+Call the path of interior successors the main path. A prescribed
+horizontal word with positive slopes throughout and interior terminal
+state must follow this path. Indeed, backwards substitution in
+\eqref{eq:bit} takes the open range between the two endpoint values of
+the child into either $(0,(d+1)/2)$ or $((d+1)/2,d)$ for the parent.
+Thus to detect possible extra paths it suffices to check when the
+integer immediately after a horizontal $1$ is zero.
+
+For $e>1$ the candidate $(e,e)$ can read a binary $0$ only by going to
+$(e-1,e-1)$. At $e=1$ the same bit gives $(0,0)$ or $(2,2)$.
+No $(e,e)$ with $e\ge1$ can read a binary $1$. All three assertions
+follow by inserting $k=e$ in \eqref{eq:bit}. In particular a $1$
+preceded by fewer than $e$ zeros eliminates the candidate.
+
+\subsection{Storing and restoring the other indices}
+Fix $i\ge3$ and abbreviate $d=d_i$, $K=K_i$. We say an integer $x$ is
+an offset at index $i$ if it has $i$ base-four digits, allowing leading
+zeros, all in $\{\w0,\w1\}$. A word acts \emph{uniquely} if it leaves
+just one prefix and this prefix has no return.
+
+\begin{lemma}[Shift and cycle]\label{lem:shift}
+The following transitions are unique.
+\begin{enumerate}[label=\textup{(\alph*)}]
+\item For $c=0,1$ the state $(d,K+x)$ goes to
+$(d,K+((4x+c)\bmod d))$ on digit $c$.
+\item Let $B_i=(d,K-1)$ and let $C_j^{(i)}$ be its state after $\w1^j$.
+These states are periodic with period $2i$. For $0\le j<i$ they are
+\begin{equation}\label{eq:cycle}
+ C_j^{(i)}=\left(d,\frac{d+1-2\cdot4^j}{3}\right),\qquad
+ C_{i+j}^{(i)}=\left(d+2,\frac{2d+5+2\cdot4^j}{3}\right).
+\end{equation}
+From $C_{2i-1}^{(i)}$ the digit $\w2$ gives $D_i$.
+\item If $x$ ends in $\w0$ and $a\ge i-1$, then
+$\w3\w1^a$ sends $(d,K+x)$ to $C_a^{(i)}$.
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+For (a), use $\w{01}$ when the leading offset digit is $\w0$ and
+$\w{10}$ when it is $\w1$. Equation \eqref{eq:pairs} gives the stated
+shift. The output integer lies between $K$ and $K+(d-1)/3<d$.
+Before $\w{10}$ it is at least $K+d/4>d/2$, so the first bit cannot
+create another path. For $\w{01}$ use positivity of the output integer.
+In particular $\w1\w0^{\max J}$ restores every $D_i$ for $i\in J$.
+
+For (b), substituting into \eqref{eq:pairs} gives the successive horizontal
+pairs $(\w{01})^{i-1}\w{00}(\w{10})^{i-1}\w{11}$.
+All pair endpoints have positive integers strictly below their slopes.
+A pair starting in $1$ starts at an even slope with vertical first bit
+$0$, excluding equality in Lemma~\ref{lem:mainpath}. Changing the last
+digit to $\w2$ increases the integer after the first bit and the final
+integer by one, giving $D_i$.
+
+For (c), after the first $j$ digits of $\w3\w1^{i-2}$,
+$1\le j\le i-1$, the slope is $d$ and the integer is
+\begin{equation}\label{eq:offset}
+ k_j=\frac{d+1+10\cdot4^{j-1}}3+(4^jx\bmod d).
+\end{equation}
+To obtain this formula use $\w{01}$ or $\w{10}$ according to the
+successive digits shifted out of $x$. The second choice subtracts
+exactly $d$ more than the first. At $j=1$ the constant part is
+$4K+3-d-2=(d+11)/3$. Each following digit replaces the constant
+part $b$ by $4b-d-1$, proving \eqref{eq:offset}. For $j\le i-2$ the
+two summands are bounded by $(d+1+10d/64)/3$ and $d/3$, whose sum
+is less than $d$. At $j=i-1$ the offset vanishes and
+\[
+ k_{i-1}=(13d+8)/24>d/2,\qquad 4k_{i-1}+1-2d-2=(d+2)/6 .
+\]
+Thus the next $\w1$ uses $\w{10}$ to reach $C_{i-1}^{(i)}$.
+Every earlier $\w{10}$ starts with integer greater than $d/2$ because
+the digit being removed contributes $d/4$ and the constant part exceeds
+$d/3$. Every $\w{01}$ ends with a positive integer.
+This excludes all extra paths. Part (b) finishes the proof.
+\end{proof}
+
+\subsection{Selecting one index}
+We will construct a sequence of indices in which each has an odd prime
+divisor absent from the others. This property is used only to make the
+following congruences possible. Put $A=(2,1)$.
+
+\begin{lemma}\label{lem:activation}
+Suppose $J$ is a nonempty finite set of indices at least $3$ and
+$m\in J$ has an odd prime divisor dividing no other member of $J$.
+Put $d=4^m$. A word starting with $\w3$ sends
+\[
+ D_m\longmapsto (2d+4,1)+2A .
+\]
+The two paths to $A$ have one common return time and the other has none.
+Each $D_i$ with $i\in J\setminus\{m\}$ ends uniquely at its own
+slope with an offset.
+\end{lemma}
+\begin{proof}
+Set $P_0=\lcm(J\setminus\{m\})$ with empty least common multiple 1,
+$g=\gcd(m,P_0)$ and $t=2g$. The odd prime hypothesis gives $m/g\ge3$,
+so $2\le t<m$. Choose the least $\ell\ge 2\max J$ satisfying
+\[
+ \ell+1\equiv0\pmod{2P_0},\qquad
+ \ell+1\equiv-t\pmod{2m}.
+\]
+Writing $\ell+1=2P_0q$ reduces the second congruence to
+$(P_0/g)q\equiv-1\pmod{m/g}$, whose coefficient is invertible.
+Use the word
+\begin{equation}\label{eq:act}
+ \underbrace{\w3\,\w1^\ell\,\w2}_{\text{selection}}\;
+ \underbrace{\w1^{m+t}\,\w0^m}_{\text{creation of a second candidate}}\;
+ \underbrace{\w0^{d/2+1}\,\w1}_{\text{return}} .
+\end{equation}
+For $i\in J\setminus\{m\}$ the first part goes via $C_{2i-1}^{(i)}$ back
+to $D_i$ by Lemma~\ref{lem:shift}. All subsequent digits are $\w0,\w1$,
+so part (a) of that lemma applies.
+
+For the chosen index suppress the superscript on $C_j$. Immediately
+before the digit $\w2$ the state is $C_{2m-t-1}$. Use the horizontal
+pairs of the cycle as though that digit were $\w1$. After $\w2$ and
+$j$ further ones, $0\le j<m$, the integer exceeds that of
+$C_{2m-t+j}$ by $4^j$ at the same slope. This follows since the
+initial excess is one and each unchanged pair multiplies it by four.
+For the next digit the cycle prescribes $\w{01}$ at $C_{m-t-1}$.
+Use $\w{10}$ instead. This subtracts an additional $d$, so the excess
+becomes $4^m-d=0$. The result is $C_{m-t}$. The remaining $t$ ones
+give $C_m$.
+
+This prescribed path has positive slopes and ends in the interior.
+Before the changed pair the integer is
+\[
+ (d+1-2\cdot 4^{m-t-1})/3+d/4>d/2,
+\]
+since $4^{m-t-1}\le d/64$. Elsewhere the integers immediately after
+horizontal ones are at least the corresponding positive integers of
+the cycle. Thus no second path has yet appeared.
+
+In the run $\w0^m$ from $C_m$, the first $m-1$ pairs are $\w{10}$.
+After $j$ such pairs the integer is $(2d+6+4^j)/3$, ending at
+$3d/4+2$. The last pair $\w{11}$ gives $(d,0)$. Its last bit is the
+only equality in Lemma~\ref{lem:mainpath}, giving also $(d+2,d+2)$.
+Indeed every first bit is read at even slope against vertical $0$.
+
+The remaining word starts with $d+2$ binary zeros followed by $(01)_2$.
+The main path uses only horizontal zeros and ends at $(2d+4,1)$.
+The other candidate descends to $(1,1)$ in $d+1$ zeros. One more zero
+gives either $(0,0)$ or $(2,2)$. The latter cannot read $(01)_2$.
+From $(0,0)$ the pairs $\w{00},\w{11}$ both give $A$ after normalization,
+and the other two pairs are excluded. This proves the claimed count
+and places the return exactly two bits before the end of \eqref{eq:act}.
+\end{proof}
+
+\section{Preparing both outputs with the same word}\label{sec:prepare}
+
+The two copies of $A$ in Lemma~\ref{lem:activation} must be processed at the
+same time as the state $(2d+4,1)$. We now choose $m$ so that a single
+word over $\{\w0,\w1\}$ puts the latter near slope $2d$ with integer zero
+and the former on a cycle of length four. Throughout this step all other
+indices obey Lemma~\ref{lem:shift}(a).
+
+\subsection{The index sequence}
+For $s\in 27+20\N$ put
+\begin{equation}\label{eq:parameters}
+\begin{gathered}
+ p=\val{\w{1001110}}=4180,\qquad C=3p+1=12541,\\
+ M=C4^s,\qquad a=M-2,\qquad P=4^a,\qquad m=m(s)=P-M .
+\end{gathered}
+\end{equation}
+Here $\val{w}$ is the integer value of a base-four word.
+We write $\nu_2$ for the exponent of $2$ in a positive integer.
+
+\begin{lemma}\label{lem:indices}
+There is an increasing sequence $\mathcal M$ of values $m(s)$ with
+strictly increasing $\nu_2(m(s))$, in which each member has an odd
+prime divisor that divides no other member.
+\end{lemma}
+\begin{proof}
+Write
+\[
+ m(s)=4^s F(s),\qquad F(s)=4^{e(s)}-C,\qquad e(s)=C4^s-2-s .
+\]
+Here $F(s)$ is positive and odd, so $\nu_2(m(s))=2s$.
+Both $F(s)$ and $m(s)$ increase to infinity.
+
+For an odd prime power $q$, the condition $q\mid F(s)$ is eventually
+periodic. Indeed, write $b=\ord_q(4)=2^u h$ with $h$ odd. For
+$s\ge\lceil u/2\rceil$, $4^s$ vanishes modulo $2^u$ and is periodic
+modulo $h$. Thus $e(s)$ modulo $b$ has period
+$\lcm(b,\ord_h(4))$, with $\ord_1(4)=1$.
+
+Consider an infinite arithmetic progression $J_0$ of admissible $s$
+with step $L$. Suppose $q$ divides $F(s)$ at every sufficiently late
+term of $J_0$. Then $b$ divides $\Delta(s)=e(s+L)-e(s)$ at all those
+terms, and
+\[
+ \Delta(s)=C4^s(4^L-1)-L,\qquad
+ \Delta(s+L)-4^L\Delta(s)=L(4^L-1).
+\]
+It follows that $q\mid 4^{L(4^L-1)}-1$. Only finitely many prime powers
+can therefore divide $F$ eventually throughout any fixed progression.
+
+Start with $J_0=27+20\N$. At a general stage $J_0$ already avoids all
+previously designated odd primes, in the sense that none divides $F(s)$
+there. Form the finite set of odd primes dividing earlier chosen indices
+or dividing $F$ eventually throughout $J_0$. On a subprogression the
+valuations at all these primes can be bounded simultaneously.
+To see this, treat the primes one at a time. On the current progression
+choose a power of the prime that does not eventually divide every value.
+Eventual periodicity supplies a subprogression avoiding this power.
+This preserves the bounds imposed earlier.
+
+Since $F(s)$ tends to infinity, some term on the final subprogression
+has a prime divisor $p_*$ outside the finite set. Choose that $m(s)$
+and designate $p_*$. Return to the progression $J_0$ at the start of
+this stage. On it $p_*$ does not eventually divide every value, so a
+later infinite subprogression avoids $p_*$. This is the progression
+for the next stage. Returning only to $J_0$ keeps all earlier exclusions.
+\end{proof}
+
+\begin{remark}\label{rem:canonical}
+To specify the same sequence without intermediate choices, at each
+stage minimize $\pi(\pi(s,p_*),\pi(\sigma,L_*))$ using the pairing in
+Example~\ref{ex:square}. Require $s\in J_0$, $p_*$ an odd prime divisor of
+$F(s)$ absent from earlier indices, $\sigma>s$, $L_*\ge1$, and
+$\sigma+L_*\N\subset J_0$ with $p_*$ dividing none of the corresponding
+$F$-values. Use this last progression for the next stage.
+The proof supplies such a tuple. The periodicity bound supplies a finite
+test for the last requirement, by checking the initial terms and a full
+period after the threshold.
+\end{remark}
+
+\subsection{A common word}
+Use the following small states, with subscripts on $Y_j$ read modulo four,
+\[
+ S=(8,6),\quad Y_0=(10,2),\quad Y_1=(12,8),\quad
+ Y_2=(12,6),\quad Y_3=(12,10).
+\]
+We use $\pair h$ for the pair of candidates $(h,0)$ and $(h+2,h+2)$,
+one prefix each. The second need not extend to the final height.
+
+\begin{lemma}\label{lem:long}
+With \eqref{eq:parameters}, $d=4^m$ and $H=2d+2m+2a+2$, the word
+\begin{equation}\label{eq:long}
+ W=\w1^{m-s-8}\,\w{0110001}\,\w0^{s-1}\,\w1^{m-2a+1}\,
+    \w0^{a-s-7}\,\w{1001110}\,\w1^s\,\w0^{a+1}
+\end{equation}
+has length $2m$. It sends $(2d+4,1)$ to $\pair H$ and $A$ uniquely
+to $Y_1$. Neither transition has a return.
+\end{lemma}
+\begin{proof}
+We first explain the choice of $W$. Put $u=(M-4)/3$ and $v=(M-1)/3$.
+Then
+\begin{equation}\label{eq:Wval}
+ \val W=(d^2-4P^2)/3-4ud+4vP.
+\end{equation}
+Indeed $u=p4^s+(4^s-4)/3$ and $v=p4^s+(4^s-1)/3$.
+Numbering columns from zero on the right, the first term of
+\eqref{eq:Wval} has ones in columns $2a+1$ through $2m-1$ and zeros
+elsewhere. The subtracted digits, all zeros or ones, lie in columns
+$m+2$ through $m+s+7$. This complements the seven digits of $p$ there
+and clears a run of $s-1$ ones. The added digits lie in columns $a+1$
+through $a+s+7$, below the initial run of ones. These placements use
+$a>s+6$, $m>2a$ and $m>s+8$, which follow from \eqref{eq:parameters}.
+There is no borrowing or carrying, giving exactly \eqref{eq:long}.
+
+Starting at $(2d+4,1)$, prescribe the horizontal pairs
+\[
+  (\w{00})^m\,(\w{10})^{m-a}\,(\w{00})^{a-1}\,\w{01}.
+\]
+The slope after the initial pairs is $h=2d+4+2m$.
+Each $\w{10}$ subtracts $2(h+1)$ in \eqref{eq:pairs}.
+The final $\w{01}$ subtracts $H+2$ at slope $H=h+2a-2$.
+Thus the terminal integer is
+\[
+ d^2+\val W-2(h+1)(d-P)/3-(H+2),
+\]
+because $\sum_{j=a}^{m-1}4^j=(d-P)/3$.
+It vanishes. In fact, multiplying the required value of $\val W$ by
+three gives
+\begin{align*}
+ 2(h+1)(d-P)+3(H+2)-3d^2
+ &=d^2+(4m-4P+16)d-(4m+10)P+12+6m+6a\\
+ &=d^2-4P^2-4(M-4)d+4(M-1)P ,
+\end{align*}
+by $m=P-M$ and $a=M-2$. All slopes are positive, so backward
+substitution proves that this is the main path. Each $\w{10}$ starts
+at even slope against a vertical binary zero. The only remaining
+horizontal one is the final bit. Its zero output integer gives exactly
+the second candidate of $\pair H$.
+
+For the path starting at $A$ use the direct transitions in
+Appendix~\ref{sec:checks}. The initial ones fix $A$, and $\w{0110001}$ gives
+$(10,1)$. The next $s-1$ zeros give $(16,14)$, since $s-1$ is six
+plus a nonnegative multiple of five. Five ones then give $(10,7)$,
+which the remaining ones in that run fix. The positive multiple of
+four $a-s-7$ takes $(10,7)$ to $Y_2$ by zeros. The block
+$\w{1001110}\w1^9$ returns the state to $(10,7)$, fixed by another
+$s-9$ ones. Finally $a+1\equiv3\pmod4$ zeros give $Y_1$.
+\end{proof}
+
+\section{Increasing the slope and restoring the states}\label{sec:finish}
+
+The aim now is to reach $D_N$ for a new index $N$. We do this first
+with one additional small state present and then without it. While
+increasing the slope we use only the digits $\w0,\w1$. During the
+final change to $D_N$ we restore all previously stored indices.
+The condition $\nu_2(N)>\nu_2(i)$ will ensure that this last operation
+works simultaneously at every index $i$ to be preserved.
+
+\subsection{One increase of slope}
+\begin{lemma}\label{lem:step}
+Start with $\pair h$ for even $h\ge4$. Let $w$ be a word of length $L$
+over $\{\w0,\w1\}$ beginning with $\w1$, and put $q=\val w$.
+Choose one row of the following table, with $d\ge 6$ even and $L\ge l$.
+\[
+\begin{array}{cclcc}
+\toprule
+\text{type}&\text{condition}&\text{last horizontal bits}&l&h'\\
+\midrule
+1 & q=d+2 & \w{01}   &1&d\\
+3 & q=3d+2& \w{11}   &1&d-2\\
+5 & q=5(d+2)&\w{0101}&2&d\\
+\bottomrule
+\end{array}
+\]
+If
+\begin{equation}\label{eq:z}
+ z=(d-h)/2-(L-l)\ge0,\qquad 2z+1<h+2,
+\end{equation}
+then $\w0^z w$ sends $\pair h$ to $\pair{h'}$ without returns.
+\end{lemma}
+\begin{proof}
+The first binary one arrives after $2z+1$ zeros, so the incoming upper
+candidate is excluded. Starting at $(h,0)$ take horizontal zeros up to
+the indicated last $l$ pairs. The slope there is $d$. Across the full
+word the vertical digits contribute $q$ to the final integer.
+The subtractions for types 1 and 3 are $d+2$ and $3d+2$ respectively.
+For type 5 the subtraction is $4(d+2)+(d+2)$. Thus the main output is
+$(h',0)$ in all three cases. Positive slopes and backward substitution
+justify the whole prescribed path.
+
+For type 3 the first bit of $\w{11}$ cannot cause equality, since the
+slope is even and the vertical bit is zero. For type 5 the state after
+the first $\w{01}$ is $(d,(d+2)/4)$, since $q$ is even and its last
+base-four digit must be $\w0$. The only equality occurs at the last
+bit of the word. It gives the second candidate $(h'+2,h'+2)$.
+\end{proof}
+
+The upper-candidate bound in \eqref{eq:z} is sharp. If $2z+1\ge h+2$,
+then $2z\ge h+2$ by parity. From $(h+2,h+2)$ the first $h+2$ vertical
+zeros admit $h+2$ horizontal ones leading to $(0,0)$. The unread height
+then starts with a binary zero, since $w$ begins with a base-four $\w1$.
+It is below $1/2$, so this return extends to a genuine solution.
+
+\subsection{Three steps at each scale}
+
+\begin{lemma}\label{lem:rise}
+Let $N$ be an integer, $D=4^N$, and put
+\begin{equation}\label{eq:band}
+                 h_*=\tfrac{13}{16}D-2 .
+\end{equation}
+There is a word over $\{\w0,\w1\}$ producing $\pair{h_*}$ in each
+of the following situations.
+\begin{enumerate}[label=\textup{(\alph*)}]
+\item Start at $S$ with $N\ge5$.
+\item Start at $\pair H$ from Lemma~\ref{lem:long} with $N>m$.
+The same word also sends $Y_1$ uniquely to some $Y_j$.
+\end{enumerate}
+Every old index with an offset continues uniquely with an offset.
+No path has a return.
+\end{lemma}
+
+\begin{proof}
+At scale $n$ put $E=4^n$. We use Table~\ref{tab:steps}, preceding each
+$w$ by $\w0^z$ as in \eqref{eq:z}. The first row is the only one
+depending on the starting situation. Put $\alpha=1$ in (a) and
+$\alpha=65/64$ in (b).
+
+\begin{table}[htbp]
+\centering
+\caption{The three steps at scale $n$. In the first row the two words
+are for (a) and (b), respectively.}\label{tab:steps}
+\begin{tabular}{cccccc}
+\toprule
+Type & $w$ & $L-l$ & $q$ & $d$ & $h'$\\
+\midrule
+1 & $\w1\w0^n$ or $\w{1001}\w0^{n-3}$ & $n$ & $\alpha E$ & $\alpha E-2$ & $d$\\
+3 & $\w{11}\w0^n$ & $n+1$ & $5E$ & $(5E-2)/3$ & $d-2$\\
+5 & $\w{1001}\w0^{n-1}$ & $n+1$ & $65E/4$ & $13E/4-2$ & $d$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The values of $q$ follow by reading $w$ in base four. In the middle
+row $5E\equiv2\pmod3$. In all rows $d$ is even and at least six in
+the ranges used below.
+
+\leadin{Starting points}
+In (a), read $\w{100}$ from $S=(8,6)$. The horizontal pairs
+$\w{10},\w{11},\w{01}$ give
+\[
+             (8,7),\quad (6,2),\quad (6,0).
+\]
+Both pairs starting with a one have even initial slope and vertical
+first bit zero. Thus only the last bit creates an extra candidate,
+giving $\pair6$. Use all three rows for $n=2,\ldots,N-1$.
+At $n=2$ the slopes follow $6,14,24,50$ and $z$ takes the values
+$2,3,10$, satisfying \eqref{eq:z}.
+
+In (b), start with just the last row at $n=m$, then use all three
+rows for $n=m+1,\ldots,N-1$. At the first step $2E<H<9E/4$ by
+$a<m$ and $m\ge36$. Thus $d-H>E-2>2(m+1)$ and $d<2H$,
+which give \eqref{eq:z}.
+
+\leadin{Subsequent scales}
+The last row gives $h'=13E/4-2$. Hence every subsequent scale
+starts at $h=13E/16-2$ in terms of the new $E$. With $h$ denoting
+the incoming slope in each row, subtraction gives
+\[
+\begin{array}{ccc}
+\toprule
+\text{Type} &d-h &2h-d\\
+\midrule
+1 & (\alpha-13/16)E &(13/8-\alpha)E-2\\
+3 & (5/3-\alpha)E+4/3 &(2\alpha-5/3)E-10/3\\
+5 & (19E+8)/12 &(E-40)/12\\
+\bottomrule
+\end{array}
+\]
+In each row $d-h\ge3E/16\ge2(n+1)$ and $2h-d>0$, since
+$n\ge3$ and $1\le\alpha\le65/64$. The middle inequality holds
+at $n=3$ and its left side quadruples at every step in $n$.
+This proves \eqref{eq:z}. Lemma~\ref{lem:step} now gives
+\eqref{eq:band} at the end of scale $N-1$.
+
+\leadin{The small state in (b)}
+We show that the small state is $Y_0$ just after each run of $z$
+leading zeros. Each zero advances its index by one modulo four.
+Both $\w{100}$ and $\w{1100}$ fix $Y_0$ uniquely by
+Appendix~\ref{sec:checks}. In the first and last rows the word $w$
+starts with two copies of $\w{100}$, followed by $n-5$ and $n-3$
+zeros respectively. In the middle row it starts with $\w{1100}$,
+followed by $n-2$ zeros. So starting at $Y_0$ the output indices are
+\[
+               n-1,\qquad n+2,\qquad n+1\pmod4 .
+\]
+On the other hand $d\bmod8$ in the three rows is $6,2,6$ and
+$h'\bmod8$ is $6,0,6$. By \eqref{eq:z} the \emph{next} values of
+$z$ are therefore
+\[
+              1-n,\qquad 2-n,\qquad -1-n\pmod4 ,
+\]
+where the last leads to the first row of scale $n+1$. Each cancels
+the preceding output index. Initially $m\equiv0\pmod4$,
+$a\equiv2\pmod4$ and $H\equiv6\pmod8$. Thus in the last row at scale
+$m$ we have $z=(d-H)/2-(m+1)\equiv-1\pmod4$, taking $Y_1$ to $Y_0$.
+This starts the induction. In both cases Lemma~\ref{lem:shift}(a)
+applies to all old indices throughout.
+\end{proof}
+
+\subsection{Restoring the prescribed states}
+
+We give an exact test for the final word. The necessity statements
+concern this particular form of word.
+
+\begin{lemma}\label{lem:load}
+Let $N\ge5$ be an integer, $D=4^N$, and $h\ge4$ even. Start with
+$\pair h$, any finite set $J_0$ of old indices $i\ge3$ with arbitrary
+offsets, and optionally a small state $Y_j$. Set $\epsilon=1$ if the
+small state is present and $0$ otherwise. For $R\in\N$ put
+\begin{equation}\label{eq:load}
+ Z=(D-2N-h)/2,\qquad
+ W_R=\w0^Z\,\w1^{2N-1}\,\w{03}\,\w1^R\,\w2\,\w0^\epsilon .
+\end{equation}
+The following requirements hold together if and only if
+\eqref{eq:loadcong} holds. The word is defined, takes $\pair h$ to
+a single copy of $D_N$, restores each old state uniquely to $D_i$,
+and takes the small state, when present, uniquely to $S$. No path
+returns. The exact conditions are
+\begin{equation}\label{eq:loadcong}
+ \frac D2-N\le h\le D-2N,\quad
+ R+1\equiv N\pmod{2N},\quad
+ 2i\mid R+1\quad(i\in J_0).
+\end{equation}
+For $h$ in this interval a solution exists exactly when
+$\nu_2(i)<\nu_2(N)$ for all $i\in J_0$. In that case all solutions are
+\[
+ R+1=(2k+1)M,\qquad
+ M=\lcm\big(\{N\}\cup\{2i:i\in J_0\}\big),\quad k\in\N .
+\]
+\end{lemma}
+
+\begin{proof}
+\leadin{The two bounds}
+We need $Z\ge0$ and $2Z+1<h+2$ to define the word and eliminate the
+upper candidate. The second bound is exact by the observation after
+Lemma~\ref{lem:step}, as the first nonzero digit is $\w1$. Substitution gives precisely the interval
+in \eqref{eq:loadcong}.
+
+\leadin{Before the digit $\w2$}
+The main path reaches $(D-2N,0)$ after the leading zeros. The first
+$N$ ones use horizontal $\w{00}$ throughout to reach
+$(D,(D-1)/3)=B_N$. Backward substitution from this interior state
+verifies the path. There is no horizontal one to create another path.
+The next $N-1$ ones give $C_{N-1}^{(N)}=(D,K_N/2)$.
+Reading $\w{03}$ with pairs $\w{00},\w{10}$ gives in turn
+\[
+ (D+2,2K_N),\qquad (D+2,(2D+7)/3)=C_N^{(N)} .
+\]
+There is no equality since $2K_N>(D+2)/2$. After the next $R$ ones
+we are at $C_{N+R}^{(N)}$.
+
+Every old offset ends in $\w0$ immediately before $\w3$ by
+Lemma~\ref{lem:shift}(a). For $R\ge i-1$ part (c) gives $C_R^{(i)}$
+just before $\w2$. If $R<i-1$, \eqref{eq:offset} at $j=R+1$
+still gives slope $d_i$.
+
+\leadin{Which phases work}
+For any of the indices, including $N$, abbreviate $d=4^i$ and
+$K=(d+2)/3\equiv2\pmod4$. If a final $\w0$ is present, its input
+must be $(d,K)$ or $(d,K+d/4)$ to reach $D_i$. Indeed,
+\eqref{eq:pairs} from slope $d-2$ via $\w{00}$ or $d+2$ via $\w{11}$
+would give an integer divisible by four. In the absence of the final
+zero only $(d,K)$ is allowed. Thus just after $\w2$ we must have
+slope $d$ and integer congruent to $2$ modulo four. All slopes
+considered in these last two digits are positive.
+
+If the slope before $\w2$ is $d$, both slope-preserving pairs give
+integers divisible by four. This also rules out the short case $R<i-1$.
+The remaining possibility is slope $d+2$ via $\w{11}$ from
+$C_{i+j}^{(i)}$ with $0\le j<i$. By \eqref{eq:cycle} the output integer is
+\[
+ 4(2d+5+2\cdot4^j)/3-3d-6=(8\cdot4^j-d+2)/3.
+\]
+It is negative for $j<i-1$ and equals $K$ for $j=i-1$.
+At that last phase Lemma~\ref{lem:shift}(b) guarantees a unique
+transition, and any final $\w0$ fixes $D_i$.
+We therefore need exactly $N+R\equiv-1\pmod{2N}$ at the new index
+and $R\equiv-1\pmod{2i}$ at every old index. These congruences
+also give $R\ge N-1$ and $R\ge2i-1$ respectively.
+
+\leadin{The remaining conditions}
+For the small state the leading zeros merely change $j$. From any $Y_j$
+nine ones give $(10,7)$ and each further one fixes it. Here $2N-1\ge9$.
+The digits $\w{03}$ give $(10,5)$, three ones give $(8,3)$ and the
+remaining ones fix that state since $R\ge N-1\ge4$. The last $\w{20}$
+gives $(8,4)$ and then $S$. All these transitions are unique by
+Appendix~\ref{sec:checks}.
+
+Finally $R+1$ must be a multiple of $M$ and an odd multiple of $N$.
+This is possible exactly when $M/N$ is odd, giving the stated valuation
+test and solution set. In particular the shortest choice is $R=M-1$.
+\end{proof}
+\subsection{Composition}
+\begin{proof}[Proof of Proposition~\ref{prop:operation}]
+Use $\mathcal M$ from Lemma~\ref{lem:indices}. In every application of
+Lemma~\ref{lem:load} use the shortest $R=M-1$. The value $h_*$
+in \eqref{eq:band} lies in \eqref{eq:loadcong} since
+$2N/4^N\le10/1024$ for $N\ge5$.
+
+From $(0,0)$ the leading
+digit $\w1$ gives the two horizontal prefixes $\w{00},\w{11}$, both
+normalized to $A$. No return occurs. The word $\w{00100}$ takes $A$
+uniquely to $S$. Use Lemma~\ref{lem:rise}(a) and Lemma~\ref{lem:load} with
+$N=m_1$ and no old indices. This proves (a). Part (b) was proved
+in Lemma~\ref{lem:shift}.
+
+For part (c), apply Lemma~\ref{lem:activation} and then Lemma~\ref{lem:long}.
+The entire list from $D_m$ is now $\pair H$ and two copies of $Y_1$.
+All other indices have offsets. Use Lemma~\ref{lem:rise}(b) followed by
+Lemma~\ref{lem:load} with $N=N_1$ and old indices $J\setminus\{m\}$.
+This gives $D_{N_1}$ and two copies of $S$, restoring all other
+indices. Apply Lemma~\ref{lem:rise}(a) and Lemma~\ref{lem:load} with $N=N_2$
+to the two identical copies, now preserving
+$(J\setminus\{m\})\cup\{N_1\}$. Strict increase of the valuations
+in Lemma~\ref{lem:indices} justifies both applications.
+The resulting list is exactly \eqref{eq:split}. The only returns were
+those in Lemma~\ref{lem:activation}. Each word in (a)--(c) contains a
+base-four $\w1$, hence both binary digits. This completes the
+construction and the proofs of Theorems~\ref{thm:real} and~\ref{thm:main}.
+\end{proof}
+
+\section{Localization and infinite concatenations}\label{sec:dictionary}
+
+\subsection{A compact witness}
+The positions of the digits that distinguish the two operations give
+more information about the reduction than continuity alone.
+
+\begin{cor}\label{cor:compact}
+There is a compact set $K\subset I\cap(1/4,1/2)$ of irrational heights
+with $\dim_H K=0$ such that $U\cap K$ is complete analytic in $K$
+and $\Cinf\cap K$ is complete coanalytic in $K$.
+\end{cor}
+\begin{proof}
+Use the particular words just constructed. At the first membership
+test at which two trees differ, the next base-four digit is $\w1$
+for absence and $\w3$ for presence. The preceding words coincide.
+Thus $y$ is injective. Since $\Tr$ is compact, $y$ is an embedding.
+The same holds for $g=y\circ P$ in \eqref{eq:reduction}. Take
+$K=g(\Tr)$. Every $P(\tree)$ is infinite, giving $K\subset I$ and
+irrationality by Theorem~\ref{thm:real}. The reductions in \eqref{eq:reduction}
+take values in $K$, and the upper bounds restrict to this compact space.
+
+Let $b_j$ be the number of strings $(i)$ with $i\ge1$ among the first
+$j$ tests. They are present in every $P(\tree)$ and $b_j\to\infty$.
+Each positive test increases the largest current index. Hence the word
+at test $j+1$, whether or not it creates a child, has length at least
+$3+b_j$. The first $n$ tests cover $K$ by at most $2^n$ intervals of
+length at most $4^{-L_n}$, where $L_n=\sum_{j=0}^{n-1}(3+b_j)$.
+Since $L_n/n\to\infty$, we have $2^n4^{-sL_n}\to0$ for every $s>0$.
+\end{proof}
+
+\subsection{The dictionary determined by the Takagi function}
+We describe the relation with the ranks of infinite concatenations
+in \cite[Section 5]{Lecomte}. Call a binary word $w$ of length $2m>0$
+balanced if it contains equally many zeros and ones. Let $a_w=0.w$
+in base two. Associate to $w$ the length-$m$ base-four expansion,
+with leading zeros allowed, of the integer $c_w=4^mT(a_w)$.
+Let $\mathcal D$ be the dictionary of all such words.
+Write $\mathcal D^\omega$ for its infinite concatenations and $\rho$
+for base-four evaluation after the radix point.
+
+\begin{prop}\label{prop:dict}
+We have $\mathcal D^\omega=\rho^{-1}(U)$. For $y\in Y\setminus U$
+take the base-four expansion not ending in an infinite string of threes.
+Let $R(y)$ be the root rank of the tree of all finite lists of words
+in $\mathcal D$ whose concatenation is a prefix of this expansion.
+Then
+\[
+                 r(y)\ \le\ R(y)\ \le\ \omega+r(y).
+\]
+\end{prop}
+\begin{proof}
+By \eqref{eq:cell}, balance gives
+\[
+ T(a_w+4^{-m}t)=4^{-m}(c_w+T(t)).
+\]
+Thus $c_w=S_{2m}(2^{2m}a_w)$ is integral, and evaluation at $t=1/3$
+gives $1\le c_w\le(2/3)(4^m-1)$, using $T(a_w)>0$.
+No word in the dictionary is all zeros or all threes. In an infinite
+concatenation we can independently choose each balanced horizontal
+word or its bitwise complement. Symmetry gives the same height for
+every choice, with distinct horizontal expansions.
+
+Conversely, every uncountable level set contains an uncountable local
+level set \cite[Theorem 7]{A14}. By the balance-time characterization
+in \cite[proof of Corollary 3.2]{LM}, such a set contains a point
+with infinitely many returns. Cutting at consecutive returns gives a
+concatenation in $\mathcal D^\omega$. This representation of the
+height is unique as a digit sequence, since it ends in neither all zeros
+nor all threes. This proves the inverse-image equality.
+
+A list ending after $m$ base-four digits gives an actual return list
+if and only if the remaining height $\theta=\{4^m y\}$ is at most
+$2/3$, by the scaling formula and the full range of $T$.
+The horizontal times are twice the cumulative word lengths. Conversely,
+these times determine the vertical words, so the attainable lists form
+a subtree isomorphic to $\mathcal R(y)$. The full tree is well founded
+when $y\notin U$.
+
+For an unattainable list, $\theta>2/3$. If a further $n$ digits can be
+matched by dictionary words, the concatenated horizontal word is
+balanced and its scaled height satisfies the same bound as $c_w$. Thus
+\[
+ \theta\le \tfrac23(1-4^{-n})+4^{-n}.
+\]
+This bounds $n$, so every unattainable node has finite rank. At an
+attainable node the unattainable children contribute at most $\omega$
+to the supremum defining its rank. By well-founded induction the full
+rank there is at most $\omega$ plus the attainable rank. The lower
+bound follows by subtree inclusion.
+\end{proof}
+
+The existence of a dictionary with complete analytic infinite power is
+known \cite[Section 5]{Finkel}, \cite[Theorem 12(a)]{Lecomte}.
+Here $\mathcal D^\omega$ is analytic by the inverse-image equality
+and continuity of $\rho$.
+The construction in Section~\ref{sec:tree} outputs the digits continuously,
+so it also reduces $\IF$ to $\mathcal D^\omega$. This proves
+completeness for that fixed dictionary.
+
+\appendix
+\section{Finite transition checks}\label{sec:checks}
+In Table~\ref{tab:short} \emph{both} words are printed in base four.
+A horizontal digit $0,1,2,3$ stands for $\w{00},\w{01},\w{10},\w{11}$
+respectively. The horizontal column describes the main path.
+The count can be verified by the following recurrence on finite
+multisets. No floating point computations are needed.
+
+For an input $(d,k)$ start with a single triple $(d,k,())$.
+At the $n$th binary bit $z$ of the vertical word, replace each triple
+$(e,h,\sigma)$ by the following entries, one per admissible $b\in\{0,1\}$,
+\[
+ \begin{gathered}
+ f=e+1-2b,\qquad j=2h+z-(e+1)b,\qquad
+ \min(0,f)\le j\le\max(0,f),\\
+ (f,j,\sigma')\quad\text{where }\sigma'=\sigma^\frown(n)
+ \text{ if }f=0,\quad \sigma'=\sigma\text{ otherwise}.
+ \end{gathered}
+\]
+Here the slopes are signed until the end of the word. The test discards
+only impossible prefixes by \eqref{eq:bit}. For each row of
+Table~\ref{tab:short} it leaves a single copy of the final state and the
+empty list. For a shorter check, all indicated paths have positive
+slopes. The only intermediate equalities in Lemma~\ref{lem:mainpath} are
+as follows, with bit positions counted from one in each row.
+\begin{itemize}
+\item From $A$ on $\w{0110001}$ the extra candidates arise at bits
+2 and 8 and disappear at bits 4 and 14.
+\item From $A$ on $\w{00100}$ one arises at bit 2 and disappears at bit 6.
+\end{itemize}
+
+\renewcommand{\topfraction}{.88}
+\renewcommand{\textfraction}{.08}
+\begin{table}[!t]
+\centering
+\caption{Unique transitions used for the small states. Rows are independent.}
+\label{tab:short}
+\footnotesize
+\renewcommand{\arraystretch}{0.95}
+\setlength{\tabcolsep}{13pt}
+\begin{tabular}{cccc}
+\toprule
+Input & Vertical word & Horizontal word & Output\\
+\midrule
+(2,1) & $\w{1}$ & $\w{1}$ & (2,1) \\
+(2,1) & $\w{0110001}$ & $\w{1003000}$ & (10,1) \\
+(10,1) & $\w{000000}$ & $\w{010201}$ & (16,14) \\
+(16,14) & $\w{00000}$ & $\w{31201}$ & (16,14) \\
+(16,14) & $\w{11111}$ & $\w{31323}$ & (10,7) \\
+(10,7) & $\w{1}$ & $\w{2}$ & (10,7) \\
+(10,7) & $\w{0000}$ & $\w{2202}$ & (12,6) \\
+(12,6) & $\w{0000}$ & $\w{1302}$ & (12,6) \\
+(12,6) & $\w{1001110111111111}$ & $\w{1320232210120323}$ & (10,7) \\
+(10,7) & $\w{000}$ & $\w{220}$ & (12,8) \\
+(12,8) & $\w{0000}$ & $\w{2130}$ & (12,8) \\
+\midrule
+(2,1) & $\w{00100}$ & $\w{10001}$ & (8,6) \\
+(10,2) & $\w{0}$ & $\w{0}$ & (12,8) \\
+(12,8) & $\w{0}$ & $\w{2}$ & (12,6) \\
+(12,6) & $\w{0}$ & $\w{1}$ & (12,10) \\
+(12,10) & $\w{0}$ & $\w{3}$ & (10,2) \\
+(10,2) & $\w{100}$ & $\w{023}$ & (10,2) \\
+(10,2) & $\w{1100}$ & $\w{0232}$ & (10,2) \\
+(12,6) & $\w{11}$ & $\w{13}$ & (10,7) \\
+\midrule
+(10,7) & $\w{00}$ & $\w{22}$ & (10,2) \\
+(10,2) & $\w{111111111}$ & $\w{023222222}$ & (10,7) \\
+(12,8) & $\w{111111111}$ & $\w{220323222}$ & (10,7) \\
+(12,6) & $\w{111111111}$ & $\w{132222222}$ & (10,7) \\
+(12,10) & $\w{111111111}$ & $\w{310120323}$ & (10,7) \\
+(10,7) & $\w{03}$ & $\w{22}$ & (10,5) \\
+(10,5) & $\w{111}$ & $\w{132}$ & (8,3) \\
+(8,3) & $\w{1}$ & $\w{1}$ & (8,3) \\
+(8,3) & $\w{2}$ & $\w{1}$ & (8,4) \\
+(8,4) & $\w{0}$ & $\w{1}$ & (8,6) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\leadin{A numerical check on the construction}
+For a common prefix of the heights in Theorem~\ref{thm:real}, start
+with $\w1$, $\w{00100}$ and $\w{100}$, then use case (a) of Table~\ref{tab:steps}
+for $n=2,3$. In these two rounds the triples of leading zero counts
+are $(2,3,10)$ and $(3,18,47)$. The output slopes are respectively
+$(14,24,50)$ and $(62,104,206)$. These instructions specify a base-four
+prefix of length $119$. If $J_*$ is its integer value, then
+$J_*4^{-119}<y(\tree)<(J_*+1)4^{-119}$. Both endpoints give the same
+integer part after multiplication by $10^{40}$. Hence
+\[
+ y(\tree)=0.2539673447790846694811415335104428563758\ldots .
+\]
+This includes the height in Example~\ref{ex:square}. The tree and the
+choices in Remark~\ref{rem:canonical} determine the rest of its expansion.
+
+\newpage
+\begin{thebibliography}{99}
+\small
+\setlength{\itemsep}{2pt}
+
+\bibitem{A12}
+P.~C. Allaart,
+\paperdoi{10.1007/s00605-012-0390-0}{How large are the level sets of the Takagi function?}
+\emph{Monatsh. Math.} \textbf{167} (2012), 311--331.
+\arx{1102.1616v2}.
+
+\bibitem{A14}
+P.~C. Allaart,
+\paperdoi{10.1007/s00605-014-0638-y}{Correction and strengthening of ``How large are the level sets of the Takagi function?''}
+\emph{Monatsh. Math.} \textbf{175} (2014), 313--318.
+\arx{1306.0167v2}.
+
+\bibitem{AK}
+P.~C. Allaart and K. Kawamura,
+\paperdoi{10.14321/realanalexch.37.1.0001}{The Takagi function: a survey},
+\emph{Real Anal. Exchange} \textbf{37} (2011/12), 1--54.
+\arx{1110.1691v2}.
+
+\bibitem{CLM}
+J.~D. Clemens, D. Lecomte and B.~D. Miller,
+\href{https://glimmeffros.github.io/publications/treeable.pdf}{Essential countability of treeable equivalence relations},
+\emph{Adv. Math.} \textbf{265} (2014), 1--31.
+
+\bibitem{Finkel}
+O. Finkel,
+\paperdoi{10.1016/S0304-3975(02)00042-7}{Borel hierarchy and omega context free languages},
+\emph{Theoret. Comput. Sci.} \textbf{290} (2003), 1385--1405.
+\arx{1101.3443}.
+
+\bibitem{He}
+Z. He,
+\paperdoi{10.5281/zenodo.24808515}{Finite and countably infinite fibres of Delange functions},
+Zenodo preprint, 4 December 2026.
+
+\bibitem{Jiang}
+L. Jiang,
+Positive measure and level sets of the Takagi function,
+preprint, 2026. \arx{2609.34377}.
+
+\bibitem{LM}
+J.~C. Lagarias and Z. Maddock,
+\paperdoi{10.1007/s00605-012-0399-4}{Level sets of the Takagi function: local level sets},
+\emph{Monatsh. Math.} \textbf{166} (2012), 201--238.
+\arx{1009.0855v7}.
+
+\bibitem{Lecomte}
+D. Lecomte,
+\paperdoi{10.2178/jsl/1129642123}{$\omega$-powers and descriptive set theory},
+\emph{J. Symbolic Logic} \textbf{70} (2005), 1210--1232.
+\arx{0710.0153}.
+
+\bibitem{MS}
+S. Mazurkiewicz and W. Sierpi\'nski,
+\paperdoi{10.4064/fm-6-1-161-169}{Sur un probl\`eme concernant les fonctions continues},
+\emph{Fund. Math.} \textbf{6} (1924), 161--169.
+
+\end{thebibliography}
+\end{document}
