@@ -1,0 +1,13 @@
+# Generated TeX build output. Other tmp folders hold research records.
+/tmp/takagi-english-1213/main.aux
+/tmp/takagi-english-1213/main.log
+/tmp/takagi-english-1213/main.pdf
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+*.pem
+*.key
+Thumbs.db
+.DS_Store

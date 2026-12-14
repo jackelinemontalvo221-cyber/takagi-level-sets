@@ -1,0 +1,523 @@
+[
+  {
+    "id": "01",
+    "label": "The finite cardinalities of level sets of the Takagi function",
+    "urls": [
+      "https://arxiv.org/pdf/1107.0712"
+    ],
+    "errors": [],
+    "file": "01 - The finite cardinalities of level sets of the Takagi function.pdf",
+    "pages": 27,
+    "sha256": "4b1db22b66f3a9f90ac81cfffb15ed758912f7e784b2b9500b5b0e2ce2fff867",
+    "source": "https://arxiv.org/pdf/1107.0712",
+    "sample": "arXiv:1107.0712v2 [math.CA] 18 Oct 2011 On the distribution of the cardinalities of level sets of the Takagi function Pieter C. Allaart ∗ November 21, 2021 Abstract Let T be Takagi’s continuous but nowhere-diﬀerentiable function . It is known that almost all level sets (with respect to Lebesgue me asure on the range of T ) are ﬁnite. We show that the most common cardinality of the le vel sets of T is two, and investigate in detail the s"
+  },
+  {
+    "id": "02",
+    "label": "The Takagi function - a survey",
+    "urls": [
+      "https://arxiv.org/pdf/1110.1691"
+    ],
+    "errors": [],
+    "file": "02 - The Takagi function - a survey.pdf",
+    "pages": 52,
+    "sha256": "9f74ac668f389fb01b85972fa0c922856444597a6862f9397b58903241a53454",
+    "source": "https://arxiv.org/pdf/1110.1691",
+    "sample": "arXiv:1110.1691v2 [math.CA] 7 Nov 2011 The Takagi function: a survey Pieter C. Allaart and Kiko Kawamura ∗ November 27, 2024 1 Introduction More than a century has passed since Takagi [75] published his simple example of a continuous but nowhere diﬀerentiable function, yet Takagi’s func tion – as it is now commonly referred to despite repeated rediscovery by mathe maticians in the West – continues to inspire, fascinate and puzzle resear"
+  },
+  {
+    "id": "03",
+    "label": "The Takagi Function and Its Properties",
+    "urls": [
+      "https://arxiv.org/pdf/1112.4205"
+    ],
+    "errors": [],
+    "file": "03 - The Takagi Function and Its Properties.pdf",
+    "pages": 32,
+    "sha256": "31ae99005d7bc888e6ee5aea85537eb413ba5ca5fbdb9d4346fc72bae7ef8851",
+    "source": "https://arxiv.org/pdf/1112.4205",
+    "sample": "The Takagi Function and Its Properties Jeﬀrey C. Lagarias 1 Dept. of Mathematics University of Michigan Ann Arbor, MI 48109-1043 (January 2, 2012) ABSTRACT The Takagi functionτ(x) is a continuous non-diﬀerentiable function introduced by Teiji Takagi in 1903. It has appeared in a surprising number of diﬀerent mathematical contexts, including mathematical analysis, probability theory and number theory. This paper surveys properties of thi"
+  },
+  {
+    "id": "04",
+    "label": "Level Sets of the Takagi Function - Local Level Sets",
+    "urls": [
+      "https://arxiv.org/pdf/1009.0855"
+    ],
+    "errors": [],
+    "file": "04 - Level Sets of the Takagi Function - Local Level Sets.pdf",
+    "pages": 34,
+    "sha256": "f529b46f0eba014dc02f33ee6e78be31ac1c366989ac1cf6dff7c431be57dba2",
+    "source": "https://arxiv.org/pdf/1009.0855",
+    "sample": "Level Sets of the Takagi Function: Local Level Sets Jeﬀrey C. Lagarias 1 Dept. of Mathematics University of Michigan Ann Arbor, MI 48109-1043 Zachary Maddock 2 Dept. of Mathematics Columbia University New York, NY 10027 (March 2, 2012) ABSTRACT The Takagi function τ : [0, 1]→ [0, 1] is a continuous non-diﬀerentiable function constructed by Takagi in 1903. The level setsL(y) ={x :τ(x) =y} of the Takagi functionτ(x) are studied by introdu"
+  },
+  {
+    "id": "05",
+    "label": "Level Sets of the Takagi Function - Generic Level Sets",
+    "urls": [
+      "https://arxiv.org/pdf/1011.3183",
+      "https://arxiv.org/pdf/1011.3183v4"
+    ],
+    "errors": [
+      "The read operation timed out"
+    ],
+    "file": "05 - Level Sets of the Takagi Function - Generic Level Sets.pdf",
+    "pages": 23,
+    "sha256": "346739ec6b19b6ef71557308d1cf75cc9860c741f7c65c31683035530c176e7c",
+    "source": "https://arxiv.org/pdf/1011.3183",
+    "sample": "Level Sets of the Takagi Function: Generic Level Sets Jeffrey C. Lagarias 1 Dept. of Mathematics University of Michigan Ann Arbor, MI 48109-1043 Zachary Maddock 2 Dept. of Mathematics Columbia University New York, NY 10027 (July 26, 2011) ABSTRACT The Takagi function τ : [0, 1] → [0, 1] is a continuous non-differentiable function constructed by Takagi in 1903. This paper studies the level sets L(y) ={x :τ(x) = y} of the Takagi functionτ"
+  },
+  {
+    "id": "06",
+    "label": "How large are the level sets of the Takagi function",
+    "urls": [
+      "https://arxiv.org/pdf/1102.1616"
+    ],
+    "errors": [],
+    "file": "06 - How large are the level sets of the Takagi function.pdf",
+    "pages": 29,
+    "sha256": "3cd93133a2f23e311f165c37be95bce369cc21fc51f61917757a1ba5c90cb99a",
+    "source": "https://arxiv.org/pdf/1102.1616",
+    "sample": "arXiv:1102.1616v2 [math.CA] 10 Sep 2011 How large are the level sets of the Takagi function? Pieter C. Allaart ∗ November 13, 2018 Abstract Let T be Takagi’s continuous but nowhere-diﬀerentiable function . This paper considers the size of the level sets of T both from a probabilistic point of view and from the perspective of Baire category. We ﬁrst give more elementary proofs of three recently published results. The ﬁrst, due to Z. Bucz"
+  },
+  {
+    "id": "07",
+    "label": "Correction and strengthening of How large are the level sets of the Takagi function",
+    "urls": [
+      "https://arxiv.org/pdf/1306.0167"
+    ],
+    "errors": [],
+    "file": "07 - Correction and strengthening of How large are the level sets of the Takagi function.pdf",
+    "pages": 7,
+    "sha256": "29142ca014b4c203d86f42f2d28f5e265369e2c6a59c1a5f825073602e404876",
+    "source": "https://arxiv.org/pdf/1306.0167",
+    "sample": "arXiv:1306.0167v2 [math.CA] 17 Oct 2013 Correction and strengthening of “How large are the level sets of the Takagi function?” Pieter C. Allaart ∗ September 19, 2018 Abstract The purpose of this note is to correct an error in an earlier pa per by the author about the level sets of the Takagi function ( Monatsh. Math. 167 (2012), 311-331), and to prove a stronger form of one of the ma in results of that paper. AMS 2000 subject classiﬁcat"
+  },
+  {
+    "id": "08",
+    "label": "Positive measure and level sets of the Takagi function",
+    "urls": [
+      "https://arxiv.org/pdf/2609.34377"
+    ],
+    "errors": [],
+    "file": "08 - Positive measure and level sets of the Takagi function.pdf",
+    "pages": 5,
+    "sha256": "c48424c8cfbd789583b4b0a26673eaf1f41ac7b2d16bacfcb7cc5e650cc14cf1",
+    "source": "https://arxiv.org/pdf/2609.34377",
+    "sample": "POSITIVE MEASURE AND LEVEL SETS OF THE TAKAGI FUNCTION LAI JIANG Abstract.LetTbe the classical Takagi function, andL(y) := {x∈[0,1] :T(x) =y}be its level set at heighty. For each positive integerm, letS m be the set ofyfor whichL(y) has exactly mpoints. We prove thatS 2n has positive Lebesgue measure for every positive integern, confirming a conjecture of Allaart. 1.Introduction In 1903, Takagi introduced a continuous nowhere differenti"
+  },
+  {
+    "id": "09",
+    "label": "Irregular 1-sets on the graphs of continuous functions",
+    "urls": [
+      "https://buczo.web.elte.hu/papers/irr.pdf"
+    ],
+    "errors": [
+      "Remote end closed connection without response"
+    ],
+    "file": "09 - Irregular 1-sets on the graphs of continuous functions.pdf",
+    "pages": 23,
+    "sha256": "6a7db7e60e8fbb9106e86d5412013dc6f6553d46c5ecef7b3e21456aaa4460cb",
+    "source": "https://buczo.web.elte.hu/papers/irr.pdf",
+    "sample": "/x41/x63/x74/x61 /x4d/x61/x74/x68/x2e /x48/x75/x6e/x67/x61/x72/x2e/x2c /x31/x32/x31 /x28/x34/x29 /x28/x32/x30/x30/x38/x29/x2c /x33/x37/x31/x15/x33/x39/x33/x2e /x44/x4f/x49/x3a /x31/x30/x2e/x31/x30/x30/x37/x2f/x73/x31/x30/x34/x37/x34/x2d/x30/x30/x38/x2d/x37/x32/x32/x30/x2d/x39 /x46/x69/x72/x73/x74 /x70/x75/x62/x6c/x69/x73/x68/x65/x64 /x6f/x6e/x6c/x69/x6e/x65 /x4a/x75/x6c/x79 /x31/x33/x2c /x32/x30/x30/x38 /x49/x52/x52/x45/x47/x55/x4c/x41/"
+  },
+  {
+    "id": "10",
+    "label": "The Hausdorff dimension of the level sets of Takagi's function",
+    "urls": [
+      "https://w3.ual.es/personal/edeamo/PDFs%20de%20las%20publicaciones/%282011%29%20MR2810690%20Takagi%20Level%20sets%20at%20Nonlinear%20Anal.pdf"
+    ],
+    "errors": [
+      "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
+    ],
+    "file": "10 - The Hausdorff dimension of the level sets of Takagi's function.pdf",
+    "pages": 8,
+    "sha256": "49d65831fa831bcf0ad9fa55d9f92369d799683bc5b46cc3ca057e1887a2f02e",
+    "source": "https://w3.ual.es/personal/edeamo/PDFs%20de%20las%20publicaciones/%282011%29%20MR2810690%20Takagi%20Level%20sets%20at%20Nonlinear%20Anal.pdf",
+    "sample": "This article appeared in a journal published by Elsevier. The attached copy is furnished to the author for internal non-commercial research and education use, including for instruction at the authors institution and sharing with colleagues. Other uses, including reproduction and distribution, or selling or licensing copies, or posting to personal, institutional or third party websites are prohibited. In most cases authors are permitted "
+  },
+  {
+    "id": "11",
+    "label": "On maxima of Takagi-van der Waerden functions",
+    "urls": [
+      "https://www.ams.org/proc/1984-091-03/S0002-9939-1984-0744632-0/S0002-9939-1984-0744632-0.pdf",
+      "https://www.ams.org/journals/proc/1984-091-03/S0002-9939-1984-0744632-0/S0002-9939-1984-0744632-0.pdf",
+      "https://www.jstor.org/stable/pdf/2045305.pdf"
+    ],
+    "errors": [
+      "HTTP Error 403: Forbidden",
+      "curl: (22) The requested URL returned error: 403",
+      "curl: (22) The requested URL returned error: 403",
+      "curl: (22) The requested URL returned error: 403",
+      "curl: (22) The requested URL returned error: 403",
+      "HTML or other non-PDF"
+    ]
+  },
+  {
+    "id": "12",
+    "label": "Sur l'exemple donne par M. de Rham d'une fonction continue sans derivee",
+    "urls": [
+      "https://selfranga-prod11.ethz.ch/download/ens-001:1959:5::17/pdf",
+      "https://selfranga-prod11.ethz.ch/cntmng?pid=ens-001%3A1959%3A5%3A%3A17",
+      "https://www.e-periodica.ch/download/ens-001:1959:5::17/pdf",
+      "https://www.e-periodica.ch/cntmng?pid=ens-001%3A1959%3A5%3A%3A17"
+    ],
+    "errors": [
+      "HTML or other non-PDF",
+      "HTML or other non-PDF",
+      "HTML or other non-PDF",
+      "HTML or other non-PDF",
+      "HTML or other non-PDF",
+      "HTML or other non-PDF",
+      "HTML or other non-PDF",
+      "HTML or other non-PDF"
+    ]
+  },
+  {
+    "id": "13",
+    "label": "A simple example of the continuous function without derivative",
+    "urls": [
+      "https://www.jstage.jst.go.jp/article/subutsuhokoku1901/1/0/1_0_F176/_pdf"
+    ],
+    "errors": [],
+    "file": "13 - A simple example of the continuous function without derivative.pdf",
+    "pages": 2,
+    "sha256": "85e253ce97fe79d30f7cde62aafdcfb7b6a38690c8007c8a7945bb55cd475e6c",
+    "source": "https://www.jstage.jst.go.jp/article/subutsuhokoku1901/1/0/1_0_F176/_pdf",
+    "sample": "(176) 誘 導 函 數 ヲ 有 セ ザ ル 蓮 續 函 數 ノ 簡 單 ナ ル 例 高 木 貞 治 君 T. TAKAGI:-A SIMPLE EXAMPLE OF THE CON TINUOUS FUNCTION WITHOUT DERIVATIVE. Takiug the independent variable t (which for brevity's sake shall be confined to the interval 0c1) in the form (1) and putting I deflue f(t) by where ƒÁn=ƒÑn or ƒÑŒn according as cn=0 or 1, so that an=νn for cn=0, =πn for cn=1, denoting the number of o's and 1's resp. among so that ƒÎn+ƒËn=n. Evidently f(t)"
+  },
+  {
+    "id": "14",
+    "label": "Krueppel - On the extrema and the improper derivatives of Takagi's continuous nowhere differentiable function",
+    "urls": [
+      "https://www.math.uni-rostock.de/math/pub/romako/heft62/kru62.pdf"
+    ],
+    "errors": [],
+    "file": "14 - Krueppel - On the extrema and the improper derivatives of Takagi's continuous nowhere differentiable function.pdf",
+    "pages": 19,
+    "sha256": "940ecbd1135c31a3ede8963dd4addb195d836a7cd2c5f3d2b5bedff4a48a2e51",
+    "source": "https://www.math.uni-rostock.de/math/pub/romako/heft62/kru62.pdf",
+    "sample": "Rostock. Math. Kolloq. 62, 41–59 (2007) Subject Classiﬁcation (AMS) 26-99, 26A27, 39B22 Manfred Krüppel On the extrema and the improper derivatives of Takagi’s continuous nowhere diﬀerentiable function ABSTRACT. In this paper we derive functional relations for Takagi’s continuous nowhere diﬀerentiable function T , and we give an explicit representation of T at dyadic points. As application of these functional relations we derive a limit"
+  },
+  {
+    "id": "15",
+    "label": "Level sets of signed Takagi functions",
+    "urls": [
+      "https://arxiv.org/pdf/1209.6120"
+    ],
+    "errors": [],
+    "file": "15 - Level sets of signed Takagi functions.pdf",
+    "pages": 15,
+    "sha256": "91b4db3d418fa8a9902c1bd369136dee26e14102a5c938712dd9e3aa331dc525",
+    "source": "https://arxiv.org/pdf/1209.6120",
+    "sample": "arXiv:1209.6120v2 [math.CA] 23 May 2013 Level sets of signed Takagi functions Pieter C. Allaart ∗ July 12, 2018 Abstract This paper examines level sets of functions of the form f (x) = ∞∑ n=0 rn 2n φ(2nx), where φ(x) = dist( x, Z), the distance from x to the nearest integer, and rn = ± 1 for each n. Such functions are referred to as signed Takagi functions . The case when rn = 1 for all n is the classical Takagi function, a well-known e"
+  },
+  {
+    "id": "16",
+    "label": "On the level sets of the Takagi-van der Waerden functions",
+    "urls": [
+      "https://arxiv.org/pdf/1312.2119"
+    ],
+    "errors": [],
+    "file": "16 - On the level sets of the Takagi-van der Waerden functions.pdf",
+    "pages": 17,
+    "sha256": "73ecb20d53f3178d753144cdb6b4b58a9746b61c152daf40e2efe2bcc6a612f8",
+    "source": "https://arxiv.org/pdf/1312.2119",
+    "sample": "arXiv:1312.2119v2 [math.CA] 11 May 2014 On the level sets of the Takagi-van der Waerden functions Pieter C. Allaart ∗ July 15, 2018 Abstract This paper examines the level sets of the continuous but nowh ere diﬀeren- tiable functions fr(x) = ∞∑ n=0 r−nφ(rnx), where φ(x) is the distance from x to the nearest integer, and r is an integer with r ≥ 2. It is shown, by using properties of a symmetric correlated random walk, that almost all lev"
+  },
+  {
+    "id": "17",
+    "label": "Hausdorff dimension of level sets of generalized Takagi functions",
+    "urls": [
+      "https://arxiv.org/pdf/1301.4747v2",
+      "https://arxiv.org/pdf/1301.4747"
+    ],
+    "errors": [
+      "The read operation timed out",
+      "curl: (56) schannel: server closed abruptly (missing close_notify)",
+      "curl: (22) The requested URL returned error: 404"
+    ],
+    "file": "17 - Hausdorff dimension of level sets of generalized Takagi functions.pdf",
+    "pages": 34,
+    "sha256": "f753d4b56f1a2ee53f1a36af5908711b36ff82a142dd4fc80d0b95847cb6b6b7",
+    "source": "https://arxiv.org/pdf/1301.4747v2",
+    "sample": "arXiv:1301.4747v2 [math.CA] 17 Oct 2013 Hausdorﬀ dimension of level sets of generalized Takagi functions Pieter C. Allaart ∗ May 7, 2018 Abstract This paper examines the Hausdorﬀ dimension of the level sets f −1(y) of continuous functions of the form f (x) = ∞∑ n=0 2−nωn(x)φ(2nx), 0 ≤ x ≤ 1, where φ(x) is the distance from x to the nearest integer, and for each n, ωn is a {−1, 1}-valued function which is constant on each interval [ j/2n"
+  },
+  {
+    "id": "18",
+    "label": "Local level sets of the Takagi-van der Waerden function - August preprint",
+    "urls": [
+      "https://arxiv.org/pdf/2508.21683"
+    ],
+    "errors": [],
+    "file": "18 - Local level sets of the Takagi-van der Waerden function - August preprint.pdf",
+    "pages": 10,
+    "sha256": "89f48c892969a672b4b8ed6cf52c9b2e67bde291b85617e7bef21fa6c2b84724",
+    "source": "https://arxiv.org/pdf/2508.21683",
+    "sample": "LOCAL LEVEL SETS OF THE T AKAGI-V AN DER W AERDEN FUNCTION LAI JIANG, TING-TING YING, AND YI-YANG ZHANG Abstract. In this paper, we investigate the Takagi-van der W aerden function, Tr(x) = ∞∑ n=0 φ(rnx) rn , x ∈ [0, 1], r ∈ Z+, where φ(x) = dist( x, Z) represents the distance from x to the nearest integer. Lagarias and Maddock [Level sets of the Takagi function: loc al level sets, Monatsh. Math. , 166 (2012), No. 2, 201–238] introduced"
+  },
+  {
+    "id": "19",
+    "label": "Local level sets of the Takagi-van der Waerden function - October preprint",
+    "urls": [
+      "https://arxiv.org/pdf/2610.08572",
+      "https://arxiv.org/pdf/2610.08572v1"
+    ],
+    "errors": [
+      "The read operation timed out"
+    ],
+    "file": "19 - Local level sets of the Takagi-van der Waerden function - October preprint.pdf",
+    "pages": 13,
+    "sha256": "9b80208c3d082781a08baf28776e4e3a66c2ea15c5577c2a51afc78f24e3c650",
+    "source": "https://arxiv.org/pdf/2610.08572",
+    "sample": "LOCAL LEVEL SETS OF THE T AKAGI–V AN DER W AERDEN FUNCTION LAI JIANG, TING-TING YING, AND YI-YANG ZHANG Abstract.In this paper, we investigate the Takagi–van der Waerden function, Tr(x) = ∞X n=0 ϕ(rnx) rn , x∈[0,1], r≥2, whereϕ(x) = dist(x,Z) represents the distance fromxto the nearest integer. Lagarias and Maddock [13] introduced the notion of local level sets for the classical Takagi functionT 2. They proved that ifyis uniformly distr"
+  },
+  {
+    "id": "20",
+    "label": "Weak tangent and level sets of Takagi functions",
+    "urls": [
+      "https://arxiv.org/pdf/1611.04172"
+    ],
+    "errors": [],
+    "file": "20 - Weak tangent and level sets of Takagi functions.pdf",
+    "pages": 14,
+    "sha256": "4f987605d118636b3596b20b431a31c7ffe110da41f5dcf20c00ea48f2df2477",
+    "source": "https://arxiv.org/pdf/1611.04172",
+    "sample": "arXiv:1611.04172v6 [math.CA] 1 May 2018 WEAK TANGENTS AND LEVEL SETS OF TAKAGI FUNCTIONS HAN YU ABSTRACT . In this paper we study some properties of Takagi functions and their level sets. We show that for Takagi functions Ta,b with parame- ters a, b such that ab is a root of a Littlewood polynomial, there exist large level sets. As a consequence we show that for some parameters a, b, the Assouad dimension of graphs of Ta,b is strictly l"
+  },
+  {
+    "id": "21",
+    "label": "Han and Schied - extrema of Takagi-Landsberg functions",
+    "urls": [
+      "https://arxiv.org/pdf/2001.01348"
+    ],
+    "errors": [],
+    "file": "21 - Han and Schied - extrema of Takagi-Landsberg functions.pdf",
+    "pages": 26,
+    "sha256": "17f94edfea888227a3c802365a46cc8f282ce5101fe3a5c506312d88d16f4900",
+    "source": "https://arxiv.org/pdf/2001.01348",
+    "sample": "Step roots of Littlewood polynomials and the extrema of functions in the Takagi class Xiyue Han∗ and Alexander Schied∗ January 5, 2020 Abstract We give a new approach to characterizing and computing the set of global maximizers and minimizers of the functions in the Takagi class and, in particular, of the Takagi–Landsberg functions. The latter form a family of fractal functions fα : [0, 1] → R parameterized by α∈ (−2, 2). We show that f"
+  },
+  {
+    "id": "22",
+    "label": "Slices of the Takagi function",
+    "urls": [
+      "https://arxiv.org/pdf/2305.08181",
+      "https://r-anttila.github.io/papers/takagi.pdf"
+    ],
+    "errors": [
+      "The read operation timed out"
+    ],
+    "file": "22 - Slices of the Takagi function.pdf",
+    "pages": 37,
+    "sha256": "7e7375875c6c53ab26c717b4b7f84b17496915fd389c0e0cad545a8189b5c006",
+    "source": "https://r-anttila.github.io/papers/takagi.pdf",
+    "sample": "SLICES OF THE TAKAGI FUNCTION ROOPE ANTTILA, BAL ´AZS B ´AR´ANY, AND ANTTI K ¨AENM¨AKI Abstract. We show that the Hausdorﬀ dimension of any slice of the Takagi function Tλ is bounded above by dimA(Tλ) − 1, and that the bound is sharp. The result is deduced from a statement on more general self-aﬃne sets, which is of independent interest. We also prove that if the lower pointwise dimension of every projection of the length measure on the"
+  },
+  {
+    "id": "23",
+    "label": "Monroe - Takagi function and binary digit identities",
+    "urls": [
+      "https://cs.uwaterloo.ca/journals/JIS/VOL27/Monroe/monroe2.pdf"
+    ],
+    "errors": [
+      "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>"
+    ],
+    "file": "23 - Monroe - Takagi function and binary digit identities.pdf",
+    "pages": 14,
+    "sha256": "16cad9b4b4f7669f9720a27094a59a675088f7ae00ce2a2b1a08d877604fd28c",
+    "source": "https://cs.uwaterloo.ca/journals/JIS/VOL27/Monroe/monroe2.pdf",
+    "sample": "23 11 Article 24.2.7 Journal of Integer Sequences, Vol. 27 (2024),2 3 6 1 47 Takagi Function Identities on Dyadic Rationals Laura Monroe 1 Ultrascale Systems Research Center Los Alamos National Laboratory Los Alamos, NM 87501 USA lmonroe@lanl.gov Abstract The number of unbalanced interior nodes of divide-and-conquer trees onn leaves is known to form a sequence of dilations of the Takagi function on dyadic rationals. We use this fact to "
+  },
+  {
+    "id": "24",
+    "label": "Allaart - expository article on Takagi level sets",
+    "urls": [
+      "https://static1.squarespace.com/static/6538839c6404f666732bc8ba/t/663307e1f16e1c4a35864157/1714620385891/V37SSart20pp21-26.pdf"
+    ],
+    "errors": [],
+    "file": "24 - Allaart - expository article on Takagi level sets.pdf",
+    "pages": 6,
+    "sha256": "7f61d09c4d781a9e0162f108358a104be0a99dd777ff1d2ef241cf7b48623d56",
+    "source": "https://static1.squarespace.com/static/6538839c6404f666732bc8ba/t/663307e1f16e1c4a35864157/1714620385891/V37SSart20pp21-26.pdf",
+    "sample": "Real Analysis Exchange Summer Symposium 2011, pp. 21–26 Pieter C. Allaart, Department of Mathematics, University of North Texas, 1155 Union Circle #311430, Denton, TX 76203-5017, U.S.A. email: allaart@unt.edu ON THE LEVEL SETS OF THE TAKAGI FUNCTION 1 Introduction. Takagi’s continuous nowhere diﬀerentiable function is deﬁned by T (x) = ∞∑ n=0 1 2nφ(2nx), (1) where φ(x) = dist(x, Z), the distance from x to the nearest integer. Since its "
+  },
+  {
+    "id": "25",
+    "label": "Level sets of the Takagi function - Hausdorff dimension",
+    "urls": [
+      "https://link.springer.com/content/pdf/10.1007/s00605-009-0109-z.pdf"
+    ],
+    "errors": [
+      "Remote end closed connection without response",
+      "HTML or other non-PDF",
+      "HTML or other non-PDF"
+    ]
+  },
+  {
+    "id": "26",
+    "label": "The Hausdorff Dimension of the Generalized Level Sets of Takagi's Function",
+    "urls": [
+      "https://projecteuclid.org/journals/real-analysis-exchange/volume-38/issue-2/The-Hausdorff-Dimension-of-the-Generalized-Level-Sets-of-Takagis/10.14321/realanalexch.38.2.0421.pdf"
+    ],
+    "errors": [
+      "HTML or other non-PDF",
+      "HTML or other non-PDF",
+      "HTML or other non-PDF"
+    ]
+  },
+  {
+    "id": "27",
+    "label": "Properties of the Takagi Function - 2006 manuscript",
+    "urls": [
+      "https://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.324.6728&rep=rep1&type=pdf"
+    ],
+    "errors": [],
+    "file": "27 - Properties of the Takagi Function - 2006 manuscript.pdf",
+    "pages": 29,
+    "sha256": "f7ff0667915ea3c925d30c8f3b52de7d5b9b9d90608732e1a2ed16f6594183fc",
+    "source": "https://web.archive.org/web/20210506162106/http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.324.6728&rep=rep1&type=pdf",
+    "sample": "Properties of the Takagi Function Zachary uaddock leptR of uathematics University of uichigan inn irborO uq Y]UTa —eptember WO VTT[ Abstract The Takagi function τ (x) is a continuous non-diﬀerentiable function on the unit interval deﬁned by T. Takagi in 1903. This paper studies properties of the graph and of the level sets τ (x) = y of this function. In particular, it proves a conjecture of Knuth which asserts that certain level sets fo"
+  },
+  {
+    "id": "28",
+    "label": "Allaart and Kawamura - extreme values of functions related to the Takagi function",
+    "urls": [
+      "https://sites.cos.unt.edu/~allaart/papers/extreme.pdf",
+      "https://math.unt.edu/~allaart/papers/extreme.pdf"
+    ],
+    "errors": [
+      "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
+    ],
+    "file": "28 - Allaart and Kawamura - extreme values of functions related to the Takagi function.pdf",
+    "pages": 44,
+    "sha256": "f52f0ae45ccbb92345004e188f593d6f5bfaccc33de383f81e73e827773859c4",
+    "source": "https://sites.cos.unt.edu/~allaart/papers/extreme.pdf",
+    "sample": "Under consideration for publication in Math. Proc. Camb. Phil. Soc. 1 Extreme values of some continuous nowhere diﬀerentiable functions By PIETER C. ALLAART and KIKO KAWAMURA University of North Texas † (Received ) Abstract We consider the functions Tn(x) deﬁned as the n-th partial derivative of Lebesgue’s singular function La(x) with respect to a at a = 1 2 . This sequence includes a multiple of the Takagi function as the case n = 1. W"
+  },
+  {
+    "id": "29",
+    "label": "Allaart - maxima of random Takagi functions",
+    "urls": [
+      "https://sites.math.unt.edu/~allaart/papers/random-takagi.pdf",
+      "https://math.unt.edu/~allaart/papers/random-takagi.pdf"
+    ],
+    "errors": [
+      "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
+    ],
+    "file": "29 - Allaart - maxima of random Takagi functions.pdf",
+    "pages": 33,
+    "sha256": "793789b441d1f868d5f1bf6e8ec6962d199da7f4d20998fb51fb62111412dbee",
+    "source": "https://sites.math.unt.edu/~allaart/papers/random-takagi.pdf",
+    "sample": "/x41/x63/x74/x61 /x4d/x61/x74/x68/x2e /x48/x75/x6e/x67/x61/x72/x2e/x2c /x31/x32/x31 /x28/x33/x29 /x28/x32/x30/x30/x38/x29/x2c /x32/x34/x33/x15/x32/x37/x35/x2e /x44/x4f/x49/x3a /x31/x30/x2e/x31/x30/x30/x37/x2f/x73/x31/x30/x34/x37/x34/x2d/x30/x30/x38/x2d/x37/x31/x31/x37/x2d/x37 /x46/x69/x72/x73/x74 /x70/x75/x62/x6c/x69/x73/x68/x65/x64 /x6f/x6e/x6c/x69/x6e/x65 /x53/x65/x70/x74/x65/x6d/x62/x65/x72 /x31/x39/x2c /x32/x30/x30/x38 /x44/x49/x53/"
+  },
+  {
+    "id": "30",
+    "label": "Liu and Li - Hausdorff dimension of local level sets of the Takagi function",
+    "urls": [
+      "https://link.springer.com/content/pdf/10.1007/s00605-015-0743-6.pdf"
+    ],
+    "errors": [
+      "HTML or other non-PDF",
+      "HTML or other non-PDF"
+    ]
+  },
+  {
+    "id": "31",
+    "label": "Takagi's function revisited from an arithmetical point of view",
+    "urls": [
+      "https://ijpam.eu/contents/2009-54-3/11/11.pdf"
+    ],
+    "errors": [],
+    "file": "31 - Takagi's function revisited from an arithmetical point of view.pdf",
+    "pages": 22,
+    "sha256": "87650bcd14e617b0997044e390077037e73972946dba8f85a7adde7fb0abba1e",
+    "source": "https://ijpam.eu/contents/2009-54-3/11/11.pdf",
+    "sample": "International Journal of Pure and Applied Mathematics ————————————————————————– V olume 54 No. 3 2009, 407-427 T AKAGI’S FUNCTION REVISITED FROM AN ARITHMETICAL POINT OF VIEW E. de Amo 1 §, J. Fern´ andez-S´ anchez2 1,2Department of Algebra and Mathematical Analysis University of Almer ´ ıa Almer ´ ıa, 04120, SPAIN 1e-mail: edeamo@ual.es Abstract: We revisite Takagi’s peculiar function T with the aid of arith- metical techniques (instea"
+  },
+  {
+    "id": "32",
+    "label": "Mauldin and Williams - On the Hausdorff dimension of some graphs",
+    "urls": [
+      "https://sites.itservices.cas.unt.edu/~mauldin/papers/no60.pdf"
+    ],
+    "errors": [],
+    "file": "32 - Mauldin and Williams - On the Hausdorff dimension of some graphs.pdf",
+    "pages": 12,
+    "sha256": "bfd90bb5b51bfda945d4f13f8d64946411fcd80e680460af4fd282e4ac7340ee",
+    "source": "https://sites.itservices.cas.unt.edu/~mauldin/papers/no60.pdf",
+    "sample": "{}"
+  },
+  {
+    "id": "33",
+    "label": "La funcion de Takagi",
+    "urls": [
+      "https://miscelaneamatematica.org/download/tbl_articulos.pdf2.87fe6ed0c334425d.363130352e706466.pdf"
+    ],
+    "errors": [],
+    "file": "33 - La funcion de Takagi.pdf",
+    "pages": 13,
+    "sha256": "2079b5c90cd216af6622c84ad7af4d5abf71da04b61cf38b0af9c213e2439e0c",
+    "source": "https://miscelaneamatematica.org/download/tbl_articulos.pdf2.87fe6ed0c334425d.363130352e706466.pdf",
+    "sample": "Miscel´anea Matem´atica 61 (2015) 43-55 SMM La funci´ on de Takagi Alejandra Gaitan Department of Mathematics Purdue University, West Lafayette, IN 47907-2067, USA ygaitanm@purdue.edu y Ricardo A. S´ aenz Facultad de Ciencias Universidad de Colima Colima, Mexico, 28045 rasaenz@ucol.mx Resumen La funci´ on de Takagi es un ejemplo de una funci´ on con- tinua que es no diferenciable en cada uno de los puntos de su dominio. En este art´ ıcu"
+  },
+  {
+    "id": "34",
+    "label": "An inequality for sums of binary digits, with application to Takagi functions",
+    "urls": [
+      "https://arxiv.org/pdf/1009.1308"
+    ],
+    "errors": [],
+    "file": "34 - An inequality for sums of binary digits, with application to Takagi functions.pdf",
+    "pages": 11,
+    "sha256": "7c397d322890d50f9ddcb07b348cfc01d9fbc32c9d7cda9254480a026988cb2e",
+    "source": "https://arxiv.org/pdf/1009.1308",
+    "sample": "arXiv:1009.1308v3 [math.CA] 27 Feb 2011 An inequality for sums of binary digits, with application to Takagi functions Pieter C. Allaart University of North Texas ∗ November 7, 2018 Abstract Let φ(x) = 2 inf {|x − n| : n ∈ Z}, and deﬁne for α > 0 the function fα(x) = ∞∑ j=0 1 2αj φ(2jx). Tabor and Tabor [ J. Math. Anal. Appl. 356 (2009), 729–737] recently proved the inequality fα ( x + y 2 ) ≤ fα(x) + fα(y)2 + |x − y|α, for α ∈ [1, 2]. B"
+  },
+  {
+    "id": "35",
+    "label": "Van der Waerden's pathological function",
+    "urls": [
+      "https://static.nsta.org/pdfs/QuantumV8N6.pdf"
+    ],
+    "source": "https://static.nsta.org/pdfs/QuantumV8N6.pdf",
+    "file": "35 - Van der Waerden's pathological function.pdf",
+    "pages": 8,
+    "sha256": "c30e245d861552272cfdfd925876c15e8308408e3cfcc15bd9fca9de960d0e27",
+    "sample": "Quantum 8(6), printed pp. 12–19; English translation of the 1982 Russian article. Extracted PDF pp. 14–21 of the NSTA issue.",
+    "errors": []
+  },
+  {
+    "id": "S1",
+    "label": "Lagarias - Kyoto lecture on the Takagi function and related functions",
+    "urls": [
+      "https://websites.umich.edu/lagarias/TALK-SLIDES/kyoto-takagi-2010dec.pdf"
+    ],
+    "errors": [],
+    "file": "S1 - Lagarias - Kyoto lecture on the Takagi function and related functions.pdf",
+    "pages": 64,
+    "sha256": "4bdb44602d1cfac1cc0cbd7ff70b32521037feae8c04aec3a998bbc0f4b4fae7",
+    "source": "https://websites.umich.edu/lagarias/TALK-SLIDES/kyoto-takagi-2010dec.pdf",
+    "sample": "The T akagi Function and Related Functions Je↵ Lagarias, University of Michigan Ann Arbor, MI, USA (December 14, 2010)"
+  },
+  {
+    "id": "S2",
+    "label": "Knuth - Generating All Combinations - author draft",
+    "urls": [
+      "https://cs.stanford.edu/~knuth/fasc3a.ps.gz",
+      "https://www-cs-faculty.stanford.edu/~knuth/fasc3a.ps.gz"
+    ],
+    "errors": [
+      "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>",
+      "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
+    ],
+    "file": "S2 - Knuth - Generating All Combinations - author draft.ps.gz",
+    "pages": null,
+    "sha256": "d590ed4604cdbea55da2ad363481b8b5a07739e77fa4f5d7673cc071957907a3",
+    "source": "https://cs.stanford.edu/~knuth/fasc3a.ps.gz",
+    "sample": "%!PS-Adobe-2.0\n%%Creator: dvips(k) 5.85 Copyright 1999 Radical Eye Software\n%%Title: fasc3a.dvi\n%%Pages: 65\n%%PageOrder: Ascend\n%%BoundingBox: 0 0 612 792\n%%EndComments\n%DVIPSWebPage: (www.radicaleye.com)\n%DVIPSCommandLine: dvips -D1200 -mode cgnszz fasc3a -o fasc3a.ps\n%DVIPSParameters: dpi=1200, compressed\n%DVIPSSource:  TeX output 2005.03.31:2323\n%%BeginProcSet: texc.pro\n%!\n/TeXDict 300 dict def TeXDict begin/N{def}def/B{bind def}N/S{exch}N/X{S\nN}B/A{dup}B/TR{translate}N/isls false N/vsize 11 ",
+    "pdf_copy": "S2 - Knuth - Generating All Combinations - author draft.pdf",
+    "pdf_pages": 65,
+    "pdf_sha256": "9e538834297d8f946ca23cd4f8e20b2f3b8642e062f62098e431079a9987b751"
+  }
+]

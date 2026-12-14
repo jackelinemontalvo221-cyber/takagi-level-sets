@@ -1,0 +1,4 @@
+{"odd_part": 1, "height": 4194304, "outward": 2097152, "returned": 2077898, "midpoint": 14, "periodic": 19240, "undecided": 0, "sample_undecided_v_at_H": [], "max_slope_visited": 4194747, "max_cycle_test_steps": 105953, "seconds": 28.745}
+{"odd_part": 3, "height": 4194304, "outward": 4194305, "returned": 4187509, "midpoint": 0, "periodic": 6796, "undecided": 0, "sample_undecided_v_at_H": [], "max_slope_visited": 4194991, "max_cycle_test_steps": 132059, "seconds": 16.837}
+{"odd_part": 5, "height": 4194304, "outward": 8388610, "returned": 8364429, "midpoint": 0, "periodic": 24181, "undecided": 0, "sample_undecided_v_at_H": [], "max_slope_visited": 4194913, "max_cycle_test_steps": 141923, "seconds": 51.93}
+{"odd_part": 7, "height": 4194304, "outward": 12582915, "returned": 12539713, "midpoint": 0, "periodic": 43202, "undecided": 0, "sample_undecided_v_at_H": [], "max_slope_visited": 4194923, "max_cycle_test_steps": 265425, "seconds": 141.746}

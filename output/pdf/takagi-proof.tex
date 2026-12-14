@@ -1,0 +1,328 @@
+\documentclass[UTF8,zihao=-4,fontset=fandol,a4paper]{ctexart}
+\usepackage[top=23mm,bottom=23mm,left=22mm,right=22mm]{geometry}
+\usepackage{amsmath,amssymb,booktabs,tabularx,xcolor}
+\definecolor{ink}{HTML}{152E40}
+\definecolor{teal}{HTML}{006F69}
+\definecolor{light}{HTML}{ECF6F5}
+\definecolor{soft}{HTML}{506474}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\linespread{1.18}
+\pagestyle{empty}
+\raggedbottom
+\setlength{\emergencystretch}{20pt}
+\newcommand{\tagline}[1]{{\sffamily\bfseries\color{teal}\small #1\par}\vspace{1mm}}
+\newcommand{\heading}[1]{{\sffamily\bfseries\color{ink}\fontsize{19}{25}\selectfont #1\par}\vspace{1mm}}
+\newcommand{\subt}[1]{\par\vspace{2pt}{\sffamily\bfseries\color{teal}\large #1\par}\nopagebreak}
+\newcommand{\chapterpage}[2]{\newpage\tagline{#1}\heading{#2}}
+\newcommand{\card}[1]{\par\vspace{2pt}\begingroup\setlength{\fboxsep}{9pt}%
+\colorbox{light}{\parbox{\dimexpr\linewidth-18pt\relax}{#1}}\endgroup\par\vspace{2pt}}
+\newcommand{\bword}[1]{\texttt{#1}}
+\newcommand{\D}{\mathcal D}
+\newcommand{\cH}{\mathcal H}
+\newcommand{\F}{\mathcal F}
+\newcommand{\R}{\mathbb R}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\dd}{\operatorname{dist}}
+\newcommand{\M}{\mathcal M}
+\newcommand{\one}{\mathbf1}
+\newcommand{\aux}{X}
+\newcommand{\val}{\operatorname{ord}_2}
+\renewcommand{\arraystretch}{1.22}
+\AtBeginDocument{\setlength{\abovedisplayskip}{6pt}\setlength{\belowdisplayskip}{6pt}\setlength{\abovedisplayshortskip}{4pt}\setlength{\belowdisplayshortskip}{5pt}}
+\begin{document}
+\color{ink}
+\tagline{研究手稿\quad 2026 年 12 月 12 日}
+{\sffamily\bfseries\fontsize{24}{33}\selectfont 高木函数的可数无穷水平集\par}
+{\sffamily\color{teal}\fontsize{15}{21}\selectfont 高度集合的满维性与指定分母上的有理高度\par}
+\vspace{3mm}
+对于经典高木函数，记
+\[
+ T(x)=\sum_{j\ge0}2^{-j}\dd(2^jx,\mathbb Z),\qquad
+ L(y)=\{x\in[0,1]:T(x)=y\}.
+\]
+把恰有可数无穷多个原像的高度组成的集合记为 $S_{\rm co}$。用 $L(y)'$ 表示聚点集。我们研究的是哪些纵坐标具有这种性质，以及它们在给定分母的有理数中能出现多少次。
+\card{\textbf{定理一\quad 满维性}\quad 对每个正整数 $m$，
+\[
+ \dim_H\{y\in S_{\rm co}:\#L(y)'=2m\}=1 .
+\]
+这个集合包含一个维数为 $1$ 的紧集，其中每个高度及其全部原像均为无理数。}
+\card{\textbf{定理二\quad 指定完整分母}\quad 记 $N_{2m}(Q)$ 为上述高度中既约分母恰为 $Q$、全部原像为有理数的高度个数。存在绝对常数 $c,C>0$，使每个充分大的偶数 $n$、每个 $1\le m\le 2^{n/52}$ 和每个整数 $h\ge0$ 都满足
+\[
+ N_{2m}\big(2^h(2^n-1)\big)\ \ge\
+ c\,2^{\,n-Cn\log\log n/\log n-26\lfloor\log_2 m\rfloor}
+                  \frac{2^h}{(1+h)^{3/2}}.
+\]
+特别地，固定 $m$ 时，单在奇分母 $q=2^n-1$ 上就有 $q^{1-o(1)}$ 个这样的高度。}
+\subt{为什么会恰好可数无穷}
+每次读完一块纵坐标数位，一条横路径可以留在原状态，也可以选择两条出口之一。退出的路径此后只有一种延拓。永远不退出的路径给出唯一的聚点。下图画的是普通水平集左侧的一份解集。
+\vspace{30mm}
+
+{\small\color{soft}这是我的推断，不是文献里的原话。本文为研究草稿，开放问题及已知结果的出处见第 10 页。未作发表优先权判断。}
+
+\chapterpage{01\quad 基本方程}{怎样逐位排除额外的原像}
+记 $F_d(t)=T(t)+dt$。横坐标先读一位 $b\in\{0,1\}$ 时，定义式给出
+\[
+ 2F_d((b+t)/2)=(d+1)b+F_{d+1-2b}(t).                     \tag{1}
+\]
+下文中的纵坐标不属于 $\{a/2^k:a\in\mathbb Z,\ k\ge0\}$。二进有理横坐标的函数值必为二进有理数，所以不存在横坐标端点重计。
+
+\subt{正斜率内的唯一延拓}
+写 $\phi(t)=\dd(t,\mathbb Z)$。直接分段得 $\phi(t)+\phi(2t)/2\le1/2$，按相邻两项分组即得 $T\le2/3$。将 $T(t)$ 写成 $T(1-t)$，前 $d$ 项各至多为 $1-t$，所以
+\[
+                 0\le F_d(t)\le d+(2/3)2^{-d}\qquad(d\ge0).
+\]
+由连续性及两端的函数值，$[0,d]$ 中的目标都有解。若 $d\ge1,\ 0<u<d$，称 $F_d(t)=u$ 为正内点方程。读一位后，恰有一支仍是正内点。若 $2u<d+1$，读 0。若 $2u>d+1$，读 1，此时 $d\ge2$。等号由纵坐标限制排除。反过来，只要父斜率为正，给正内点后继反添对应横位，式 (1) 就使父目标也严格落在正内点内。
+
+第一种情形不可能读 1。第二种情形读完 1 后记 $j=d-1$，$v=2u-d-1$。若还有读 0 的解，上界要求
+\[
+                          v\le(2/3)2^{-(j+2)}.                \tag{2}
+\]
+\card{\textbf{排除分岔的办法}\quad 若该 1 后的 $j+2$ 位内还有一个 1，则余横坐标 $t\ge2^{-(j+2)}$，所以 $v=F_j(t)\ge j2^{-(j+2)}$，与 (2) 矛盾。}
+\subt{按纵坐标的数位精确计重}
+状态 $(d,k)$ 代表方程 $F_d(t)=k+\alpha$，其中 $0<\alpha<1$ 是未读的纵坐标小数。读纵位 $a$，令 $z=2k+a$。若 $d>0$，横位 0 与 1 分别给出
+\[
+                    (d+1,z),\qquad (d-1,z-d-1).              \tag{3}
+\]
+若 $d=0$，利用 $T(t)=T(1-t)$，两个半区间给两份 $(1,z)$。对整数部分为 $j$、斜率为 $e$ 的后继，只在 $j<0$ 或 $j>e$ 时删除。保留边界 $j=e$ 到整段词的末尾。以下短词表中所有末态都在正内点，故有解，反用 (1) 即说明每个留下的前缀都真实可行。不同前缀即使合到同一个状态，也分别计数。
+
+\chapterpage{02\quad 三个短纵词}{把一次退出变成两个孤立点}
+令 $A=(2,1),\ B=(6,5)$。对纵位词采用等宽字形。下列三个词分别控制分岔、进入与离开长路径。
+\begin{center}
+\begin{tabular}{clc}
+\toprule
+记号&纵词&长度\\
+\midrule
+$C$&\bword{100001100111111101}&18\\
+$U$&\bword{101000101000001000100000011101}&30\\
+$R$&\bword{000111111111111111110101}&24\\
+\bottomrule
+\end{tabular}
+\end{center}
+按 (3) 逐位代入，得到每个初态的完整末态及重数。
+\begin{center}
+\begin{tabular}{cll@{\hspace{9mm}}ll}
+\toprule
+纵词&第一初态&末态&第二初态&末态\\
+\midrule
+$C$&$A$&$A+2B$&$B$&$B$\\
+$U$&$A$&$(10,1)$&$B$&$(24,3)$\\
+$R$&$(10,5)$&$A$&$(24,11)$&$B$\\
+\bottomrule
+\end{tabular}
+\end{center}
+为使表格可独立核算，以下给出完整的整数递推。每个词只需从表中给定的初态各做一次。用同一个循环也可以核对第 6 至第 8 页的短词。
+\begingroup\small
+\begin{verbatim}
+M = {start: 1}
+for a in word:
+    N = Counter()
+    for (d,k), mult in M.items():
+        z = 2*k + int(a)
+        children = ((d+1,z), (d-1,z-d-1)) if d else ((1,z),(1,z))
+        for e,j in children:
+            if 0 <= j <= e:
+                N[e,j] += mult
+    M = N
+\end{verbatim}
+\endgroup
+这里 \bword{Counter()} 是初始各项均为零的整数计数表。以下要构造许多相同长度的纵词 $V$，每个都把 $(10,1),(24,3)$ 无分岔地送到 $(10,5),(24,11)$。这样每个 $CUVR$ 都给
+\[
+                     A\longmapsto A+2B,\qquad B\longmapsto B.
+\]
+从 $A$ 永留有一条路径。若第 $i$ 个块首次转入 $B$，就有两条路径，之后无法再分岔。第 $i$ 次退出的位置随 $i$ 增大趋向永留解。为取得满维数，需要可任选的 $V$ 有接近全部二进词的指数增长率。
+
+\linespread{1.30}\selectfont
+\chapterpage{03\quad 共同的纵坐标小数}{任意平衡词都能放入两条横路径}
+两条横路径的斜率分别为 $d,e$，目标之差为 $\Delta=F_e(t_2)-F_d(t_1)$。分别读横位 $b,c$ 时，由 (1) 知
+\[
+ (d,e,\Delta)\longmapsto
+  (d+1-2b,\ e+1-2c,\ 2\Delta-(e+1)c+(d+1)b).               \tag{4}
+\]
+取偶数 $l\ge74$，正整数 $r$。记 $[a]_j$ 为整数 $a$ 补足 $j$ 位的二进词。置
+\[
+ D=64(2^l-1),\qquad P=[55\cdot2^{l-2}+4]_{l+7},\qquad
+ Q=0^{(l+56)/2}1^{(l-74)/2}.
+\]
+词的盈余是零的个数减一的个数。$P$ 有 6 个 1，盈余 $l-5$。$Q$ 长 $l-9$，盈余 65。任选 $r$ 个长度 $l-2$ 的平衡词 $W_i$，即零与一的个数相同。无需限制其中的前缀。以下按行连接，两条路径初始数据为 $(10,24,2)$。
+\begin{center}\small
+\begin{tabular}{lll}
+\toprule
+第一条横词&第二条横词&该段结束时的 $(d,e,\Delta)$\\
+\midrule
+$(001)^{D-l-12}$&同左&$(D-l-2,D-l+12,2)$\\
+$P0^7$&$P1^7$&$(D,D,64)$\\
+$W_i01\ (1\le i\le r)$&$W_i10$&每次回到 $(D,D,64)$\\
+$Q0\,1^8$&$Q1\,0^8$&$(D+58,D+72,6)$\\
+$(011)^{D+48}$&同左&$(10,24,6)$\\
+\bottomrule
+\end{tabular}
+\end{center}
+\textbf{上升与下降。}当 $e-d=14$，共读 $b$ 使差变为 $2\Delta-14b$。共读 001 的差依次为 $2,4,8,2$，两斜率都增一。共读 011 的差依次为 $6,12,10,6$，两斜率都减一。
+
+\textbf{接入。}读完 $P$ 两斜率为 $D-7,D+7$，差为 $2^{l+8}-14(55\cdot2^{l-2}+4)=127\cdot2^{l-1}-56$。末七位第一条全 0，第二条全 1，因此将差乘 128 再减 $127(D+7)+7$，得 64。
+
+\card{\textbf{自由选择。}共读 $W_i$ 时两斜率始终相同，差逐位翻倍。末两位分读 01 与 10 时将差乘四再减 $D$。整段的差恰好回到 $2^l\cdot64-D=64$。}
+\textbf{离开。}共读 $Q$ 后两斜率都是 $D+65$。末九位的整数依次为 255、256。相邻小格的斜率为 $9-2\cdot8=-7$，故 $2^9(T(255/512)-T(256/512))=7$。迭代 (1) 得差为 $2^l\cdot64-(D+65)+7=6$。末九位的盈余依次为 $-7,7$，故末斜率如表。
+
+\chapterpage{04\quad 无遗漏与单射}{为什么这些横词给出不同的纵词}
+\subt{从末端反推，两个整数部分都正确}
+上一页的两段横词等长，长度记为 $M$。取任意不属于二进有理数的 $0<\theta<1$。用 $0.R\theta$ 表示先写词 $R$，再写 $\theta$ 的所有二进小数位。令 $\rho=0.R\theta$，在两条横路径的末端指定
+\[
+                   u_1=5+\rho,\qquad u_2=11+\rho .
+\]
+两者都是相应斜率下的正内点，差恰为 6。反用 (1)，沿途全为正内点。(4) 对差是可逆仿射式，故反推起始差恰为 2。
+
+第一条至少以三次 001 开头。比较 $1/7=0.\overline{001}$，按三位求和得到 $T(1/7)=22/49$，故 $F_{10}(1/7)=92/49$。前九位读完，两者的斜率都是 13。由 (1)，第一条的起始目标与 $92/49$ 相差至多
+\[
+                       (13+2/3)2^{-9}<6/49 .
+\]
+因此起始目标在 1 与 2 之间，另一条的整数部分就是 3。第一条起始目标具有 $2^{-M}(a+\rho)$ 的形式，整数 $a$ 由横词决定。于是两条起始目标的小数部分都等于 $0.VR\theta$，其中 $V=[a-2^M]_M$ 与 $\theta$ 无关。这给出了所需的共同纵词。
+\subt{正内点之外没有额外分支}
+读 0 且后继仍为正内点时，另一支不可行。读 1 时使用 (2)。在连续的 001 内，到下一位 1 至多三位。在连续的 011 内至多两位，两段的后继斜率都至少为 10。
+
+从上升段最后一个 1 起，到离开段的末位止，每个 1 后到下一位 1 至多 $2l+30$ 位。因为接入、每个自由块和离开段均含 1，单段长至多 $l+14$。这些位置的斜率至少为 $D-2l-20>2l+30$。最后一次 011 的末位后目标已经是 $5+\rho$ 或 $11+\rho$，也直接排除 (2)。这样逐位覆盖了所有可能分岔处。
+\subt{不同选择不会投影到同一个纵词}
+若两组 $W_1,\ldots,W_r$ 给出同一个 $V$，固定同一个 $\theta$，便从相同的第一条起始目标产生两种横前缀。它们在首次相异处都要保持正内点，与第 2 页的唯一选边规则矛盾。因此每一组平衡词都贡献一个不同的 $V$。这正是从横路径计数转到高度计数所需的单射。
+
+\chapterpage{05\quad 定理一}{从可数多个原像到满维的高度集}
+选定 $l,r$ 后，允许全部 $CUVR$ 任意无限拼接，得到小数 $\alpha$。每块都含 0 和 1，故所有余尾都没有二进表示歧义。从 $B$ 出发，每个块只有一个横前缀，嵌套闭区间直径趋零，故恰有一解。从 $A$ 出发有唯一永留解，其余按首次退出时刻各有两个解。退出后在自己的横柱内唯一，故为孤立点。退出越迟，与永留解共有的横前缀越长，故其聚点恰为永留解。
+
+普通高度 $y=(1+\alpha)/4$ 小于 $1/2$。在 $[1/4,3/4]$ 上，高木级数前两项之和等于 $1/2$，故中间无解。最左四分之一区间给 $F_2=1+\alpha$，右侧为其镜像。由此 $L(y)$ 恰可数无穷，聚点恰有两个。
+\subt{二进柱上的维数}
+按第 3、4 页相加，块长和块数为
+\[
+ N=6D-l+194+rl,\qquad K=\binom{l-2}{(l-2)/2}^{r}.
+\]
+第 $j$ 级有 $K^j$ 个长 $2^{-jN}$ 的二进区间。各块均匀独立选取时，这一级每柱质量 $K^{-j}$。长至多 $2^{-jN}$ 的区间至多与两柱内部相交，端点无质量。比较相邻两级即得维数 $\log_2K/N$，仿射变换到 $y$ 保持维数。先固定 $l$ 令 $r$ 趋于无穷，得到下界
+\[
+ \frac1l\log_2\binom{l-2}{(l-2)/2}
+           \ge1-\frac{2+\log_2(l-1)}l .
+\]
+再令 $l$ 趋于无穷，得维数 1。
+\subt{单个紧集与任意个数的聚点}
+选 $l_i\to\infty$ 及 $r_i$ 使 $\log_2K_i/N_i\to1$。每组使用有限多次，截至第 $i$ 组的总长度至少为 $iN_{i+1}$。所有选择的紧乘积映成紧集。任意深度 $n$ 的二进柱中，读完的整词总长为 $n-o(n)$，各词的对数块数之和也是 $n-o(n)$。故质量至多 $2^{-n+o(n)}$，一致给出每个 $s<1$ 的维数下界。
+
+若 $\alpha$ 有理，从 $B$ 出发必有两个块边界的余数相同。唯一延拓使此后斜率周期有界，与升至 $64(2^{l_i}-1)$ 矛盾。有理横坐标的倍增余尾最终周期，故 $T$ 值有理。于是上述紧集的全部高度和全部原像都无理。
+
+由 (3)，1111 将 $A,B$ 都送到单份 $A$，10011101 交换 $A,B$。在 $\alpha$ 前接 $C^j1111$ 或 $C^j10011101$，从 $A$ 分别得到 $(2j+1)A$ 或 $2jA+B$。普通高度有镜像两份，便实现所有 $2m$。前接固定词是非退化仿射变换，保留紧性、维数与无理性。
+
+\chapterpage{06\quad 指定有理高度的聚点数}{一段长度只随 $\log m$ 增长的纵词}
+要同时控制分母与聚点数，需要一个纵词，在普通高度入口给出 $2m$ 份会积聚的路径，而作为周期的一部分时保持原来的两条路径。令 $O=(0,0),X=(4,1)$。使用下面的五个词。所有转移都可用第 3 页的循环逐行核对。
+\begin{center}\small
+\begin{tabular}{llcl}
+\toprule
+记号&纵词&初态顺序&对应末态\\
+\midrule
+$Z$&\bword{0001110001}&$A,B$&$(6,3),(6,1)$\\
+$G$&\bword{111101111111}&$A,(6,3),(6,1)$&$A,B,X$\\
+$H_0$&\bword{1000010011111111010101}&$A,B,X$&$2A+X,B,X$\\
+$H_1$&\bword{10000100010010110101111101}&$A,B,X$&$2A+B,B,X$\\
+$T_*$&\bword{111101}&$A,B,X$&$A,A,B$\\
+\bottomrule
+\end{tabular}
+\end{center}
+设 $s=\lfloor\log_2m\rfloor$，写 $m=2^s+\sum_{i=0}^{s-1} b_i2^i$。从最低位开始，省去最高位 1，依次取
+\[
+ M=H_{b_0}H_{b_1}\cdots H_{b_{s-1}}T_* ,\qquad e_m=2^{s+1}-1-m .
+\]
+每个 $H$ 固定 $B,X$，而将每份 $A$ 变成两份 $A$ 及由该位决定的一份 $B$ 或 $X$。故读完前 $j$ 个 $H$，起初的一份 $A$ 变成
+\[
+  2^j A+\Big(\sum_{i<j}b_i2^i\Big) B+
+            \Big(\sum_{i<j}(1-b_i)2^i\Big) X .
+\]
+再读 $T_*$ 可知 $M$ 使 $A\mapsto mA+e_mB,\ B\mapsto A,\ X\mapsto B$。当 $m=1$ 时直接取 $M=T_*$。由于 $ZG$ 将 $A,B$ 送往 $B,X$，整个 $ZGM$ 唯一固定 $A,B$。其长度 $a_m$ 为偶数，且 $28\le a_m\le28+26s$。
+
+\subt{怎样选定周期的总长}
+给定充分大的偶数 $n$，取 $l$ 为不超过 $\log_2 n-2\log_2\log_2 n$ 的最大偶数，故最终 $l\ge74$。令 $t=\lfloor\sqrt n\rfloor$，选取
+\[
+ r=\left\lfloor\frac{n-a_m-8t-(6D-l+194)-4}{l}\right\rfloor .
+\]
+因为 $26s\le n/2$，$D=O(n/(\log n)^2)$，所以 $r\ge1$。去掉 $CUVR$、$ZGM$ 和 $8t$ 位后的剩余长度是 $[4,l+4)$ 内的偶数，可写为 $4a+6b$，其中 $a,b$ 为非负整数。这些参数均在选择具体平衡词之前固定。
+
+\chapterpage{07\quad 保证分数既约}{怎样避开 $2^n-1$ 的所有素因子}
+令 $q=2^n-1$。由 (3)，四个词 0101、011101、01111101、10111101 都各自唯一固定 $A,B$。取
+\[
+ D_0=CUVR(0101)^a(011101)^b Z_1\cdots Z_t,\qquad
+ \alpha=0.\overline{D_0 Z G M}=u/q,
+\]
+其中 $Z_i$ 自由取后两个 8 位词。周期长为 $n$，$u$ 为周期的二进整数。每周期仍有 $A\mapsto A+2B,\ B\mapsto B$。由自由词计数，
+\[
+ \log_2\#\{V\}\ \ge\ r(l-2-\log_2(l-1))
+ \ \ge\ n-26s-O(n\log\log n/\log n).
+\]
+固定 $V$ 后等概率独立地选 $Z_i$。因两词整数差为 64，从右向左编号得
+\[
+ u=u_0+2^{a_m+6}\sum_{j=0}^{t-1}\epsilon_j256^j,\qquad \epsilon_j\in\{0,1\}.
+\]
+
+\textbf{大素因子。}对每个 $p\mid q,\ p>n^{32}$，只放开最右边 $k=\lfloor4\log_2n\rfloor$ 个选择。相应的 256 进整数互异且小于 $256^k\le n^{32}$，最多一种使 $p\mid u$。素因子数至多 $n$，这类坏事件并集的概率至多 $2/n^3$。
+
+\textbf{小模数。}对奇数 $d>1$ 及 $1\le j<d$，有
+\[
+ \left|\mathbb E\exp(2\pi i j u/d)\right|
+   =\prod_{v=0}^{t-1}\left|\cos(\pi j2^{a_m+6}256^v/d)\right|.
+\]
+每 $b_d=2+\lceil\log_{256}d\rceil$ 个连续因子中，至少有一个余数距整数不小于 $1/512$。否则距整数的距离从至少 $1/d$ 起连续乘 256，矛盾。记 $\rho=\cos(\pi/512)<1$，对全部频率取平均，利用等比级数正交性即有
+$|\mathbb P(d\mid u)-1/d|\le\rho^{\lfloor t/b_d\rfloor}$。
+
+\textbf{截断容斥。}取不小于 $20\log(n+1)$ 的最小奇数 $k'$。对 $p\mid q,\ p\le n^{32}$ 的坏事件做 $k'$ 阶容斥，得到全不发生的概率下界。因为恰中 $j\ge1$ 项时，截断权为 $-\binom{j-1}{k'}\le0$。所用模数 $d\le n^{32k'}$，至多 $(n+1)^{k'+1}$ 项，故换成 $1/d$ 的总误差为 $o(n^{-2})$。
+
+写 $\lambda=\sum_p1/p\le\log(n+1)$，这里仍限于小素因子。截断余项绝对值至多 $\sum_{j>k'}\lambda^j/j!\le\sum_{j>k'}(e/20)^j=o(n^{-2})$。按递增次序第 $i$ 个素数至少为 $i+1$，所以完整乘积 $\prod_p(1-1/p)\ge1/(n+1)$。扣除两项误差和大素因子后，互素概率至少为 $1/(2(n+1))$。每个 $V$ 都能选出一个既约周期。
+
+\chapterpage{08\quad 定理二}{精确控制二次指数及其计数因子}
+写 $Z=Z_-01,\ G=G_-1$。上横线只覆盖周期。先取
+\[
+ y_h=\begin{cases}
+ 0.(01)^{h/2}\,\overline{01\,G M D_0 Z_-}, &h\ \text{偶},\\
+ 0.(01)^{(h-1)/2}0\,\overline{1\,M D_0 Z G_-}, &h\ \text{奇}.
+ \end{cases}
+\]
+周期只是循环移位，周期分子模 $q$ 乘了一个 2 的幂，仍与 $q$ 互素。当 $h>0$ 时，前缀末位与周期末位相反，故高度分子为奇数，完整既约分母为 $2^h q$。由 (3)，纵词 01 将 $O,A$ 分别送到 $2A,A$。所以两种情况在 $M$ 之前都得到 $2A$，之后为 $2mA+2e_mB$，余尾就是 $\alpha$。恰有 $2m$ 个聚点。每个解最多一次退出，之后重复唯一横前缀，遇反射至多再把周期加倍，因此所有原像有理。
+
+\subt{放开长前缀，保持同一分母}
+令 $H=2\lfloor h/2\rfloor$，先假定 $H$ 足够大。把上式开头的 $H$ 位改为由横前缀
+\[
+                w=00\,0^K W1^K,\qquad N=|W|=H-2-2K
+\]
+决定的纵词。这里 $K$ 是充分大的固定整数，$W$ 为长度 $N$ 的非负平衡词。设原来删去 $H$ 位后的纵尾为 $\beta$，在横前缀末端接 $F_2=1+\beta$。按 (1)，新高度为 $2^{-H}(A(w)+1+\beta)$，$A(w)=2^HT(0.w)$。其整数码 $A(w)+1$ 为奇数，因为 $A(w)$ 的 $H$ 个距整项缩放成整数后与 $[w]_2$ 同奇偶，且 $H$ 偶。分母条件保持。两种情形均从 $A$ 按剩余的 01 进入原构造。
+
+若 $W$ 里任一 1 后总斜率为 $j$，要求接下来 $j+2$ 位不能全为零。固定的 $1^K$ 中最后一位后目标大于 1。因此 (2) 排除全部额外解，首位后的正内点又给高度小于 $1/2$，只留两份镜像。由正内点唯一选边可恢复整个 $w$，再恢复 $\beta$，所以对 $W,V$ 同时为单射。
+
+\textbf{合格词数。}非负平衡词数为 $\binom N{N/2}/(N/2+1)\asymp 2^N/(N+1)^{3/2}$。反射原理给长度 $i$、末高 $s$ 的非负词数至多 $C_0(s+1)2^i/(i+1)^{3/2}$。若此后违规，已确定 $b=K+s+4$ 个零，余下 $t=N-i-b$ 位须从 $s+b$ 回零，所以 $t\ge s+b$，$b\le N/2$。对反向后缀用同一界，乘积再对 $i$ 求和，以 $i,t$ 至少一个不小于 $N/4$ 得总数至多 $C_1(s+1)(s+b+1)2^{N-b}/(N+1)^{3/2}$。再对 $s$ 求和，违规比例为 $O((K+1)2^{-K})$。固定大 $K$，保留至少一半。小 $H$ 由页首构造覆盖，结合第 8 页即得定理二。
+
+\linespread{1.19}\selectfont
+\chapterpage{09\quad 例子与核查}{一个可以直接复算的 44 位周期}
+取 $J=0010011111$。用第 3 页的递推可得 $J$ 唯一固定 $A,B$，从 $O$ 读 $J$ 则得到 $2A$。取周期词为 $C$、两次 10111101 和 $J$ 的连接。于是
+\[
+ \alpha=0.\overline{10000110011111110110111101101111010010011111}
+        =\frac{9242618033311}{17592186044415}.
+\]
+周期分子与 $q=2^{44}-1$ 互素。从 $O$ 读 01 或 001111 也都得到 $2A$。将三个不同前缀接到 $\alpha$ 前，就能在以下完整既约分母上得到恰有两个聚点、原像恰可数无穷且全部有理的普通高度。
+\begin{center}\small
+\begin{tabular}{cllc}
+\toprule
+二次指数&高度写法&最简分数&带符号图顶点数\\
+\midrule
+0&$0.J\alpha$&$2740625194429/17592186044415$&192\\
+1&$0.01\alpha$&$13417402038863/35184372088830$&190\\
+2&$0.001111\alpha$&$17070338043721/70368744177660$&200\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\subt{结论的范围}
+第一个定理刻画恰可数无穷水平集的高度集合有多大。它没有给出所有这些高度的逐点分类。第二个定理对一整族预先指定的分母给出构造。它也没有给出对任意有理高度都能停机的判定算法。两个定理都不排除有人已经得到相同或更强的结论。
+
+文献 [1] 的问题 6.1 涉及恰可数无穷水平集的高度描述，[2] 评注 4.8(a) 也提出相关问题。对于早期证明中的集合分解应结合 [3] 的勘误。文献 [4] 第 15 节第 5 问讨论的是有理高度中哪些给出不可数水平集。文献 [5] 的定理 1 研究每种正偶数有限基数所对应的高度集的正测度性。本文没有借助该正测度性推断有理格点的行为。
+
+\subt{文献与复核材料}
+{\small
+[1] P. C. Allaart and K. Kawamura. \textit{The Takagi function: a survey}. arXiv:1110.1691, p. 30.\\
+{}[2] P. C. Allaart. \textit{How large are the level sets of the Takagi function?} arXiv:1102.1616.\\
+{}[3] P. C. Allaart. \textit{Correction and strengthening of “How large are the level sets of the Takagi function?”} arXiv:1306.0167.\\
+{}[4] J. C. Lagarias. \textit{The Takagi Function and Its Properties}. arXiv:1112.4205.\\
+{}[5] L. Jiang. \textit{Positive measure and level sets of the Takagi function}. arXiv:2609.34377.
+
+附带整数程序位于项目的“计算”目录。短纵词与长段恒等式见 \bword{verify\_full\_dimension.py}，预定聚点数见 \bword{inverse49\_binary\_multiplicity.py}，本页短周期见 \bword{verify\_prescribed\_denominators.py}。程序仅辅助复核，不承担无穷参数上的归纳。}
+\end{document}

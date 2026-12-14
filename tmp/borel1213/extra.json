@@ -1,0 +1,14 @@
+[
+ [
+  "arall",
+  "https://export.arxiv.org/api/query?search_query=%28ti%3ATakagi+OR+ti%3ADelange+OR+abs%3A%22Takagi+function%22%29&sortBy=submittedDate&sortOrder=descending&start=40&max_results=100",
+  144180,
+  "9f9b8a318ea4367d2c19ac429988e76804dc9708c76ffd4f35da7a1df9e65efd"
+ ],
+ [
+  "ar3",
+  "https://export.arxiv.org/api/query?search_query=%28abs%3A%22level+sets%22+OR+abs%3A%22preimages%22+OR+abs%3A%22indicatrix%22+OR+abs%3A%22fibers%22+OR+abs%3A%22fibres%22%29+AND+%28abs%3A%22non-Borel%22+OR+abs%3A%22complete+analytic%22+OR+abs%3A%22analytic+complete%22+OR+abs%3A%22coanalytic+complete%22+OR+abs%3A%22uncountable+order%22%29&sortBy=relevance&max_results=70",
+  18015,
+  "94c336a5411a0d6153c2873a91705fc0d7a2eb8a1ac69645cefb75cfe82cb1ad"
+ ]
+]

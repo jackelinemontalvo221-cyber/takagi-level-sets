@@ -1,0 +1,357 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/ev9uVa077nT/jiZQAJ3VS3Z4qJs</id>
+  <title>arXiv Query: search_query=(abs:"Takagi function" OR abs:"Delange function" OR ti:"Takagi" OR abs:"blancmange function") AND (abs:"Borel" OR abs:"level sets" OR abs:"uncountable" OR abs:"countably" OR abs:"cardinalities")&amp;id_list=&amp;start=0&amp;max_results=100</title>
+  <updated>2026-12-13T08:33:35Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=(abs:%22Takagi+function%22+OR+(abs:%22Delange+function%22+OR+(ti:%22Takagi%22+OR+abs:%22blancmange+function%22)))+AND+(abs:%22Borel%22+OR+(abs:%22level+sets%22+OR+(abs:%22uncountable%22+OR+(abs:%22countably%22+OR+abs:%22cardinalities%22))))&amp;start=0&amp;max_results=100&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>100</opensearch:itemsPerPage>
+  <opensearch:totalResults>19</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2610.37477v1</id>
+    <title>The Assouad Dimension of Graphs: An Affirmative Answer to Fraser's Question</title>
+    <updated>2026-10-27T16:06:51Z</updated>
+    <link href="https://arxiv.org/abs/2610.37477v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.37477v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This article primarily investigates the Assouad dimension of graphs of continuous functions. Initially, the Assouad spectrum of the graph of a Hölder and count-Hölder continuous function has been derived. It has been shown that the Assouad dimension of the graph of a continuous function $f:[a,b]\to \mathbb{R}$ with the count-Hölder condition is at least
+  \(
+  1 + \sup \left\{ \overline{\dim}_{\mathrm{B}}L_f(y) : y \in \mathscr{R}_f[a,b]\right\}
+  \)
+  where $\overline{\dim}_{\mathrm{B}}$ denotes the upper box dimension, $L_f(y)$ is the level set of $f$ at level $y$, and $\mathscr{R}_f[a,b]$ is the range of $f$ on $[a,b]$. As a consequence, non-trivial lower bounds are obtained for the Assouad dimension of the graphs of classical functions such as the Weierstrass and Takagi functions. We have also employed a unified projection solely in the direction of the $y$-axis to establish lower and upper bounds for the Assouad dimension. On this basis, we have shown that the lower bound is sharp in terms of level sets, namely the upper box dimension cannot be replaced by the Assouad dimension. This provides a partial positive answer to Question 17.11.1 posed by Fraser in~\cite{Fraser2021}, and to Question 2.2 posed by Yu in~\cite{Yu2020}.
+  Building on this result, the analysis has been further extended to a broader class of Weierstrass-type functions and some self-affine functions like fractal interpolation functions. Moreover, we have discussed certain circumstances under which the Assouad dimension can reach 2 with several examples constructed. A supplementary explanation of why Brownian motion has the full Assouad dimension has also been provided based on the preceding work of Howroyd and Yu \cite{Howroyd2019}.</summary>
+    <category term="math.DS" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CA" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-27T16:06:51Z</published>
+    <arxiv:primary_category term="math.DS"/>
+    <author>
+      <name>Binyan Yu</name>
+    </author>
+    <author>
+      <name>Bilel Selmi</name>
+    </author>
+    <author>
+      <name>Jia Liu</name>
+    </author>
+    <author>
+      <name>Yongshun Liang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.21265v3</id>
+    <title>Infinite Derivatives and Local Extrema of the Delange Function of Every Base</title>
+    <updated>2026-11-17T11:19:09Z</updated>
+    <link href="https://arxiv.org/abs/2610.21265v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.21265v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>For an integer $q\ge2$, the Delange function of base $q$ is $T_q(x)=\sum_{j=0}^\infty q^{-j}τ_q(q^jx)$, where $τ_q$ has period $1$, is linear on $[k/q,(k+1)/q]$ for integers $0\le k&lt;q$, and satisfies $τ_q(k/q)=k(q-k)/q$ for $0\le k\le q$. Thus $T_2$ is Takagi's function. In the Hamming graph on $\{0,1,\ldots,q-1\}^n$, two words are adjacent exactly when they differ in one letter. For integers $n\ge1$ and $0\le m\le q^n$, $q^nT_q(m/q^n)$ is the smallest number of edges leaving a set of $m$ vertices, which is known. We characterize infinite derivatives by the base $q$ digits $ξ_1,ξ_2,\ldots$ of $x\in[0,1)$. Outside the $q$-adic rationals $m/q^n$ with integers $m$ and $n\ge0$, the right derivative is $+\infty$ exactly when $\sum_{j=1}^n(q-1-2ξ_j)\to+\infty$. The condition for the left derivative to be $+\infty$ also involves the lengths of the maximal strings of zeros. For $-\infty$, the sides and the digits $0$ and $q-1$ are exchanged. The local minima are exactly the $q$-adic rationals. The local maxima are exactly the points $(m+u)/q^n+k$ with integers $k$, $m$, $n$ such that $n\ge0$, $0\le m&lt;q^n$, and the base $q$ digit sum of $m$ is $(q-1)n/2$, where $u$ maximizes $T_q$ on $[0,1]$. For odd $q$, we have $u=1/2$ and every local maximum is strict. For even $q$, there are uncountably many such $u$ and no local maximum is strict. We also find the maximum on each interval $[m/q^n,(m+1)/q^n]$ and all points attaining it. For an integer $h$ with $1\le h\le q^n/2$, we determine the minimum number of edges whose deletion disconnects the graph into components with at least $h$ vertices, including a digit criterion for equality with the minimum boundary at size $h$. Almost every level set $\{x\in[0,1]:T_q(x)=y\}$ is finite, whereas the level set through almost every point is uncountable. Here almost every refers to Lebesgue measure.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-15T05:00:42Z</published>
+    <arxiv:comment>125 pages, 29 figures, 2 tables. v3: the main results are extended from base 3 to every base q &gt;= 2, and the title is changed accordingly</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Chengyi Zhu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.08572v1</id>
+    <title>Local level sets of the Takagi-van der Waerden function</title>
+    <updated>2026-10-06T15:48:21Z</updated>
+    <link href="https://arxiv.org/abs/2610.08572v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.08572v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this paper, we investigate the Takagi-van der Waerden function, $$ T_r(x) = \sum_{n=0}^{\infty} \frac{φ(r^n x)}{r^n} ,\quad x\in [0,1], \quad r \geq 2, $$ where $φ(x)={\rm dist}(x,\mathbb{Z})$ represents the distance from $x$ to the nearest integer.
+  Lagarias and Maddock[13] introduced the notion of local level sets for the classical Takagi function $T_2$. They proved that if $y$ is uniformly distributed over the range of $T_2$, then the expected number of local level sets contained in the level set at height $y$ equals $3/2$. We define the corresponding local level sets for every integer $r\geq2$ and prove that, if $y$ is uniformly distributed over the range of $T_r$, then the expected number of local level sets contained in the level set at height $y$ equals $(r+1)/r$ if $r$ is even, and $(r+1)/(r-1)$ if $r$ is odd.</summary>
+    <category term="math.CA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-06T15:48:21Z</published>
+    <arxiv:primary_category term="math.CA"/>
+    <author>
+      <name>Lai Jiang</name>
+    </author>
+    <author>
+      <name>Ting-Ting Ying</name>
+    </author>
+    <author>
+      <name>Yi-Yang Zhang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.34377v1</id>
+    <title>Positive measure and level sets of the Takagi function</title>
+    <updated>2026-09-28T05:52:49Z</updated>
+    <link href="https://arxiv.org/abs/2609.34377v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.34377v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Let $T$ be the classical Takagi function, and $L(y):=\{ x \in [0,1] : T(x) = y \}$ be its level set at height $y$. For each positive integer $m$, let $S_m$ be the set of $y$ for which $L(y)$ has exactly $m$ points. We prove that $S_{2n}$ has positive Lebesgue measure for every positive integer $n$, confirming a conjecture of Allaart.</summary>
+    <category term="math.CA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-28T05:52:49Z</published>
+    <arxiv:primary_category term="math.CA"/>
+    <author>
+      <name>Lai Jiang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2608.11145v2</id>
+    <title>On the Assouad dimension of Weierstrass function graphs</title>
+    <updated>2026-08-28T09:32:50Z</updated>
+    <link href="https://arxiv.org/abs/2608.11145v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2608.11145v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The class of Weierstrass functions $W_{a,b}$ is one of the first class of examples of continuous and nowhere differentiable real functions. A challenging line of research has been to determine the various dimensions of graphs $G(W_{a,b})$ of such functions. For instance, the Hausdorff dimension of $G(W_{a,b})$ was only recently determined by Shen in 2018, after a long series of partial results by many different authors. While the Assouad dimension of $G(W_{a,b})$ remains an open problem, also posed as a question by J. M. Fraser, there have been many indications that it might be equal to $2$. Such indications include the graph of Wiener processes, the graphs of almost all Hölder functions in the Baire category sense, and the graphs of Weierstrass functions after a series of countably many reflections all having Assouad dimension equal to $2$. In this paper we show that this is not the case, providing a quantitative upper bound on the Assouad dimension of $G(W_{a,b})$ that is strictly less than $2$. In particular, we show that such a bound is true for a class of generalized Weierstrass functions $W_{a,b}^φ(x) = \sum_{j=0}^\infty a^jφ(b^j x)$, which includes $W_{a,b}$ and the class of Takagi functions. The latter fact is used to also answer in the negative a conjecture of H. Yu on the Assouad dimension of graphs of Takagi functions for parameters $a\in (0,1)$, $b\in (1/a, \infty)\cap \mathbb{Z}$.</summary>
+    <category term="math.DS" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CA" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.MG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-08-11T17:04:13Z</published>
+    <arxiv:comment>26 pages, 1 figure</arxiv:comment>
+    <arxiv:primary_category term="math.DS"/>
+    <author>
+      <name>Efstathios Konstantinos Chrontsios Garitsis</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2508.21683v2</id>
+    <title>Local level sets of the Takagi-van der Waerden function</title>
+    <updated>2026-02-11T03:07:18Z</updated>
+    <link href="https://arxiv.org/abs/2508.21683v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2508.21683v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this paper, we investigate the Takagi-van der Waerden function, $$
+  T_r(x) = \sum_{n=0}^{\infty} \frac{φ(r^n x)}{r^n} ,\quad x\in [0,1], \quad r \in \mathbb{Z}^+, $$ where $φ(x)={\rm dist}(x,\mathbb{Z})$ represents the distance from $x$ to the nearest integer. %We prove that for every even integer $r \geq 2$, the expected number of local level sets contained in the level set $L_r(y)$ is $1 + 1/r$, if $y$ is a random variable uniformly distributed over the range of $T_r$.
+  Lagarias and Maddock [Level sets of the Takagi function: local level sets, \emph{Monatsh. Math.}, {\bf 166} (2012), No. 2, 201--238] introduced the notion of local level sets for the classical Takagi function $T_2$. They proved that if $y$ is a random variable uniformly distributed over the range of $T_2$, then the expected number of local level sets contained in the level set $L_2(y)$ equals $3/2$. We extend the study by defining an analogous concept of local level sets for all even integers $r$. Then we prove that, for every even integer $r\geq 2$, if $y$ is a random variable uniformly distributed, then the expected number of local level sets contained in the level set $L_r(y)$ equals $1 + 1/r$.</summary>
+    <category term="math.CA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-08-29T14:51:42Z</published>
+    <arxiv:primary_category term="math.CA"/>
+    <author>
+      <name>Lai Jiang</name>
+    </author>
+    <author>
+      <name>Ting-Ting Ying</name>
+    </author>
+    <author>
+      <name>Yi-Yang Zhang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1908.02250v3</id>
+    <title>Properties of the cumulated deficient binary digit sum</title>
+    <updated>2019-11-10T19:56:36Z</updated>
+    <link href="https://arxiv.org/abs/1908.02250v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1908.02250v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The sequence A268289 from the On-Line Encyclopedia of Integer Sequences, namely the cumulated differences between the number of digits 1 and the number of digits 0 in the binary expansion of consecutive integers, is studied here. This sequence happens to match a sequence of cardinalities of some specific sets. Furthermore, it can also be expressed by using the Takagi function. The three different definitions have their own properties and combining them together lead to some new identities.</summary>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-08-06T16:41:07Z</published>
+    <arxiv:primary_category term="math.NT"/>
+    <author>
+      <name>Thomas Baruchel</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1906.10192v1</id>
+    <title>Superdifferential of the Takagi function</title>
+    <updated>2019-06-24T19:35:40Z</updated>
+    <link href="https://arxiv.org/abs/1906.10192v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1906.10192v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The Takagi function is a classical example of a continuous nowhere differentiable function. It has empty subdifferential except in a countable set where its subdifferential is $\mathbb{R}$. In this paper we characterize its superdifferential.</summary>
+    <category term="math.CA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-06-24T19:35:40Z</published>
+    <arxiv:comment>10 pages</arxiv:comment>
+    <arxiv:primary_category term="math.CA"/>
+    <author>
+      <name>Juan Ferrera</name>
+    </author>
+    <author>
+      <name>Javier Gómez Gil</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1810.03175v3</id>
+    <title>Differentiability of continuous functions in terms of Haar-smallness</title>
+    <updated>2020-07-26T13:40:00Z</updated>
+    <link href="https://arxiv.org/abs/1810.03175v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1810.03175v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>One of the classical results concerning differentiability of continuous functions states that the set $\mathcal{SD}$ of somewhere differentiable functions (i.e., functions which are differentiable at some point) is Haar-null in the space $C[0,1]$. By a recent result of Banakh et al., a set is Haar-null provided that there is a Borel hull $B\supseteq A$ and a continuous map $f\colon \{0,1\}^\mathbb{N}\to C[0,1]$ such that $f^{-1}[B+h]$ is Lebesgue's null for all $h\in C[0,1]$.
+  We prove that $\mathcal{SD}$ is not Haar-countable (i.e., does not satisfy the above property with "Lebesgue's null" replaced by "countable", or, equivalently, for each copy $C$ of $\{0,1\}^\mathbb{N}$ there is an $h\in C[0,1]$ such that $\mathcal{SD}\cap (C+h)$ is uncountable.
+  Moreover, we use the above notions in further studies of differentiability of continuous functions. Namely, we consider functions differentiable on a set of positive Lebesgue's measure and functions differentiable almost everywhere with respect to Lebesgue's measure. Furthermore, we study multidimensional case, i.e., differentiability of continuous functions defined on $[0,1]^k$. Finally, we pose an open question concerning Takagi's function.</summary>
+    <category term="math.FA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2018-10-07T16:22:14Z</published>
+    <arxiv:primary_category term="math.FA"/>
+    <author>
+      <name>Adam Kwela</name>
+    </author>
+    <author>
+      <name>Wojciech Aleksander Wołoszyn</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1611.04172v6</id>
+    <title>Weak tangents and level sets of Takagi functions</title>
+    <updated>2018-05-01T23:09:33Z</updated>
+    <link href="https://arxiv.org/abs/1611.04172v6" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1611.04172v6" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this paper we study some properties of Takagi functions and their level sets. We show that for Takagi functions $T_{a,b}$ with parameters $a,b$ such that $ab$ is a root of a Littlewood polynomial, there exist large level sets. As a consequence we show that for some parameters $a,b$, the Assouad dimension of graphs of $T_{a,b}$ is strictly larger than their upper box dimension. In particular we can find weak tangents of those graphs with large Hausdorff dimension, larger than the upper box dimension of the graphs.</summary>
+    <category term="math.CA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2016-11-13T19:13:05Z</published>
+    <arxiv:comment>14 pages</arxiv:comment>
+    <arxiv:primary_category term="math.CA"/>
+    <author>
+      <name>Han Yu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1312.2119v2</id>
+    <title>On the level sets of the Takagi-van der Waerden functions</title>
+    <updated>2014-05-11T14:13:22Z</updated>
+    <link href="https://arxiv.org/abs/1312.2119v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1312.2119v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper examines the level sets of the continuous but nowhere differentiable functions \begin{equation*} f_r(x)=\sum_{n=0}^\infty r^{-n}φ(r^n x), \end{equation*} where $φ(x)$ is the distance from $x$ to the nearest integer, and $r$ is an integer with $r\geq 2$. It is shown, by using properties of a symmetric correlated random walk, that almost all level sets of $f_r$ are finite (with respect to Lebesgue measure on the range of $f$), but that for an abscissa $x$ chosen at random from $[0,1)$, the level set at level $y=f_r(x)$ is uncountable almost surely. As a result, the occupation measure of $f_r$ is singular.</summary>
+    <category term="math.CA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2013-12-07T17:54:39Z</published>
+    <arxiv:comment>17 pages. An extra figure was added and several of the proofs are now worked out in more detail</arxiv:comment>
+    <arxiv:primary_category term="math.CA"/>
+    <arxiv:journal_ref>J. Math. Anal. Appl. 419, 1168-1180 (2014)</arxiv:journal_ref>
+    <author>
+      <name>Pieter C. Allaart</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1306.0167v2</id>
+    <title>Correction and strengthening of "How large are the level sets of the Takagi function?"</title>
+    <updated>2013-10-17T14:33:11Z</updated>
+    <link href="https://arxiv.org/abs/1306.0167v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1306.0167v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The purpose of this note is to correct an error in an earlier paper by the author about the level sets of the Takagi function [Monatsh. Math. 167 (2012), 311-331 and arXiv:1102.1616], and to prove a stronger form of one of the main results of that paper about the propensity of level sets containing uncountably many local level sets.</summary>
+    <category term="math.CA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2013-06-02T02:35:08Z</published>
+    <arxiv:comment>6 pages, correction of arXiv:1102.1616. A small mistake in the proof of Theorem 8 was corrected</arxiv:comment>
+    <arxiv:primary_category term="math.CA"/>
+    <arxiv:journal_ref>Monatsh. Math. 175, no. 2, 313-318 (2014)</arxiv:journal_ref>
+    <author>
+      <name>Pieter C. Allaart</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1301.4747v2</id>
+    <title>Hausdorff dimension of level sets of generalized Takagi functions</title>
+    <updated>2013-10-17T14:39:44Z</updated>
+    <link href="https://arxiv.org/abs/1301.4747v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1301.4747v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper examines level sets of two families of continuous, nowhere differentiable functions (one a subfamily of the other) defined in terms of the "tent map". The well-known Takagi function is a special case. Sharp upper bounds are given for the Hausdorff dimension of the level sets of functions in these two families. Furthermore, the case where a function f is chosen at random from either family is considered, and results are given for the Hausdorff dimension of the zero set and the set of maximum points of f.</summary>
+    <category term="math.CA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2013-01-21T04:01:42Z</published>
+    <arxiv:comment>34 pages, 5 figures. The statement of Theorem 1.1 was expanded and various improvements to the presentation were made</arxiv:comment>
+    <arxiv:primary_category term="math.CA"/>
+    <arxiv:journal_ref>Math. Proc. Camb. Phil. Soc. 157 (2014) 253-278</arxiv:journal_ref>
+    <author>
+      <name>Pieter C. Allaart</name>
+    </author>
+    <arxiv:doi>10.1017/S0305004114000309</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1017/S0305004114000309" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1209.6120v2</id>
+    <title>Level sets of signed Takagi functions</title>
+    <updated>2013-05-23T01:23:09Z</updated>
+    <link href="https://arxiv.org/abs/1209.6120v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1209.6120v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper examines level sets of functions of the form $f(x)=\sum_{n=0}^\infty \frac{r_n}{2^n}φ(2^n x)$, where phi(x) is the distance from x to the nearest integer, and r_n equals 1 or -1 for each n. Such functions are referred to as signed Takagi functions. The case when r_n=1 for all n is the classical Takagi function, a well-known example of a continuous but nowhere differentiable function. For f of the above form, the maximum and minimum values of f are expressed in terms of the sequence {r_n}. It is then shown that almost all level sets of f are finite (with respect to Lebesgue measure on the range of f), but the set of ordinates y with an uncountably large level set is residual in the range of f. The concept of a local level set of the Takagi function, due to Lagarias and Maddock, is extended to arbitrary signed Takagi functions. It is shown that the average number of local level sets contained in a level set of f is the reciprocal of the height of the graph of f, and consequently, this average lies between 3/2 and 2.</summary>
+    <category term="math.CA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2012-09-27T03:49:56Z</published>
+    <arxiv:comment>This is a stand-alone version of Section 5 in arXiv:1102.1616, with more proof details. 15 pages, 2 figures. An error in the proof of Theorem 1.3 was corrected, and the theorem now has a slightly stronger statement</arxiv:comment>
+    <arxiv:primary_category term="math.CA"/>
+    <arxiv:journal_ref>Acta Math. Hungarica 141, no. 4, 339-352 (2013)</arxiv:journal_ref>
+    <author>
+      <name>Pieter C. Allaart</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1110.1691v2</id>
+    <title>The Takagi function: a survey</title>
+    <updated>2011-11-07T04:29:58Z</updated>
+    <link href="https://arxiv.org/abs/1110.1691v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1110.1691v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper sketches the history of the Takagi function T and surveys known properties of T, including its nowhere-differentiability, modulus of continuity, graphical properties and level sets. Several generalizations of the Takagi function, in as far as they are based on the "tent map", are also discussed. The final section reviews a number of applications of the Takagi function to various areas of mathematics, including number theory, combinatorics and classical real analysis.</summary>
+    <category term="math.CA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2011-10-08T03:49:37Z</published>
+    <arxiv:comment>52 pages, 6 figures</arxiv:comment>
+    <arxiv:primary_category term="math.CA"/>
+    <arxiv:journal_ref>Real Anal. Exchange 37 (2011/12), no. 1, 1-54</arxiv:journal_ref>
+    <author>
+      <name>Pieter Allaart</name>
+    </author>
+    <author>
+      <name>Kiko Kawamura</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1107.0712v2</id>
+    <title>On the distribution of the cardinalities of level sets of the Takagi function</title>
+    <updated>2011-10-18T02:26:58Z</updated>
+    <link href="https://arxiv.org/abs/1107.0712v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1107.0712v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Let T be Takagi's continuous but nowhere-differentiable function. It is known that almost all level sets (with respect to Lebesgue measure on the range of T) are finite. We show that the most common cardinality of the level sets of T is two, and investigate in detail the set of ordinates y such that the level set at level y has precisely two elements. As a by-product, we obtain a simple iterative procedure for solving the equation T(x)=y. We show further that any positive even integer occurs as the cardinality of some level set, and investigate which cardinalities occur with positive probability if an ordinate y is chosen at random from the range of T. The key to the results is a system of set equations for the level sets, which are derived from the partial self-similarity of T. These set equations yield a system of linear relationships between the cardinalities of level sets at various levels, from which all the results of this paper flow.</summary>
+    <category term="math.CA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2011-07-04T19:51:44Z</published>
+    <arxiv:comment>New title and some minor corrections; 27 pages, 1 figure</arxiv:comment>
+    <arxiv:primary_category term="math.CA"/>
+    <arxiv:journal_ref>J. Math. Anal. Appl. 388, 1117-1129 (2012)</arxiv:journal_ref>
+    <author>
+      <name>Pieter C. Allaart</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1102.1616v2</id>
+    <title>How large are the level sets of the Takagi function?</title>
+    <updated>2011-09-10T19:17:45Z</updated>
+    <link href="https://arxiv.org/abs/1102.1616v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1102.1616v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Let T be Takagi's continuous but nowhere-differentiable function. This paper considers the size of the level sets of T both from a probabilistic point of view and from the perspective of Baire category. We first give more elementary proofs of three recently published results. The first, due to Z. Buczolich, states that almost all level sets (with respect to Lebesgue measure on the range of T) are finite. The second, due to J. Lagarias and Z. Maddock, states that the average number of points in a level set is infinite. The third result, also due to Lagarias and Maddock, states that the average number of local level sets contained in a level set is 3/2. In the second part of the paper it is shown that, in contrast to the above results, the set of ordinates y with uncountably infinite level sets is residual, and a fairly explicit description of this set is given. The paper also gives a negative answer to a question of Lagarias and Maddock by showing that most level sets (in the sense of Baire category) contain infinitely many local level sets, and that a continuum of level sets even contain uncountably many local level sets. Finally, several of the main results are extended to a version of T with arbitrary signs in the summands.</summary>
+    <category term="math.CA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2011-02-08T14:49:49Z</published>
+    <arxiv:comment>Added a new Section 5 with generalization of the main results; some new and corrected proofs of the old material; 29 pages, 3 figures</arxiv:comment>
+    <arxiv:primary_category term="math.CA"/>
+    <arxiv:journal_ref>Monatsh. Math. 167 (2012), 311-331</arxiv:journal_ref>
+    <author>
+      <name>Pieter C. Allaart</name>
+    </author>
+    <arxiv:doi>10.1007/s00605-012-0390-0</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1007/s00605-012-0390-0" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1011.3183v4</id>
+    <title>Level Sets of the Takagi Function: Generic Level Sets</title>
+    <updated>2011-07-26T20:59:01Z</updated>
+    <link href="https://arxiv.org/abs/1011.3183v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1011.3183v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The Takagi function τ : [0, 1] \rightarrow [0, 1] is a continuous non-differentiable function constructed by Takagi in 1903. This paper studies the level sets L(y) = {x : τ(x) = y} of the Takagi function τ(x). It shows that for a full Lebesgue measure set of ordinates y, these level sets are finite sets, but whose expected number of points is infinite. Complementing this, it shows that the set of ordinates y whose level set has positive Hausdorff dimension is itself a set of full Hausdorff dimension 1 (but Lebesgue measure zero). Finally it shows that the level sets have a nontrivial Hausdorff dimension spectrum. The results are obtained using a notion of "local level set" introduced in a previous paper, along with a singular measure parameterizing such sets.</summary>
+    <category term="math.CA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2010-11-14T04:09:08Z</published>
+    <arxiv:comment>Comments welcome. 23 pages, 2 figures. Latest version is an extensive rewrite of earlier versions</arxiv:comment>
+    <arxiv:primary_category term="math.CA"/>
+    <arxiv:journal_ref>Indiana Univ. Math. J. 60 (2011), 1857--1884</arxiv:journal_ref>
+    <author>
+      <name>Jeffrey C. Lagarias</name>
+    </author>
+    <author>
+      <name>Zachary Maddock</name>
+    </author>
+    <arxiv:doi>10.1512/iumj.2011.60.4554</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1512/iumj.2011.60.4554" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1009.0855v7</id>
+    <title>Level Sets of the Takagi Function: Local Level Sets</title>
+    <updated>2012-03-29T20:03:58Z</updated>
+    <link href="https://arxiv.org/abs/1009.0855v7" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1009.0855v7" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The Takagi function τ: [0, 1] \to [0, 1] is a continuous non-differentiable function constructed by Takagi in 1903. The level sets L(y) = {x : τ(x) = y} of the Takagi function τ(x) are studied by introducing a notion of local level set into which level sets are partitioned. Local level sets are simple to analyze, reducing questions to understanding the relation of level sets to local level sets, which is more complicated. It is known that for a "generic" full Lebesgue measure set of ordinates y, the level sets are finite sets. Here it is shown for a "generic" full Lebesgue measure set of abscissas x, the level set L(τ(x)) is uncountable. An interesting singular monotone function is constructed, associated to local level sets, and is used to show the expected number of local level sets at a random level y is exactly 3/2.</summary>
+    <category term="math.CA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2010-09-04T17:49:17Z</published>
+    <arxiv:comment>32 pages, 2 figures, 1 table. Latest version has updated equation numbering. The final publication will soon be available at springerlink.com</arxiv:comment>
+    <arxiv:primary_category term="math.CA"/>
+    <arxiv:journal_ref>Monat. Math. 166 (2012), No. 2, 201--238</arxiv:journal_ref>
+    <author>
+      <name>Jeffrey C. Lagarias</name>
+    </author>
+    <author>
+      <name>Zachary Maddock</name>
+    </author>
+    <arxiv:doi>10.1007/s00605-012-0399-4</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1007/s00605-012-0399-4" title="doi"/>
+  </entry>
+</feed>

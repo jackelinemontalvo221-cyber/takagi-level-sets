@@ -1,0 +1,26 @@
+[
+ [
+  "cr3",
+  "https://api.crossref.org/works?query.title=Delange+function+fibres&rows=60&select=DOI%2Ctitle%2Cpublished%2Cabstract",
+  0,
+  "The read operation timed out"
+ ],
+ [
+  "oa4",
+  "https://api.openalex.org/works?filter=title_and_abstract.search%3A%28%22level+sets%22+OR+%22fibers%22+OR+%22fibres%22%29+AND+%28%22analytic+complete%22+OR+%22complete+analytic%22+OR+%22coanalytic+complete%22+OR+%22non-Borel%22%29&per_page=100&select=id%2Ctitle%2Cdoi%2Cpublication_year%2Cabstract_inverted_index%2Creferenced_works%2Ccited_by_count",
+  0,
+  "Remote end closed connection without response"
+ ],
+ [
+  "oa5",
+  "https://api.openalex.org/works?filter=title_and_abstract.search%3A%22Takagi%22+AND+%28%22blancmange%22+OR+%22level+sets%22+OR+%22countably+infinite%22%29&per_page=100&select=id%2Ctitle%2Cdoi%2Cpublication_year%2Cabstract_inverted_index%2Creferenced_works%2Ccited_by_count",
+  97868,
+  "cb56516ee079250d9b8d67e5a05482ff6511acfa18a3f9d8f212cbde49991c9c"
+ ],
+ [
+  "dc0p2",
+  "https://api.datacite.org/dois?query=%28titles.title%3A%28Takagi+OR+Delange+OR+blancmange%29+OR+descriptions.description%3A%28%22Takagi+function%22+OR+%22Delange+function%22+OR+%22blancmange+function%22%29%29+AND+publicationYear%3A2026&sort=-created&page%5Bsize%5D=100&page%5Bnumber%5D=2&fields%5Bdois%5D=doi%2Ctitles%2CpublicationYear%2Cdescriptions%2Curl",
+  20232,
+  "a7ba5eb4a09b97eadf7fefdbee2649e4d0a3ebd4cf171978b3762ad98a21b490"
+ ]
+]

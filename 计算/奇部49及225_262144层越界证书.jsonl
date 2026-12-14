@@ -1,0 +1,2 @@
+{"odd_part": 49, "height": 262144, "outward": 5505045, "returned": 5491262, "midpoint": 0, "periodic": 13651, "rational_drift": 132, "undecided": 0, "sample_undecided_v_at_H": [], "max_slope_visited": 263031, "max_cycle_test_steps": 282807, "seconds": 134.043}
+{"odd_part": 225, "height": 262144, "outward": 15728700, "returned": 15663119, "midpoint": 0, "periodic": 65572, "rational_drift": 9, "undecided": 0, "sample_undecided_v_at_H": [], "max_slope_visited": 262971, "max_cycle_test_steps": 251011, "seconds": 498.173}

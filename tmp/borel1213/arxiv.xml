@@ -1,0 +1,791 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/xQR/PUFGgeU/StDDviEd8c3AS3g</id>
+  <title>arXiv Query: search_query=(ti:Takagi OR ti:Delange OR abs:"Takagi function")&amp;id_list=&amp;start=0&amp;max_results=40</title>
+  <updated>2026-12-13T08:28:17Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=ti:Takagi+OR+(ti:Delange+OR+abs:%22Takagi+function%22)&amp;start=0&amp;max_results=40&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>40</opensearch:itemsPerPage>
+  <opensearch:totalResults>127</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2612.05310v1</id>
+    <title>The Takagi Function and the Maximum Span of Interval Edge-Colorings</title>
+    <updated>2026-12-03T09:17:47Z</updated>
+    <link href="https://arxiv.org/abs/2612.05310v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.05310v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Let $T$ denote the Takagi function and set $D(n) = \lceil nT(1/n)\rceil$. We prove that every interval-colorable simple graph $G$ on $n \geq 2$ vertices with at least one edge has maximum span $W(G) \leq W^*(n) := 2n-2-D(n)$, improving the classical bound $2n-4$ by an unbounded logarithmic term. At every even order $n$, equality is attained by $K_n$, resolving the complete-graph problem posed in 1990; at $n=2^q$, the maximum span is $2n-2-q$ and $K_n$ is the unique extremizer, with forced color multiplicities along the event path. At odd orders, the $n$-vertex maximum $M(n)$ satisfies $W^*(n)-1 \leq M(n) \leq W^*(n)$, and both values occur: $M(n)=W^*(n)$ for $n=2^j+1$ and $n=3\cdot 2^j+1$ ($j \geq 1$), while $M(11)=15=W^*(11)-1$. Our constructive proof packs regular prefix subdigraphs into a strict half-digraph via a two-pass vertex scan, yielding deterministic output-optimal $O(n^2)$-time constructions both for $K_n$ at even orders and for constant-zero-diagonal Latin squares attaining the maximum number $n-1-D(n)$ of nonzero symbols preserving a nonempty proper initial segment at every order $n \geq 1$. Finally, a periodic Takagi refinement determines the exact $K_{r+1}$-free maximum $(2-2/r)n-D(r)$ whenever $r \geq 2$, $n$ is even, and $r \mid 2n$, as well as the exact span $2(r-1)a-D(r)$ of every interval-colorable balanced complete $r$-partite graph $K_{a,\ldots,a}$.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-03T09:17:47Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Yu-Chia Lin</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.01707v1</id>
+    <title>Weighted digit sums and generalised Takagi functions</title>
+    <updated>2026-12-01T12:50:20Z</updated>
+    <link href="https://arxiv.org/abs/2612.01707v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.01707v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In 1903, Takagi defined his celebrated function, which encodes information about binary sums. Its graph, commonly known as the Blancmange curve, is a canonical example of a self-similarity. In this paper, we introduce weighted versions of the relevant digit sums and study the resulting generalisations of the Takagi function. Our weightings allow for a host of new fractals; e.g., certain cases of complex weights produced closed generalised Takagi curves. As a further application, we apply our weightings to study the zeros of Littlewood polynomials.</summary>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-01T12:50:20Z</published>
+    <arxiv:comment>23 pages, 4 figures</arxiv:comment>
+    <arxiv:primary_category term="math.NT"/>
+    <author>
+      <name>Michael Coons</name>
+    </author>
+    <author>
+      <name>Samuel Coyle</name>
+    </author>
+    <author>
+      <name>Dylan Wood</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.23195v1</id>
+    <title>Multifractal analysis of Takagi-type functions built from beta-expansion cylinders</title>
+    <updated>2026-11-17T18:38:09Z</updated>
+    <link href="https://arxiv.org/abs/2611.23195v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.23195v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study a family of Takagi functions obtained by placing a normalized tent on each beta-expansion cylinder, with amplitude $β^{-αn}$ at order $n$, where $β&gt;1$ and $0&lt;α\le1$. We characterize their pointwise Hölder regularity in terms of cylinder lengths and distances from the point under consideration. The characterization holds more generally for nested interval partitions with exponentially decreasing mesh, without requiring interval lengths at a given order to be comparable. For beta-expansion cylinders, we compute the full multifractal spectrum whenever the remainders of the expansion of $1$ have a finite upper exponential decay rate. The functions are monofractal when this rate vanishes, as it does for Parry, Pisot and Salem bases. When it is positive, the spectrum is affine on a nondegenerate interval. The bases defined by $\sum_{k\ge0}β_\ell^{-\ell^k}=1$, for integers $\ell\ge2$, give explicit non-monofractal examples. We also prove that every function in the family is nowhere differentiable.</summary>
+    <category term="math.DS" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-17T18:38:09Z</published>
+    <arxiv:primary_category term="math.DS"/>
+    <author>
+      <name>Samuel Nicolay</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.08165v1</id>
+    <title>Counting multigeodesics and the Selberg-Delange method</title>
+    <updated>2026-11-05T15:25:33Z</updated>
+    <link href="https://arxiv.org/abs/2611.08165v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.08165v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study the counting function $\mathcal{P}^m(X,x)$ for $m$-multigeodesics of length at most $x$ on a compact hyperbolic surface $X$ where $m$ is a positive integer. Building on the Selberg-Delange method, originally developed for counting integers with exactly $m$ prime factors in the interval $[1,x]$, we prove a large $x$ asymptotic for $\mathcal{P}^m(X,x)$. We show that for fixed $m$ as $x\to\infty$ the asymptotic is independent of the surface, whereas for $\frac{m}{\log x}$ bounded away from zero, the asymptotic depends on an infinite Euler product over the lengths of primitive closed geodesics. We also study the distribution of the function $ω_1$, defined on multigeodesics $Γ$ as $ω_1(Γ)=k-1$ for $Γ=(γ_1,...,γ_k)$ a $k$-multigeodesic. We show that as $x\to\infty$, the distribution of $ω_1$ in the set of multigeodesics of length $\leq x$ is close to that of a Poisson random variable with parameter $\log x$. Both of these theorems rely on studying the generating function of the random variable $ω_1$ which we relate to the Selberg zeta function.</summary>
+    <category term="math.GT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-05T15:25:33Z</published>
+    <arxiv:comment>23 pages, 1 figure</arxiv:comment>
+    <arxiv:primary_category term="math.GT"/>
+    <author>
+      <name>Aapo Karvonen</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.01955v1</id>
+    <title>The signed error-sum function of tent-map expansions</title>
+    <updated>2026-11-01T14:37:25Z</updated>
+    <link href="https://arxiv.org/abs/2611.01955v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.01955v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this paper, we study the signed error-sum function of tent map base series introduced by Dai and Tang in 2011. We show that the function is discontinuous at every dyadic rational in the open unit interval, although it was asserted to be continuous. We determine its values at these points and analyze its range, differentiability, and variation. We also obtain sharp covering estimates for its graph and calculate the Hausdorff, box-counting, and covering dimensions of the graph, which are $1$, $1$, and $0$, respectively. Moreover, we show that the signed error sum agrees with Lévy's function away from dyadic rationals and that the unsigned error sum is the Takagi function.</summary>
+    <category term="math.CA" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-01T14:37:25Z</published>
+    <arxiv:comment>17 pages</arxiv:comment>
+    <arxiv:primary_category term="math.CA"/>
+    <author>
+      <name>Min Woong Ahn</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.38856v1</id>
+    <title>Characterization of sets in metric spaces where the big Lipschitz derivative is infinite</title>
+    <updated>2026-10-28T20:35:20Z</updated>
+    <link href="https://arxiv.org/abs/2610.38856v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.38856v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Let $X$ be a metric space without isolated points. In this paper we prove that $E$ is a $G_δ$-set in $X$ if and only if there exists a continuous function $f:X\to\mathbb{R}$ whose big Lipschitz derivative is infinite precisely on $E$. To this end, we introduce a new generalization of the classical Takagi function to the setting of metric spaces.</summary>
+    <category term="math.FA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-28T20:35:20Z</published>
+    <arxiv:primary_category term="math.FA"/>
+    <author>
+      <name>Jesús Llorente</name>
+    </author>
+    <author>
+      <name>Oleksandr Maslyuchenko</name>
+    </author>
+    <author>
+      <name>Ziemowit Wójcicki</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.37477v1</id>
+    <title>The Assouad Dimension of Graphs: An Affirmative Answer to Fraser's Question</title>
+    <updated>2026-10-27T16:06:51Z</updated>
+    <link href="https://arxiv.org/abs/2610.37477v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.37477v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This article primarily investigates the Assouad dimension of graphs of continuous functions. Initially, the Assouad spectrum of the graph of a Hölder and count-Hölder continuous function has been derived. It has been shown that the Assouad dimension of the graph of a continuous function $f:[a,b]\to \mathbb{R}$ with the count-Hölder condition is at least
+  \(
+  1 + \sup \left\{ \overline{\dim}_{\mathrm{B}}L_f(y) : y \in \mathscr{R}_f[a,b]\right\}
+  \)
+  where $\overline{\dim}_{\mathrm{B}}$ denotes the upper box dimension, $L_f(y)$ is the level set of $f$ at level $y$, and $\mathscr{R}_f[a,b]$ is the range of $f$ on $[a,b]$. As a consequence, non-trivial lower bounds are obtained for the Assouad dimension of the graphs of classical functions such as the Weierstrass and Takagi functions. We have also employed a unified projection solely in the direction of the $y$-axis to establish lower and upper bounds for the Assouad dimension. On this basis, we have shown that the lower bound is sharp in terms of level sets, namely the upper box dimension cannot be replaced by the Assouad dimension. This provides a partial positive answer to Question 17.11.1 posed by Fraser in~\cite{Fraser2021}, and to Question 2.2 posed by Yu in~\cite{Yu2020}.
+  Building on this result, the analysis has been further extended to a broader class of Weierstrass-type functions and some self-affine functions like fractal interpolation functions. Moreover, we have discussed certain circumstances under which the Assouad dimension can reach 2 with several examples constructed. A supplementary explanation of why Brownian motion has the full Assouad dimension has also been provided based on the preceding work of Howroyd and Yu \cite{Howroyd2019}.</summary>
+    <category term="math.DS" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CA" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-27T16:06:51Z</published>
+    <arxiv:primary_category term="math.DS"/>
+    <author>
+      <name>Binyan Yu</name>
+    </author>
+    <author>
+      <name>Bilel Selmi</name>
+    </author>
+    <author>
+      <name>Jia Liu</name>
+    </author>
+    <author>
+      <name>Yongshun Liang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.21265v3</id>
+    <title>Infinite Derivatives and Local Extrema of the Delange Function of Every Base</title>
+    <updated>2026-11-17T11:19:09Z</updated>
+    <link href="https://arxiv.org/abs/2610.21265v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.21265v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>For an integer $q\ge2$, the Delange function of base $q$ is $T_q(x)=\sum_{j=0}^\infty q^{-j}τ_q(q^jx)$, where $τ_q$ has period $1$, is linear on $[k/q,(k+1)/q]$ for integers $0\le k&lt;q$, and satisfies $τ_q(k/q)=k(q-k)/q$ for $0\le k\le q$. Thus $T_2$ is Takagi's function. In the Hamming graph on $\{0,1,\ldots,q-1\}^n$, two words are adjacent exactly when they differ in one letter. For integers $n\ge1$ and $0\le m\le q^n$, $q^nT_q(m/q^n)$ is the smallest number of edges leaving a set of $m$ vertices, which is known. We characterize infinite derivatives by the base $q$ digits $ξ_1,ξ_2,\ldots$ of $x\in[0,1)$. Outside the $q$-adic rationals $m/q^n$ with integers $m$ and $n\ge0$, the right derivative is $+\infty$ exactly when $\sum_{j=1}^n(q-1-2ξ_j)\to+\infty$. The condition for the left derivative to be $+\infty$ also involves the lengths of the maximal strings of zeros. For $-\infty$, the sides and the digits $0$ and $q-1$ are exchanged. The local minima are exactly the $q$-adic rationals. The local maxima are exactly the points $(m+u)/q^n+k$ with integers $k$, $m$, $n$ such that $n\ge0$, $0\le m&lt;q^n$, and the base $q$ digit sum of $m$ is $(q-1)n/2$, where $u$ maximizes $T_q$ on $[0,1]$. For odd $q$, we have $u=1/2$ and every local maximum is strict. For even $q$, there are uncountably many such $u$ and no local maximum is strict. We also find the maximum on each interval $[m/q^n,(m+1)/q^n]$ and all points attaining it. For an integer $h$ with $1\le h\le q^n/2$, we determine the minimum number of edges whose deletion disconnects the graph into components with at least $h$ vertices, including a digit criterion for equality with the minimum boundary at size $h$. Almost every level set $\{x\in[0,1]:T_q(x)=y\}$ is finite, whereas the level set through almost every point is uncountable. Here almost every refers to Lebesgue measure.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-15T05:00:42Z</published>
+    <arxiv:comment>125 pages, 29 figures, 2 tables. v3: the main results are extended from base 3 to every base q &gt;= 2, and the title is changed accordingly</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Chengyi Zhu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.14249v1</id>
+    <title>On the calculation of an integral introduced by Hubert Delange</title>
+    <updated>2026-10-09T19:10:51Z</updated>
+    <link href="https://arxiv.org/abs/2610.14249v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.14249v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In his paper, ''Sur la distribution des fractions irréductibles de dénominateur $n$ ou de dénominateur au plus égal à $x$'', Hubert Delange considers the family integrals defined by
+  \begin{equation*} \int_0^1\left(\frac{N(n,t)}{φ(n)}-t\right)^{2q}dt, \end{equation*} where $n&gt;1$ and $q&gt;0$ are positive integers, $φ$ is the Euler totient function, and for any real number $t&gt;0$, $N(n,t)$ counts the number reduced fractions whith denominator $n$ that belong to the interval $]0,t]$. He was able to evaluate the integral for $q=1$ but stated that ''Malheureusement, nous n'avons pas su jusqu'à présent faire cette évaluation pour $q&gt;1$''. In addition to its intrinsic interest, this calculation would help understand the asymptotic distribution of the $φ(n)$ totatives of $n$ relative to $φ(n)$ equidistributed numbers in $[0,n]$.
+  In this paper, we first provide some general properties of the integral for any $q&gt;1$ and reduce the problem to its calculation for odd square-free integers with at least two distinct prime factors. We then analyse into more detail the case $q=2$ for which we provide a formula that reduces the problem to the evaluation of the fourfold Möbius sum, of integer valued modular sums related to generalized Dedekind sums.</summary>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-09T19:10:51Z</published>
+    <arxiv:comment>15 pages</arxiv:comment>
+    <arxiv:primary_category term="math.NT"/>
+    <author>
+      <name>Steven Brown</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.08572v1</id>
+    <title>Local level sets of the Takagi-van der Waerden function</title>
+    <updated>2026-10-06T15:48:21Z</updated>
+    <link href="https://arxiv.org/abs/2610.08572v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.08572v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this paper, we investigate the Takagi-van der Waerden function, $$ T_r(x) = \sum_{n=0}^{\infty} \frac{φ(r^n x)}{r^n} ,\quad x\in [0,1], \quad r \geq 2, $$ where $φ(x)={\rm dist}(x,\mathbb{Z})$ represents the distance from $x$ to the nearest integer.
+  Lagarias and Maddock[13] introduced the notion of local level sets for the classical Takagi function $T_2$. They proved that if $y$ is uniformly distributed over the range of $T_2$, then the expected number of local level sets contained in the level set at height $y$ equals $3/2$. We define the corresponding local level sets for every integer $r\geq2$ and prove that, if $y$ is uniformly distributed over the range of $T_r$, then the expected number of local level sets contained in the level set at height $y$ equals $(r+1)/r$ if $r$ is even, and $(r+1)/(r-1)$ if $r$ is odd.</summary>
+    <category term="math.CA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-06T15:48:21Z</published>
+    <arxiv:primary_category term="math.CA"/>
+    <author>
+      <name>Lai Jiang</name>
+    </author>
+    <author>
+      <name>Ting-Ting Ying</name>
+    </author>
+    <author>
+      <name>Yi-Yang Zhang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.39524v1</id>
+    <title>Assouad type dimensions of generalized affine fractal interpolation functions and their applications</title>
+    <updated>2026-09-30T11:20:36Z</updated>
+    <link href="https://arxiv.org/abs/2609.39524v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.39524v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this article, we investigate the Assouad spectrum and Assouad dimension of graphs of fractal functions generated by generalized affine iterated function systems. We establish upper and lower bounds for the Assouad spectrum in terms of the scaling functions and the underlying partition of the generalized affine construction. If the scaling function is Lipschitz continuous and the partition is uniform, we obtain an explicit expression for the Assouad spectrum of the associated graph. These results provide a connection between the parameters defining the generalized affine fractal function and the local multiscale geometry of its graph.
+  As applications, we consider two classic examples of generalized affine fractal functions, namely the Weierstrass and Takagi functions. For the classical Weierstrass function $W$, whose graph $Γ_W$ has the box dimension $2+\log_Nλ$, we obtain \[ \dim_A^θ(Γ_W) \leq \frac{2+\log_Nλ-θ}{1-θ}, \qquad θ\in \left(0,\log_N\frac{1}λ\right). \] and if $λ^2 N &lt;1$, we get \[ \dim_A(Γ_W)\geq 1 +\log_N\left(\frac{1}λ\right). \] For the classical Takagi function $T$ with graph $Γ_T$, we show that \[ \dim_A^θ(Γ_T)=1, θ\in(0,1), \] and consequently its quasi-Assouad dimension is equal to $1.$ These results settle an open problem on dimension of graphs posed by Fraser.</summary>
+    <category term="math.DS" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CA" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.MG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-30T11:20:36Z</published>
+    <arxiv:comment>Comments are welcome</arxiv:comment>
+    <arxiv:primary_category term="math.DS"/>
+    <author>
+      <name>Aaryan Dharmesh Shah</name>
+    </author>
+    <author>
+      <name>Sangita Jha</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.34377v1</id>
+    <title>Positive measure and level sets of the Takagi function</title>
+    <updated>2026-09-28T05:52:49Z</updated>
+    <link href="https://arxiv.org/abs/2609.34377v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.34377v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Let $T$ be the classical Takagi function, and $L(y):=\{ x \in [0,1] : T(x) = y \}$ be its level set at height $y$. For each positive integer $m$, let $S_m$ be the set of $y$ for which $L(y)$ has exactly $m$ points. We prove that $S_{2n}$ has positive Lebesgue measure for every positive integer $n$, confirming a conjecture of Allaart.</summary>
+    <category term="math.CA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-28T05:52:49Z</published>
+    <arxiv:primary_category term="math.CA"/>
+    <author>
+      <name>Lai Jiang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.22825v4</id>
+    <title>The $φ$-conjugation of quaternionic matrices and generalized Autonne-Takagi factorization</title>
+    <updated>2026-11-30T08:10:28Z</updated>
+    <link href="https://arxiv.org/abs/2609.22825v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.22825v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Let $φ$ be a quaternion of modulus $1$. In this article, we study some topics related to $φ$-conjugation for quaternionic matrices, including $φ$-Hermitian matrices, $φ$-conjugate normal matrices, unitary $φ$-congruence and $φ$-HSH decomposition (decomposition of a $φ$-Hermitian matrix and a skew $φ$-Hermitian matrix). In particular, we generalize the Autonne-Takagi factorization of quaternion $φ$-Hermitian matrices for all unit quaternion $φ$. This answers the problem proposed by R. Horn and F. Zhang in the paper ``A generalization of the complex Autonne-Takagi factorization to quaternion matrices, Linear Multilinear A. 60: 1239--1244, 2012''. More precisely, we prove that for every unit quaternion $φ$, any $φ$-Hermitian quaternionic matrix can be transformed into a real diagonal matrix under unitary $φ$-congruence. It should be noted that, when $φ\in\mathbb{S}$, the resulting real diagonal matrix can be chosen to have only nonnegative entries. For $φ\notin\mathbb{S}$, however, such a choice is not always possible.</summary>
+    <category term="math.RA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-19T06:57:12Z</published>
+    <arxiv:comment>22 pages</arxiv:comment>
+    <arxiv:primary_category term="math.RA"/>
+    <author>
+      <name>Cailing Yao</name>
+    </author>
+    <author>
+      <name>Bingzhe Hou</name>
+    </author>
+    <author>
+      <name>Yue Xin</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.22498v1</id>
+    <title>On variation functions of lacunary series</title>
+    <updated>2026-09-18T19:02:08Z</updated>
+    <link href="https://arxiv.org/abs/2609.22498v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.22498v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study variation functions of some lacunary series along the sequence of $b$-adic partitions, where $b&gt;1$ is an integer. By such a lacunary series, we mean that in the definition of the well-known Weierstrass function, the Lipschitz continuous cosine and sine functions are replaced by a continuous and piecewise continuously differentiable periodic function whose Fourier series has zero $(jb)^{\mathrm{th}}$-Fourier coefficients for all non-zero integers $j$. In the proofs, we use a probabilistic approach applying a martingale central limit theorem. Our result extends some recent results of Han, Schied and Zhang (2021), and can be applied when one chooses the periodic function in question, for example, as the Takagi function, a Weierstrass function or a certain lacunary series itself.</summary>
+    <category term="math.PR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-18T19:02:08Z</published>
+    <arxiv:comment>35 pages</arxiv:comment>
+    <arxiv:primary_category term="math.PR"/>
+    <author>
+      <name>Matyas Barczy</name>
+    </author>
+    <author>
+      <name>Peter Kern</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.21688v1</id>
+    <title>Quadratic and $p$-th variation of random signed Takagi--Landsberg bridges</title>
+    <updated>2026-09-18T12:24:45Z</updated>
+    <link href="https://arxiv.org/abs/2609.21688v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.21688v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study random signed Takagi--Landsberg bridges with independent Rademacher Faber--Schauder coefficients. At index $H=1/2$, we prove that every fixed deterministic refining sequence of partitions with vanishing mesh yields quadratic variation $t$, almost surely and uniformly in $t\in[0,1]$. For partitions that need not be refining, the mesh condition $o(1/\log n)$ is sufficient, and its order is sharp. Our proofs use an operator representation of the quadratic sums and moment bounds for Rademacher chaos. We also show that asymmetric signs can destroy this invariance. At every index $H\ne1/2$, we construct a deterministic refining sequence along which the critical $p$-power sums, with $p=1/H$, have two distinct finite accumulation points almost surely. At $H=1/4$, uniform thirds grids provide an explicit alternative to the dyadic limit. Thus $H=1/2$ is the unique index in the symmetric family at which critical variation is invariant along every fixed deterministic refining sequence. Nevertheless the variation index equals $1/H$ almost surely across a large sequence of partitions.</summary>
+    <category term="math.PR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.MF" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-18T12:24:45Z</published>
+    <arxiv:primary_category term="math.PR"/>
+    <author>
+      <name>Purba Das</name>
+    </author>
+    <author>
+      <name>Alexander Schied</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2608.11145v2</id>
+    <title>On the Assouad dimension of Weierstrass function graphs</title>
+    <updated>2026-08-28T09:32:50Z</updated>
+    <link href="https://arxiv.org/abs/2608.11145v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2608.11145v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The class of Weierstrass functions $W_{a,b}$ is one of the first class of examples of continuous and nowhere differentiable real functions. A challenging line of research has been to determine the various dimensions of graphs $G(W_{a,b})$ of such functions. For instance, the Hausdorff dimension of $G(W_{a,b})$ was only recently determined by Shen in 2018, after a long series of partial results by many different authors. While the Assouad dimension of $G(W_{a,b})$ remains an open problem, also posed as a question by J. M. Fraser, there have been many indications that it might be equal to $2$. Such indications include the graph of Wiener processes, the graphs of almost all Hölder functions in the Baire category sense, and the graphs of Weierstrass functions after a series of countably many reflections all having Assouad dimension equal to $2$. In this paper we show that this is not the case, providing a quantitative upper bound on the Assouad dimension of $G(W_{a,b})$ that is strictly less than $2$. In particular, we show that such a bound is true for a class of generalized Weierstrass functions $W_{a,b}^φ(x) = \sum_{j=0}^\infty a^jφ(b^j x)$, which includes $W_{a,b}$ and the class of Takagi functions. The latter fact is used to also answer in the negative a conjecture of H. Yu on the Assouad dimension of graphs of Takagi functions for parameters $a\in (0,1)$, $b\in (1/a, \infty)\cap \mathbb{Z}$.</summary>
+    <category term="math.DS" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CA" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.MG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-08-11T17:04:13Z</published>
+    <arxiv:comment>26 pages, 1 figure</arxiv:comment>
+    <arxiv:primary_category term="math.DS"/>
+    <author>
+      <name>Efstathios Konstantinos Chrontsios Garitsis</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2607.11069v1</id>
+    <title>Sharp Ternary Martingale Isoperimetry and $n$-adic Takagi-Type Lower Bounds</title>
+    <updated>2026-07-13T04:17:27Z</updated>
+    <link href="https://arxiv.org/abs/2607.11069v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2607.11069v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Let $S_1$ be the one-variation associated with the regular $n$-adic martingale filtration on $[0,1)$. We study the martingale isoperimetric profile \[ V_n(x):= \inf_{\substack{A\subset[0,1)\ {\rm measurable}\\ |A|=x}} \|S_1(\mathbbm 1_A)\|_1 . \] For the ternary filtration we determine this profile exactly. Namely, \[ V_3(x)=T_3(x):= \sum_{j=0}^{\infty}3^{-j}ψ_3(\{3^j x\}), \] where \[ ψ_3(t)= \min\left\{ \frac{1+2\left|t-\frac12\right|}{3}, \frac{2-4\left|t-\frac12\right|}{3} \right\}, \qquad 0\le t\le1 . \] Thus the sharp ternary profile is a Takagi-type Bellman function. It is, however, not the usual ternary Takagi--van der Waerden function $ω_3$; for example, \[ T_3(1/3)=4/9, \qquad ω_3(1/3)=1/3 . \] For general $n\ge2$, we prove that every measurable $A\subset[0,1)$ satisfies \[ \|S_1(\mathbbm 1_A)\|_1 \ge ω_n(|A|^*) \asymp_n |A|^*\log\frac1{|A|^*}, \qquad |A|^*:=\min\{|A|,1-|A|\}. \] Moreover, this logarithmic order is sharp up to a constant depending only on $n$.
+  Finally, for every $0&lt;α&lt;1$, we prove the endpoint estimate \[ \|S_1(\mathbbm 1_A)\|_α\ge |A|^*, \] and show that it is sharp up to a constant depending only on $α$ and $n$.</summary>
+    <category term="math.PR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-07-13T04:17:27Z</published>
+    <arxiv:primary_category term="math.PR"/>
+    <author>
+      <name>Natanael Alpay</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2607.07901v1</id>
+    <title>Closed-Loop Dynamic Validator Node Scaling in Private Substrate Blockchains Using Takagi-Sugeno Fuzzy Inference</title>
+    <updated>2026-07-08T20:26:02Z</updated>
+    <link href="https://arxiv.org/abs/2607.07901v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2607.07901v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Private blockchain networks run with fixed node configurations that cannot adapt to changing workload conditions. Too many nodes serving a light workload waste resources; too few nodes facing heavy demand slow block production and degrade finalisation. The right validator count is hard to determine, as it depends on overlapping factors that shift over time. This paper presents a Takagi-Sugeno (TS) fuzzy inference system that reads live blockchain parameters (block production time, block size, and active node count) and outputs a continuous efficiency score alongside a scaling recommendation: Scale Up, Maintain, or Scale Down. The controller uses triangular membership functions across three linguistic variables, evaluated through a complete 27-rule base with product t-norm aggregation. A key contribution is an empirical recalibration of the membership functions, anchoring linguistic terms to the observed operating range of the testbed rather than to theoretical extremes. The system is evaluated on a 10-node Substrate blockchain network storing real smart water meter data hashes from the Queensland Government open data portal. Statistical analysis across configurations of 4, 7, and 10 active nodes confirms that the controller produces distinct operational profiles reflecting each configuration's provisioning state. In closed-loop experiments, the controller autonomously adjusts validator participation in both directions, activating validators under rising load and removing them under over-provisioning, converging to the same stable equilibrium from both directions. Compared against three threshold-based baselines, it shows fewer scaling oscillations while maintaining comparable block production times. Results show that TS fuzzy inference can support autonomous validator management in private blockchain deployments, with stable scaling behaviour threshold approaches cannot match.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-07-08T20:26:02Z</published>
+    <arxiv:comment>9 pages, 5 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Thandile Nododile</name>
+    </author>
+    <author>
+      <name>Ayinde M. Usman</name>
+    </author>
+    <author>
+      <name>Clement N. Nyirenda</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2605.23461v1</id>
+    <title>An almost sure invariance principle for the Takagi-van der Waerden class functions</title>
+    <updated>2026-05-22T10:22:34Z</updated>
+    <link href="https://arxiv.org/abs/2605.23461v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2605.23461v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The Takagi-van der Waerden functions are a well-known class of continuous but nowhere differentiable functions. In this paper, we study their weighted versions, the Takagi-van der Waerden class functions $f_{r,a}(x)$, from a probabilistic point of view. We prove that the local modulus of continuity of $f_{r,a}(x)$ is described by a standard Brownian motion under some regularity assumptions on the weights, as an application of a strong approximation for elephant random walks remembering the very recent past with variable step length.</summary>
+    <category term="math.PR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-05-22T10:22:34Z</published>
+    <arxiv:comment>27 pages, 2 figures</arxiv:comment>
+    <arxiv:primary_category term="math.PR"/>
+    <author>
+      <name>Yuzaburo Nakano</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2604.17809v1</id>
+    <title>A generalization of the Takagi function for beta-expansions</title>
+    <updated>2026-04-20T05:01:47Z</updated>
+    <link href="https://arxiv.org/abs/2604.17809v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2604.17809v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We consider a generalized Takagi function for beta-expansions with the base $1&lt;β\leq2$, motivated by multifractal analysis for digit frequency sets of beta-expansions [20]. We show that it is pointwise $α$-Hölder continuous for any $α\in(0,1)$ but not pointwise Lipschitz continuous on the unit interval except a Lebesgue null set. Our proof relies on a formula for the generalized Takagi function reflecting its oscillations of the sum of digits and some basic limit theorems for the corresponding beta-map.</summary>
+    <category term="math.DS" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-04-20T05:01:47Z</published>
+    <arxiv:comment>12pages, no figures</arxiv:comment>
+    <arxiv:primary_category term="math.DS"/>
+    <author>
+      <name>Shintaro Suzuki</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2603.22221v1</id>
+    <title>Dynamics of the Takagi function and the shadowing property</title>
+    <updated>2026-03-23T17:18:12Z</updated>
+    <link href="https://arxiv.org/abs/2603.22221v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2603.22221v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The Takagi function $T:[0,1]\to \mathbb{R}$ is a classical example of a continuous nowhere differentiable function. In this paper, we study the discrete dynamical system generated by the Takagi function. First, we prove that for almost every point $x\in [0,1]$, the orbit $(T^n(x))_n$ converges to $2/3$. We introduce the family of Takagi maps, given by $\textbf{T}_γ=γ\cdot T$, where $γ&gt;0$ is a parameter. We also study the shadowing property for this family of maps. We show that the Takagi function has the shadowing property. Additionally, we provide two distinct techniques that allow us to find values of the parameter $γ$ for which $\textbf{T}_γ$ fails to have the shadowing property. Finally, we pose some open questions.</summary>
+    <category term="math.DS" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-03-23T17:18:12Z</published>
+    <arxiv:primary_category term="math.DS"/>
+    <author>
+      <name>Zoltán Buczolich</name>
+    </author>
+    <author>
+      <name>Jesús Llorente</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2603.21420v1</id>
+    <title>A Unified Theoretical Framework for HFB Resonant States: Integration of the Complex-Scaled Jost Function and Autonne-Takagi Normalization</title>
+    <updated>2026-03-22T22:06:22Z</updated>
+    <link href="https://arxiv.org/abs/2603.21420v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2603.21420v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We develop a theoretical framework to describe quasiparticle resonance states within the Hartree-Fock-Bogoliubov (HFB) theory by integrating the complex-scaled Jost
+  function method with the Autonne-Takagi factorization. The HFB completeness relation is derived from the analytical properties of the Green's function using contour
+  integration in the complex energy plane, where the complex scaling method (CSM) is shown to be essential for explicitly separating resonance pole contributions from the
+  continuum background. To uniquely define and normalize the resonant wave functions (Gamow states), the Autonne-Takagi factorization is applied to the rank-1 residue
+  matrix of the flux-adjusted S-matrix at the pole energy. This scheme determines the absolute scale and phase of the eigenfunctions without relying on artificial
+  adjustments or phenomenological basis sets. Numerical analysis confirms that physical observables and the defined wave functions remain invariant under the rotation of
+  the complex scaling angle $θ$. Furthermore, the T-matrix residues calculated via the Mittag-Leffler expansion are shown to be in exact numerical agreement with
+  those obtained from the microscopic integrals of the Takagi-normalized Gamow states. Our analysis of the scattering profiles reveals that hole-type quasiparticle
+  resonances can be understood as a manifestation of the Fano process originating from the interference between the discrete poles and the background continuum. The
+  proposed normalization scheme provides a foundation for evaluating the collectivity of various excitation modes in open quantum many-body systems.</summary>
+    <category term="nucl-th" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-03-22T22:06:22Z</published>
+    <arxiv:comment>20 pages, 7 figures</arxiv:comment>
+    <arxiv:primary_category term="nucl-th"/>
+    <author>
+      <name>Kazuhito Mizuyama</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2602.06368v2</id>
+    <title>Dimension spectrum of digit frequency sets for beta-expansions</title>
+    <updated>2026-09-15T00:43:57Z</updated>
+    <link href="https://arxiv.org/abs/2602.06368v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2602.06368v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>For any beta-shift $(X_β,σ)$ on two symbols, i.e., the symbolic coding of the beta-map for $1&lt;β\leq2$, we give an exact formula for the Hausdorff dimension $\dim_{H} Λ_{α(t)}$ as a function of $t\in\mathbb{R}$, where $Λ_α$ denotes the frequency set of the digit $1$ defined by \[Λ_α=\Biggl\{(x_i)_{i=1}^\infty\in X_β;\ \lim_{n\to\infty}\frac{1}{n}\sum_{i=1}^{n}x_i=α\Biggr\}\] for $α\in[0,1]$ and $α(t)$ is an explicit function related to the quasi-greedy expansion of $1$. The formula is derived from explicit formulae for eigenfunctions and eigenfunctionals corresponding to the leading eigenvalue $λ_t$ of the transfer operator $\mathcal{L}_t$ with the potential $tχ_{C_1}$ for $t\in\mathbb{R}$, where $χ_{C_{1}}$ denotes the indicator function of the cylinder set $C_1=\{(x_i)_{i=1}^\infty\in X_β; x_1=1\}$. These formulae can be applied not only to the leading eigenvalue but also to the other isolated eigenvalues of $\mathcal{L}_t$, which yields a precise spectral decomposition of $\mathcal{L}_t$. As a further application, we investigate the distribution function of the push-forward of the eigenmeasure corresponding to $λ_t$ by the inverse map of the coding map. We show that the distribution function after a change of variables for $t$ is equal to the Lebesgue singular function if $β=2$ and satisfies an analogy of the Hata-Yamaguchi formula, which yields a generalization of the Takagi function for beta-expansions with the base $1&lt;β&lt;2$.</summary>
+    <category term="math.DS" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-02-06T03:52:53Z</published>
+    <arxiv:comment>35pages, no figures, revised version</arxiv:comment>
+    <arxiv:primary_category term="math.DS"/>
+    <author>
+      <name>Shintaro Suzuki</name>
+    </author>
+    <arxiv:doi>10.1016/j.aim.2026.111261</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1016/j.aim.2026.111261" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2601.15105v2</id>
+    <title>Brjuno-Like Functions for nonlinear expanding maps: Fractional Derivatives and Regularity Dichotomies</title>
+    <updated>2026-02-03T22:12:44Z</updated>
+    <link href="https://arxiv.org/abs/2601.15105v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2601.15105v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Cohomological equations appear frequently in dynamical systems. One of the most classical examples is the Livšic equation $$ v(x) = α\circ F(x) - α(x).$$ The existence and regularity of its solutions $α$ is well understood when $F$ is a hyperbolic dynamical system (for instance an expanding map of the circle) and $v$ is a Hölder function.
+  The $\textbf{twisted cohomological equation}$ $$ v(x) = α\circ F(x) - (DF(x))^β\, α(x) $$ is much less well understood. Functions similar to the famous Brjuno, Weierstrass, and Takagi functions appear as solutions of this equation. This functional equation also appears in the work of M. Lyubich, and of Avila, Lyubich, and de Melo in their study of deformations of quadratic-like and real-analytic maps.
+  Nevertheless, there are some striking results concerning the (lack of) regularity of solutions $α$ when $F$ is a linear endomorphism of the circle and $v$ is very regular. Notable contributions include works by Berry and Lewis; Ledrappier; Przytycki and Urbański, and more recently by Barański, Bárány and Romanowska, as well as by Shen, and by Ren and Shen, on Takagi and Weierstrass (and Weierstrass-like) functions.
+  We study the regularity of solutions $α$ when $F$ is a $\textbf{nonlinear}$ expanding map of the circle and $v$ is not differentiable or even continuous, a setting in which previously used transversality techniques do not appear to be applicable. The new approach uses fractional derivatives to reduce the study of the twisted cohomological equation to that of a corresponding Livšic cohomological equation, and to show that the resulting distributional solutions (in the sense of Schwartz) satisfy certain Central Limit Theorem.</summary>
+    <category term="math.DS" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-01-21T15:47:13Z</published>
+    <arxiv:comment>60 pages. 1 figure</arxiv:comment>
+    <arxiv:primary_category term="math.DS"/>
+    <author>
+      <name>Stefano Marmi</name>
+    </author>
+    <author>
+      <name>Daniel Smania</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2512.12766v1</id>
+    <title>Eigen, singular, cosine-sine, and Autonne--Takagi vectors distributions of random matrix ensembles</title>
+    <updated>2025-12-14T17:01:47Z</updated>
+    <link href="https://arxiv.org/abs/2512.12766v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2512.12766v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We show that some of the best-known matrix decompositions of some of the best-known random matrix ensembles give us the unique $G$-invariant uniform distributions on some of the best-known manifolds. The eigenvectors distributions of the Gaussian, Laguerre, and Jacobi ensembles are all given by the uniform distribution on the complete flag manifold. The singular vectors distributions of Ginibre ensembles are given by the uniform distribution on a product of the complete flag manifold with a Stiefel manifold. Circular ensembles split into two types: The cosine-sine vectors distributions of circular real, unitary, and quaternionic ensembles are given by the uniform distributions on products of a (partial) flag manifold with copies of the orthogonal, unitary, or compact symplectic groups. The Autonne--Takagi vectors distributions of circular orthogonal, Lagrangian, and symplectic ensembles are given by the uniform distributions on Lagrangian Grassmannians.</summary>
+    <category term="math.PR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.DG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-12-14T17:01:47Z</published>
+    <arxiv:comment>21 pages</arxiv:comment>
+    <arxiv:primary_category term="math.PR"/>
+    <author>
+      <name>Yihan Guo</name>
+    </author>
+    <author>
+      <name>Lek-Heng Lim</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2511.15928v1</id>
+    <title>The Landau-Selberg-Delange method for products of Dirichlet $L$-functions, and applications, I</title>
+    <updated>2025-11-19T23:25:27Z</updated>
+    <link href="https://arxiv.org/abs/2511.15928v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2511.15928v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The Landau-Selberg-Delange method gives precise asymptotic formulas for the partial sums $\sum_{n \le x} \, a_n$ of a Dirichlet series $\sum_n \, a_n/n^s$ that behaves like a complex power of the Riemann zeta function. However, situations often arise when the Dirichlet series behaves like a product of complex powers of several Dirichlet $L$-functions to a modulus $q$. In such situations, one often requires sharp asymptotic formulas for the partial sums $\sum_{n \le x} \, a_n$ that apply in much wider ranges of $q$ than permitted by known forms of the Landau-Selberg-Delange method. In this manuscript, we address this problem, giving new estimates on $\sum_{n \le x} \, a_n$ in ranges of $q$ that are (in most applications) much wider than attainable from previous results. Our results also weaken certain hypotheses on the size of $\{a_n\}_n$. As applications of our main theorems, we extend Landau's classical results on the distribution of integers with prime factors restricted to progressions, and improve upon Chang, Martin and Nguyen's work on the distributions of the least invariant factors and least primary factors of multiplicative groups. We also extend the classical Sathe-Selberg theorem and study the local laws of the functions $Ω_a(n)$ and $ω_a(n)$, that count (with and without multiplicity, respectively), the number of prime divisors of $n$ lying in the progression $a$ mod $q$.</summary>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-11-19T23:25:27Z</published>
+    <arxiv:comment>41 pages, 4 figures. A more refined version to follow. Comments are welcome</arxiv:comment>
+    <arxiv:primary_category term="math.NT"/>
+    <author>
+      <name>Akash Singha Roy</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2508.21683v2</id>
+    <title>Local level sets of the Takagi-van der Waerden function</title>
+    <updated>2026-02-11T03:07:18Z</updated>
+    <link href="https://arxiv.org/abs/2508.21683v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2508.21683v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this paper, we investigate the Takagi-van der Waerden function, $$
+  T_r(x) = \sum_{n=0}^{\infty} \frac{φ(r^n x)}{r^n} ,\quad x\in [0,1], \quad r \in \mathbb{Z}^+, $$ where $φ(x)={\rm dist}(x,\mathbb{Z})$ represents the distance from $x$ to the nearest integer. %We prove that for every even integer $r \geq 2$, the expected number of local level sets contained in the level set $L_r(y)$ is $1 + 1/r$, if $y$ is a random variable uniformly distributed over the range of $T_r$.
+  Lagarias and Maddock [Level sets of the Takagi function: local level sets, \emph{Monatsh. Math.}, {\bf 166} (2012), No. 2, 201--238] introduced the notion of local level sets for the classical Takagi function $T_2$. They proved that if $y$ is a random variable uniformly distributed over the range of $T_2$, then the expected number of local level sets contained in the level set $L_2(y)$ equals $3/2$. We extend the study by defining an analogous concept of local level sets for all even integers $r$. Then we prove that, for every even integer $r\geq 2$, if $y$ is a random variable uniformly distributed, then the expected number of local level sets contained in the level set $L_r(y)$ equals $1 + 1/r$.</summary>
+    <category term="math.CA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-08-29T14:51:42Z</published>
+    <arxiv:primary_category term="math.CA"/>
+    <author>
+      <name>Lai Jiang</name>
+    </author>
+    <author>
+      <name>Ting-Ting Ying</name>
+    </author>
+    <author>
+      <name>Yi-Yang Zhang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2505.08285v2</id>
+    <title>Limit theorems for elephant random walks remembering the very recent past, with applications to the Takagi-van der Waerden class functions</title>
+    <updated>2025-08-26T12:38:00Z</updated>
+    <link href="https://arxiv.org/abs/2505.08285v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2505.08285v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study the Takagi-van der Waerden functions $f_r (x)$, a well-known class of continuous but nowhere differentiable functions, from probabilistic point of view. As an application of elephant random walks remembering the very recent past (ERWVRP, a.k.a. symmetric correlated random walks), we obtain precise estimates for the oscillations of $f_r (x)$. We also establish a result on the necessary and sufficient condition for localization of the ERWVRP with variable step length, which can be applied to obtain a complete description of the differentiability properties of the Takagi-van der Waerden class functions.</summary>
+    <category term="math.PR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-05-13T06:58:43Z</published>
+    <arxiv:comment>14 pages, 4 figures</arxiv:comment>
+    <arxiv:primary_category term="math.PR"/>
+    <author>
+      <name>Yuzaburo Nakano</name>
+    </author>
+    <author>
+      <name>Masato Takei</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2504.06931v1</id>
+    <title>Centered Takagi--van der Waerden functions and their Lipschitz derivatives</title>
+    <updated>2025-04-09T14:37:47Z</updated>
+    <link href="https://arxiv.org/abs/2504.06931v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2504.06931v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Using a modification of a generalized Takagi-van der Waerden function on a metric space we prove that for any closed subset of a metric space without isolated points there exists a continuous function such that its big and local Lipschitz derivatives are equal to infinity exactly on this set. Moreover, if given space is hermetic (for example, if it is normed) then the little Lipschitz derivative has the same property.</summary>
+    <category term="math.FA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-04-09T14:37:47Z</published>
+    <arxiv:primary_category term="math.FA"/>
+    <author>
+      <name>Oleksandr V. Maslyuchenko</name>
+    </author>
+    <author>
+      <name>Ziemowit M. Wójcicki</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2504.05125v1</id>
+    <title>Interpretable Style Takagi-Sugeno-Kang Fuzzy Clustering</title>
+    <updated>2025-04-07T14:28:56Z</updated>
+    <link href="https://arxiv.org/abs/2504.05125v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2504.05125v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Clustering is an efficient and essential technique for exploring latent knowledge of data. However, limited attention has been given to the interpretability of the clusters detected by most clustering algorithms. In addition, due to the homogeneity of data, different groups of data have their own homogeneous styles. In this paper, the above two aspects are considered, and an interpretable style Takagi-Sugeno-Kang (TSK) fuzzy clustering (IS-TSK-FC) algorithm is proposed. The clustering behavior of IS-TSK-FC is fully guided by the TSK fuzzy inference on fuzzy rules. In particular, samples are grouped into clusters represented by the corresponding consequent vectors of all fuzzy rules learned in an unsupervised manner. This can explain how the clusters are generated in detail, thus making the underlying decision-making process of the IS-TSK-FC interpretable. Moreover, a series of style matrices are introduced to facilitate the consequents of fuzzy rules in IS-TSK-FC by capturing the styles of clusters as well as the nuances between different styles. Consequently, all the fuzzy rules in IS-TSK-FC have powerful data representation capability. After determining the antecedents of all the fuzzy rules, the optimization problem of IS-TSK-FC can be iteratively solved in an alternation manner. The effectiveness of IS-TSK-FC as an interpretable clustering tool is validated through extensive experiments on benchmark datasets with unknown implicit/explicit styles. Specially, the superior clustering performance of IS-TSK-FC is demonstrated on case studies where different groups of data present explicit styles. The source code of IS-TSK-FC can be downloaded from https://github.com/gusuhang10/IS-TSK-FC.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-04-07T14:28:56Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Suhang Gu</name>
+    </author>
+    <author>
+      <name>Ye Wang</name>
+    </author>
+    <author>
+      <name>Yongxin Chou</name>
+    </author>
+    <author>
+      <name>Jinliang Cong</name>
+    </author>
+    <author>
+      <name>Mingli Lu</name>
+    </author>
+    <author>
+      <name>Zhuqing Jiao</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2502.16045v2</id>
+    <title>Sharp Lower Bounds for Dyadic Square Functions of indicator functions of sets</title>
+    <updated>2026-04-13T04:20:41Z</updated>
+    <link href="https://arxiv.org/abs/2502.16045v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2502.16045v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study lower bounds for dyadic square functions of indicator functions. In the case of the dyadic square function $S_{2}$ we obtain a sharp lower bound: for every measurable $A \subset {[0,1)}$, we have \[ \|S_{2}(\mathbbm{1}_{A})\|_{1}\ge \mathbb{E}_{|A|}\big[\sqrtτ\big]\asymp |A|^{*}\log_2\frac{1}{|A|^{*}}, \] where $τ$ is the first exit time from $(0,1)$ of a standard Brownian motion started at $|A|$, and $|A|^{*}:=\min\{|A|,1-|A|\}$. This estimate gives logarithmic improvement over the classical Burkholder--Davis--Gundy lower bound $|A|^{*}$. In addition, we show a sharp inequality \[ \|S_{1}(\mathbbm{1}_{A})\|_{1} \ge T(|A|)\asymp |A|^{*}\log_{2}\frac{1}{|A|^{*}}, \] where $T(x)=\sum_{k=0}^{\infty}\frac{\operatorname{dist}(2^{k}x,\mathbb{Z})}{2^{k}}$ is the Takagi function.</summary>
+    <category term="math.CA" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-02-22T02:45:51Z</published>
+    <arxiv:primary_category term="math.CA"/>
+    <author>
+      <name>Natanael Alpay</name>
+    </author>
+    <author>
+      <name>Paata Ivanisvili</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2502.01140v2</id>
+    <title>Assouad dimension of the Takagi function</title>
+    <updated>2025-03-14T15:58:51Z</updated>
+    <link href="https://arxiv.org/abs/2502.01140v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2502.01140v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>For any integer $b\geq2$ and real series $\{c_n\}$ such that $\sum_{n=0}^\infty|c_n|&lt;\infty$, the generalized Takagi function $f_{{\mathbf c},b}(x)$ is defined by $$
+  f_{{\mathbf c},b}(x):=\sum_{n=0}^\infty c_nφ(b^n x), \quad x\in [0,1], $$ where $φ(x)=dist(x,\mathbb{Z})$ is the distance from $x$ to the nearest integer. The collection of functions with the form are called the Takagi class. In this paper, we show that in the case that $\varlimsup_{n \to \infty} b^n |c_n|&lt;\infty$, the Assouad dimension of the graph ${\mathcal G} f_{{\mathbf c},b}=\{(x,f_{{\mathbf c},b}(x)):x\in[0,1]\}$ for the generalized Takagi function $f_{{\mathbf c},b}(x)$ is equal to one, that is, $$ \dim_A {\mathcal G} f_{{\mathbf c},b}=1. $$ In particular, for each $0&lt;a&lt;1$ and integer $b \geq 2$, we define Takagi function $T_{a,b}$ as followed, $$
+  T_{a,b}(x):=\sum_{n=0}^\infty a^n φ(b^n x), \quad x\in [0,1]. $$ Then $
+  \dim_A {\mathcal G} T_{a,b}=1 $
+if and only if $0&lt;a \leq 1/b$.</summary>
+    <category term="math.CA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-02-03T08:16:47Z</published>
+    <arxiv:primary_category term="math.CA"/>
+    <author>
+      <name>Lai Jiang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2501.17535v1</id>
+    <title>Probabilistic interpretation of the Selberg--Delange Method in analytic number theory</title>
+    <updated>2025-01-29T10:10:33Z</updated>
+    <link href="https://arxiv.org/abs/2501.17535v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2501.17535v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In analytic number theory, the Selberg--Delange Method provides an asymptotic formula for the partial sums of a complex function $f$ whose Dirichlet series has the form of a product of a well-behaved analytic function and a complex power of the Riemann zeta function. In probability theory, mod-Poisson convergence is a refinement of convergence in distribution toward a normal distribution. This stronger form of convergence not only implies a Central Limit Theorem but also offers finer control over the distribution of the variables, such as precise estimates for large deviations.
+  In this paper, we show that results in analytic number theory derived using the Selberg--Delange Method lead to mod-Poisson convergence as $x \to \infty$ for the number of distinct prime factors of a randomly chosen integer between $1$ and $x$, where the integer is distributed according to a broad class of multiplicative functions.
+  As a Corollary, we recover a part of a recent result by Elboim and Gorodetsky under different, though related, conditions: A Central Limit Theorem for the number of distinct prime factors of such random integers.</summary>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.PR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-01-29T10:10:33Z</published>
+    <arxiv:comment>17 pages</arxiv:comment>
+    <arxiv:primary_category term="math.NT"/>
+    <author>
+      <name>Maximilian Janisch</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2501.04324v1</id>
+    <title>LU Decomposition and Generalized Autoone-Takagi Decomposition of Dual Matrices and their Applications</title>
+    <updated>2025-01-08T07:52:05Z</updated>
+    <link href="https://arxiv.org/abs/2501.04324v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2501.04324v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper uses matrix transformations to provide the Autoone-Takagi decomposition of dual complex symmetric matrices and extends it to dual quaternion $η$-Hermitian matrices. The LU decomposition of dual matrices is given using the general solution of the Sylvester equation, and its equivalence to the existence of rank-k decomposition and dual Moore-Penrose generalized inverse (DMPGI) is proved. Similar methods are then used to provide the Cholesky decomposition of dual real symmetric positive definite matrices. Both of our decompositions are driven by applications in numerical linear algebra.</summary>
+    <category term="math.NA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-01-08T07:52:05Z</published>
+    <arxiv:comment>20 pages, 0 figures. This paper has been accepted for publication in Linear and Multilinear Algebra. The final published version may differ</arxiv:comment>
+    <arxiv:primary_category term="math.NA"/>
+    <author>
+      <name>Renjie Xu</name>
+    </author>
+    <author>
+      <name>Yimin Wei</name>
+    </author>
+    <author>
+      <name>Hong Yan</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2501.02783v5</id>
+    <title>Measuring rationality of Schwede--Takagi pairs</title>
+    <updated>2026-04-22T16:36:44Z</updated>
+    <link href="https://arxiv.org/abs/2501.02783v5" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2501.02783v5" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We begin by giving a derived characterization of rational singularities for pairs in the sense of Schwede--Takagi. This characterization extends a characterization of rational singularities due to Lank--Venkatesh to pairs on normal varieties over fields of characteristic zero. As an application, we introduce a categorical invariant that measures the failure of rationality for pairs on affine varieties that are locally complete intersections.</summary>
+    <category term="math.AG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.AC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-01-06T05:59:35Z</published>
+    <arxiv:comment>to appear J. Pure Appl. Algebra; appendix for Kollár--Kovács pairs added</arxiv:comment>
+    <arxiv:primary_category term="math.AG"/>
+    <author>
+      <name>Pat Lank</name>
+    </author>
+    <author>
+      <name>Peter McDonald</name>
+    </author>
+    <author>
+      <name>Sridhar Venkatesh</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2407.15201v3</id>
+    <title>A $q$-weighted analogue of the Trollope-Delange formula</title>
+    <updated>2025-07-03T13:45:48Z</updated>
+    <link href="https://arxiv.org/abs/2407.15201v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2407.15201v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Let $s(n)$ denote the number of "$1$"s in the dyadic representation of a positive integer $n$ and sequence $S(n) = s(1)+s(2)+\dots+s(n-1)$. The Trollope-Delange formula is a classic result that represents the sequence $S$ in terms of the Takagi function. This work extends the result by introducing a $q$-weighted analog of $s(n)$, deriving a variant of the Trollope-Delange formula for this generalization. We show that for $1/2&lt;|q|&lt; 1$, nondifferentiable Takagi-Landsberg functions appear, whereas for $|q|&gt;1$, the resulting functions are differentiable almost everywhere. We further show how the result can be used to find limiting curves describing fluctuations in the ergodic theorem for the dyadic odometer.</summary>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.DS" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-07-21T15:46:07Z</published>
+    <arxiv:primary_category term="math.NT"/>
+    <author>
+      <name>Aleksei Minabutdinov</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2407.08146v1</id>
+    <title>Extending the Takagi-Taupin equations for x-ray nanobeam Bragg coherent diffraction</title>
+    <updated>2024-07-11T02:58:28Z</updated>
+    <link href="https://arxiv.org/abs/2407.08146v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2407.08146v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We present a new approach for simulating x-ray nanobeam Bragg coherent diffraction patterns based on the Takagi-Taupin equations. Compared to conventional methods, the current approach can be universally applied to any weakly strained system including semi-infinite crystals that diffract dynamically. It addresses issues such as the curved wavefront and re-divergence of the focused incident beam. We show excellent agreement against experimental data on a strained La0.7Sr0.3MnO3 thin film on SrTiO3 substrate, and a path to extracting physical information using automatic differentiation.</summary>
+    <category term="cond-mat.mes-hall" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-07-11T02:58:28Z</published>
+    <arxiv:primary_category term="cond-mat.mes-hall"/>
+    <author>
+      <name>T. Zhou</name>
+    </author>
+    <author>
+      <name>M. J. Cherukara</name>
+    </author>
+    <author>
+      <name>S. Kandel</name>
+    </author>
+    <author>
+      <name>M. Allain</name>
+    </author>
+    <author>
+      <name>N. Hua</name>
+    </author>
+    <author>
+      <name>O. Shpyrko</name>
+    </author>
+    <author>
+      <name>Y. Takamura</name>
+    </author>
+    <author>
+      <name>Z. Cai</name>
+    </author>
+    <author>
+      <name>S. O. Hruszkewycz</name>
+    </author>
+    <author>
+      <name>M. V. Holt</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2406.16960v1</id>
+    <title>Formulation of perfect-crystal diffraction from Takagi-Taupin equations. Numerical implementation in the crystalpy library</title>
+    <updated>2024-06-21T08:17:18Z</updated>
+    <link href="https://arxiv.org/abs/2406.16960v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2406.16960v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The Takagi-Taupin equations are solved in their simplest form (zero deformation) to obtain the Bragg-diffracted and transmitted complex amplitudes. The case of plane-parallel crystal plates is discussed using a matrix model. The equations are implemented in an open-source python library crystalpy adapted for numerical applications such as crystal reflectivity calculations and ray tracing.</summary>
+    <category term="physics.comp-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cond-mat.mtrl-sci" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.optics" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-06-21T08:17:18Z</published>
+    <arxiv:comment>11 pages, 6 figures</arxiv:comment>
+    <arxiv:primary_category term="physics.comp-ph"/>
+    <author>
+      <name>Jean-Pierre Guigay</name>
+    </author>
+    <author>
+      <name>Manuel Sanchez del Rio</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2406.05684v2</id>
+    <title>Takagi-van der Waerden functions in metric spaces and its Lipschitz derivatives</title>
+    <updated>2024-12-18T15:45:19Z</updated>
+    <link href="https://arxiv.org/abs/2406.05684v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2406.05684v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We introduce the Takagi--van der Waerden function with parameters $a{&gt;}b{&gt;}0$ by setting $f_{a,b}(x)=\sum\limits_{n=1}^\infty b^n d\big(x,S_n\big)$, where $S_n$ is a maximal $\frac1{a^n}$-separated set in a metric space $X$. So, if $X=\mathbb R$ and $S_n=\frac1{a^n}\mathbb Z$ then $f_{2,1}$ is the Takagi function and $f_{10,1}$ is the van der Waerden function which are the famous examples of nowhere differentiable functions. Then we prove that the big Lipschitz derivative $\mathrm{Lip} f_{a,b}(x)=+\infty$ if $a&gt;b&gt;2$ and $x$ is a non-isolated point of $X$. Moreover, if the shell porosity $p^s(X,x)&lt;λ&lt;1$ for some $λ$ and each non-isolated point $x\in X$ then the little Lipschitz derivative $\mathrm{lip} f_{a,b}(x)=+\infty$ for large enough $a&gt;b$ and any non-isolated point $x\in X$. In particular, this is true for any normed space. Finally, we prove that for any open set $A$ in a metric (normed) space $X$ without isolated points there exists a continuous function $f$ such that $\mathrm{Lip} f(x)=+\infty$ (and $\mathrm{lip} f(x)=+\infty$) exactly on $A$.</summary>
+    <category term="math.FA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-06-09T07:54:02Z</published>
+    <arxiv:primary_category term="math.FA"/>
+    <author>
+      <name>Oleksandr Maslyuchenko</name>
+    </author>
+    <author>
+      <name>Ziemowit Wójcicki</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2405.06829v1</id>
+    <title>Model Reference Control for Wind Turbine Systems in Full Load Region based on Takagi-Sugeno Fuzzy Systems</title>
+    <updated>2024-05-10T22:03:51Z</updated>
+    <link href="https://arxiv.org/abs/2405.06829v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2405.06829v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper presents a novel Model Reference Control (MRC) approach for wind turbine (WT) systems in the full load region employing a fuzzy Parallel Distribution Compensation Controller (PDC-C) derived using a Takagi-Sugeno (TS) fuzzy System approach. Through first-order Taylor series expansion, local linear submodels are generated and combined via triangular membership functions to develop a TS descriptor model. From here, the MRC PDC-C is synthesized by a constrained LMI optimization procedure, including damping characteristics of the elastic drive train, to track the desired rotor speed and generator torque based on the reference model dynamics. The controller is tested on the nonlinear WT model in simulation studies under various wind conditions, such as turbulent wind, wind gusts, and a Fault Ride Through (FRT) scenario where the generator torque is set to 0 p.u. for 150 ms.</summary>
+    <category term="eess.SY" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-05-10T22:03:51Z</published>
+    <arxiv:comment>9 pages, 6 figures</arxiv:comment>
+    <arxiv:primary_category term="eess.SY"/>
+    <author>
+      <name>Johannes Brunner</name>
+    </author>
+    <author>
+      <name>Jens Fortmann</name>
+    </author>
+    <author>
+      <name>Horst Schulte</name>
+    </author>
+  </entry>
+</feed>

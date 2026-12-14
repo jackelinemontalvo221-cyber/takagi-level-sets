@@ -1,0 +1,495 @@
+﻿OpenAlex ID	年份	题名	DOI	核心记录序号	引用核心记录	属于原六条的引文	命中检索	有摘要	题名或摘要初筛命中	OpenAlex 链接
+W7214758562	2026	Positive measure and level sets of the Takagi function	https://doi.org/10.48550/arxiv.2609.34377	15	1,3,4,5,7,8,10,11,14,19	是	tak taklevel theory	是	是	https://openalex.org/W7214758562
+W4415105206	2025	Local level sets of the Takagi-van der Waerden function	https://doi.org/10.48550/arxiv.2508.21683	19	1,3,4,5,7,8,9,10,11,12,14,20	是	tak taklevel theory	是	是	https://openalex.org/W4415105206
+W4390030559	2023	Slices of the Takagi function	https://doi.org/10.1017/etds.2023.117	20	1,2,3,4,5,7,8,9,10,11,12,16,17,18	是	tak theory	是	是	https://openalex.org/W4390030559
+W3003972905	2020	Weak tangent and level sets of Takagi functions	https://doi.org/10.1007/s00605-020-01377-9	10	1,11	是	tak taklevel theory	是	是	https://openalex.org/W3003972905
+W2094269796	2015	Hausdorff dimension of local level sets of Takagi’s function	https://doi.org/10.1007/s00605-015-0743-6	16	1,2,3,4,7,8,11,12	是	tak taklevel theory	否	是	https://openalex.org/W2094269796
+W1983076573	2014	Hausdorff dimension of level sets of generalized Takagi functions	https://doi.org/10.1017/s0305004114000309	18	1,2,3,4,5,6,7,8,9,11,12	是	tak taklevel theory	是	是	https://openalex.org/W1983076573
+W2078561904	2014	Correction and strengthening of “How large are the level sets of the Takagi function?”	https://doi.org/10.1007/s00605-014-0638-y	6	3,4,9	是	tak taklevel theory	否	是	https://openalex.org/W2078561904
+W2095584058	2014	On the level sets of the Takagi–van der Waerden functions	https://doi.org/10.1016/j.jmaa.2014.05.046	14	1,2,3,7,8,11	是	tak taklevel	否	是	https://openalex.org/W2095584058
+W1564887454	2013	The Hausdorff Dimension of the Generalized Level Sets of Takagi's Function	https://doi.org/10.14321/realanalexch.38.2.0421	17	1,2,11	是	tak taklevel theory	是	是	https://openalex.org/W1564887454
+W2049724044	2013	Level sets of signed Takagi functions	https://doi.org/10.1007/s10474-013-0332-x	9	1,2,3,4,5,7,8,11,12	是	tak taklevel theory	否	是	https://openalex.org/W2049724044
+W2060732645	2012	Level sets of the Takagi function: local level sets	https://doi.org/10.1007/s00605-012-0399-4	4	1,2,3,5,7,8,11,12	是	tak taklevel theory	否	是	https://openalex.org/W2060732645
+W2109509083	2012	The Takagi Function: a Survey	https://doi.org/10.14321/realanalexch.37.1.0001	1	3,4,5,7,8,11,12	是	tak theory	是	是	https://openalex.org/W2109509083
+W2119842257	2012	How large are the level sets of the Takagi function?	https://doi.org/10.1007/s00605-012-0390-0	3	4,5,7,8,11,12	是	tak taklevel theory	否	是	https://openalex.org/W2119842257
+W1967966752	2011	The Hausdorff dimension of the level sets of Takagi’s function	https://doi.org/10.1016/j.na.2011.05.001	11	3,4,7,12	是	tak taklevel theory	否	是	https://openalex.org/W1967966752
+W2050162182	2011	Level sets of the Takagi function: generic level sets	https://doi.org/10.1512/iumj.2011.60.4554	7	3,5,8,11,12	是	tak taklevel theory	是	是	https://openalex.org/W2050162182
+W2089160162	2011	The finite cardinalities of level sets of the Takagi function	https://doi.org/10.1016/j.jmaa.2011.10.060	5	3,4,7,8,11,12	是	tak taklevel theory coll	否	是	https://openalex.org/W2089160162
+W1591085177	2011	The Takagi Function and Its Properties	https://doi.org/10.48550/arxiv.1112.4205	2	1,3,4,5,7,8,11,12	是	tak theory	是	否	https://openalex.org/W1591085177
+W2353904606	2013	The Local Level Sets of Takagi on Symbol Space		13			taklevel theory	是	是	https://openalex.org/W2353904606
+W2059464913	2009	Level sets of the Takagi function: Hausdorff dimension	https://doi.org/10.1007/s00605-009-0109-z	12			tak taklevel theory	否	是	https://openalex.org/W2059464913
+W2060594575	2008	Irregular 1-sets on the graphs of continuous functions	https://doi.org/10.1007/s10474-008-7220-9	8			theory	否	否	https://openalex.org/W2060594575
+W4416841407	2026	Level sets of prevalent Weierstrass functions	https://doi.org/10.1112/jlms.70749		1,2,8,20	是		是	是	https://openalex.org/W4416841407
+W7164694660	2026	Fractal functions defined in terms of number representations in systems with a redundant alphabet	https://doi.org/10.30970/ms.65.2.115-126		1	是		是	是	https://openalex.org/W7164694660
+W7202269733	2026	On the Assouad dimension of Weierstrass function graphs	https://doi.org/10.48550/arxiv.2608.11145		1,10,20	是	theory	是	是	https://openalex.org/W7202269733
+W7214680753	2026	The derivative function of the zeta-star correspondence	https://doi.org/10.48550/arxiv.2609.31249		1	是		是	是	https://openalex.org/W7214680753
+W7224120071	2026	The Assouad Dimension of Graphs: An Affirmative Answer to Fraser's Question	https://doi.org/10.48550/arxiv.2610.37477		10,20		theory	是	是	https://openalex.org/W7224120071
+W7225170812	2026	The signed error-sum function of tent-map expansions	https://doi.org/10.48550/arxiv.2611.01955		1	是	theory	是	是	https://openalex.org/W7225170812
+W7242542490	2026	The Takagi Function and the Maximum Span of Interval Edge-Colorings	https://doi.org/10.48550/arxiv.2612.05310		1	是	tak theory	是	是	https://openalex.org/W7242542490
+W4408099064	2025	Level sets of prevalent Hölder functions	https://doi.org/10.1090/proc/17045		20			是	是	https://openalex.org/W4408099064
+W4410087366	2025	Dynamical properties of the Takagi map and its partial sums	https://doi.org/10.1080/10236198.2025.2500469		2,20	是		是	是	https://openalex.org/W4410087366
+W4416233514	2025	On the dimension theory of Okamoto’s function	https://doi.org/10.1017/prm.2025.10094		20			是	是	https://openalex.org/W4416233514
+W7166846731	2025	The sets of maximum points for some nowhere differentiable functions	https://doi.org/10.15099/0002002333		1	是	theory	是	是	https://openalex.org/W7166846731
+W4405254298	2024	Fibre stability for dominated self-affine sets	https://doi.org/10.48550/arxiv.2412.06579		20			是	是	https://openalex.org/W4405254298
+W4378501497	2023	Visible parts and slices of Ahlfors regular sets	https://doi.org/10.48550/arxiv.2305.16026		20			是	是	https://openalex.org/W4378501497
+W2884874262	2021	Dirichlet series associated to sum-of-digits functions	https://doi.org/10.1142/s1793042122500415		2	是		是	是	https://openalex.org/W2884874262
+W3214125464	2021	A Few Identities of the Takagi Function on Dyadic Rationals.			1	是	tak theory	是	是	https://openalex.org/W3214125464
+W4306882037	2021	Takagi Function Identities on Dyadic Rationals	https://doi.org/10.48550/arxiv.2111.05996		1	是	tak theory	是	是	https://openalex.org/W4306882037
+W2913005705	2019	On the Extrema of Functions in the Takagi Class			1,2	是	tak theory	是	是	https://openalex.org/W2913005705
+W2954844645	2019	Superdifferential of the Takagi function	https://doi.org/10.48550/arxiv.1906.10192		1,2	是	tak theory	是	是	https://openalex.org/W2954844645
+W2966468935	2019	Properties of the cumulated deficient binary digit sum	https://doi.org/10.48550/arxiv.1908.02250		2	是	theory coll	是	是	https://openalex.org/W2966468935
+W2981311086	2019	SOME TOPOLOGICAL RESULTS ON LEVEL SETS AND MULTIFRACTAL SETS	https://doi.org/10.1142/s0218348x20500097		4,8,16	是		是	是	https://openalex.org/W2981311086
+W7214344279	2018	Generalized Takagi-Van der Waerden Functions and their Subdifferentials	https://doi.org/10.68381/jca25083		1	是	tak	是	是	https://openalex.org/W7214344279
+W150671587	2010	Occupation Measure and Level Sets of the Weierstrass–Cellerier Function	https://doi.org/10.1007/978-0-8176-4888-6_1		8			是	是	https://openalex.org/W150671587
+W1020615937	2009	A Valós Analízis Dinamikai és Geometriai Mértékelméleti Vonatkozásai = Dynamical Systems, Geometric Measure Theoretic Aspects of Real Analysis			8			是	是	https://openalex.org/W1020615937
+W3179677864	2026	Takagi type functions and dynamical systems: The smoothness of the SBR measure and the existence and smoothness of local time	https://doi.org/10.1214/26-ejp1611		8		tak theory	是	否	https://openalex.org/W3179677864
+W4400668329	2026	On Hölder Continuity and $$p^\textrm{th}$$-Variation Function of Weierstrass-Type Functions	https://doi.org/10.1007/s00009-026-03235-8		1,9	是		是	否	https://openalex.org/W4400668329
+W4413184492	2026	Fractals in neural networks: Introducing a new class of activation functions	https://doi.org/10.1016/j.cnsns.2026.110064		1	是	altb	否	否	https://openalex.org/W4413184492
+W4414909422	2026	The multifractal nature of a parametrized family of von Koch functions	https://doi.org/10.1016/j.aim.2026.111157		1	是		否	否	https://openalex.org/W4414909422
+W4415328813	2026	Establishing a Scale for Kullback-Leibler Divergence in Language Models Across Various Settings	https://doi.org/10.18653/v1/2026.findings-acl.1163		1	是		是	否	https://openalex.org/W4415328813
+W4416369334	2026	Box dimension of the graphs of recurrent fractal interpolation functions	https://doi.org/10.1088/1361-6544/ae9de2		1	是		是	否	https://openalex.org/W4416369334
+W7125430499	2026	Brjuno-Like Functions for nonlinear expanding maps: Fractional Derivatives and Regularity Dichotomies	https://doi.org/10.48550/arxiv.2601.15105		1	是	theory	是	否	https://openalex.org/W7125430499
+W7125885219	2026	The Fractal Geometry of Numbers: A Geometric Construction of Integers q • 2 k and Their Primality Structure			2	是		是	否	https://openalex.org/W7125885219
+W7128395019	2026	Dimension spectrum of digit frequency sets for beta-expansions	https://doi.org/10.1016/j.aim.2026.111261		1	是	theory	否	否	https://openalex.org/W7128395019
+W7128409603	2026	On the limit set of Neural Network functions trainable by Machine Learning			1	是		是	否	https://openalex.org/W7128409603
+W7131127649	2026	Classification of Lipschitz Derivatives in Terms of Semicontinuity and the Baire Limit Functions	https://doi.org/10.2478/amsil-2026-0003		14			是	否	https://openalex.org/W7131127649
+W7134258522	2026	Hausdorff dimension of images and graphs of some random complex series	https://doi.org/10.1016/j.aim.2026.111382		1	是		否	否	https://openalex.org/W7134258522
+W7135188177	2026	A Survey of Roughness-Based Applications Intended for Characterising, Controlling or Generating Real or Synthetic Non-Smooth Surfaces	https://doi.org/10.5220/0014633700004728		1	是		是	否	https://openalex.org/W7135188177
+W7140165739	2026	Local dimension spectrum for dominated planar self-affine sets	https://doi.org/10.1007/s00209-026-03972-2		20			是	否	https://openalex.org/W7140165739
+W7140200577	2026	Dynamics of the Takagi Function and the Shadowing Property	https://doi.org/10.1007/s00009-026-03185-1		1,2,3,5,8	是	tak theory	否	否	https://openalex.org/W7140200577
+W7140321720	2026	Quasi-Sierpinski Structure for Uniform Load Distribution	https://doi.org/10.48550/arxiv.2605.12314		1	是		是	否	https://openalex.org/W7140321720
+W7155070184	2026	A generalization of the Takagi function for beta-expansions	https://doi.org/10.48550/arxiv.2604.17809		1,3,4	是	tak theory	是	否	https://openalex.org/W7155070184
+W7162323426	2026	An almost sure invariance principle for the Takagi-van der Waerden class functions	https://doi.org/10.48550/arxiv.2605.23461		14		tak	是	否	https://openalex.org/W7162323426
+W7162394667	2026	Regularity properties and dimensional analysis of the Katugampola fractional integral of the generalized Takagi function	https://doi.org/10.1016/j.cam.2026.117799		10,20		tak theory	否	否	https://openalex.org/W7162394667
+W7164888316	2026	Purely unrectifiable sets, fractal percolation and graphs of functions	https://doi.org/10.48550/arxiv.2606.15745		1,3,4,5,7,8,9,11,14,18,20	是		是	否	https://openalex.org/W7164888316
+W7168253770	2026	Sharp Ternary Martingale Isoperimetry and $n$-adic Takagi-Type Lower Bounds	https://doi.org/10.48550/arxiv.2607.11069		1,18	是		是	否	https://openalex.org/W7168253770
+W7169551624	2026	Projections of self-affine sets onto lines	https://doi.org/10.48550/arxiv.2607.14740		20			是	否	https://openalex.org/W7169551624
+W7169775802	2026	A Sufficient Condition for Belonging to a Class of Nowhere Differentiable Functions	https://doi.org/10.14321/realanalexch.1777506810		1	是		是	否	https://openalex.org/W7169775802
+W7202278713	2026	Fractional Optimizers Meet Fractal Activation Functions: An Empirical Study of Multi-Scale Optimization in Neural Networks	https://doi.org/10.3390/fractalfract10110780		1	是		是	否	https://openalex.org/W7202278713
+W7214041183	2026	Sofic systems and extreme points of self-affine limit sets	https://doi.org/10.48550/arxiv.2609.23174		20			是	否	https://openalex.org/W7214041183
+W7214998897	2026	Assouad Dimensions and Spectra of Graphs of Weierstrass-Type Functions with Rapidly Growing Frequencies	https://doi.org/10.48550/arxiv.2609.37388		10,20			是	否	https://openalex.org/W7214998897
+W7215100289	2026	Assouad type dimensions of generalized affine fractal interpolation functions and their applications	https://doi.org/10.48550/arxiv.2609.39524		10,20		theory	是	否	https://openalex.org/W7215100289
+W7222555683	2026	Infinite Derivatives and Local Extrema of the Delange Function of Every Base	https://doi.org/10.48550/arxiv.2610.21265		1,2	是	del	是	否	https://openalex.org/W7222555683
+W7223070369	2026	Local structure of sumsets and projections of self-affine carpets	https://doi.org/10.48550/arxiv.2610.26119		20			是	否	https://openalex.org/W7223070369
+W7224775607	2026	Characterization of sets in metric spaces where the big Lipschitz derivative is infinite	https://doi.org/10.48550/arxiv.2610.38856		1,2	是	theory	是	否	https://openalex.org/W7224775607
+W7235858002	2026	On the Hamilton-Jacobi flow starting from the Takagi function (Evolution Equations and Related Topics --Abstract Structures and Versatilities--)	https://doi.org/10.17983/304290		1,2	是	tak theory	否	否	https://openalex.org/W7235858002
+W7242245232	2026	Weighted digit sums and generalised Takagi functions	https://doi.org/10.48550/arxiv.2612.01707		2,4,10,14	是	tak theory altb	是	否	https://openalex.org/W7242245232
+W4407131464	2025	Assouad dimension of the Takagi function	https://doi.org/10.48550/arxiv.2502.01140		1,8,9,10,14,20	是	tak theory	是	否	https://openalex.org/W4407131464
+W4410772947	2025	Takagi–van der Waerden functions in metric spaces and their Lipschitz derivatives	https://doi.org/10.1016/j.jmaa.2025.129726		14		tak theory	是	否	https://openalex.org/W4410772947
+W4411096501	2025	Hölder continuity and dimensions of fractal Fourier series	https://doi.org/10.1007/s41478-025-00923-8		1	是		否	否	https://openalex.org/W4411096501
+W4412448255	2025	Robust Faber–Schauder Approximation Based on Discrete Observations of an Antiderivative	https://doi.org/10.1287/moor.2022.0328		1,2	是		是	否	https://openalex.org/W4412448255
+W4413807184	2025	Non-leading eigenvalues of the Perron–Frobenius operators for beta-maps	https://doi.org/10.1017/etds.2025.10207		1	是		是	否	https://openalex.org/W4413807184
+W4413878151	2025	Pathological functions on values of the Salem function	https://doi.org/10.1007/s41478-025-00960-3		1	是		否	否	https://openalex.org/W4413878151
+W4413889146	2025	On the Assouad spectrum of Hölder and Sobolev graphs	https://doi.org/10.1017/s0305004125101527		10,20			是	否	https://openalex.org/W4413889146
+W4414837748	2025	Sharp Lower Bounds for Dyadic Square Functions of indicator functions of sets	https://doi.org/10.48550/arxiv.2502.16045		1,2	是	theory	是	否	https://openalex.org/W4414837748
+W4415448053	2025	Limit theorems for elephant random walks remembering the very recent past, with applications to the Takagi–van der Waerden class functions	https://doi.org/10.1016/j.jmaa.2025.130179		1,2,14	是	tak	是	否	https://openalex.org/W4415448053
+W4416117124	2025	Hausdorff measure of dominated planar self-affine sets with large dimension	https://doi.org/10.48550/arxiv.2504.04525		20			是	否	https://openalex.org/W4416117124
+W4416279359	2025	Randomised Euler-Maruyama method for SDEs with Hölder continuous drift coefficient	https://doi.org/10.1007/s10543-025-01091-8		2	是		是	否	https://openalex.org/W4416279359
+W4417107208	2025	Bridging Göttingen and Tokyo: Oral Culture and the Dynamics of Mathematical Knowledge	https://doi.org/10.1007/978-3-031-95777-2_12		1	是		否	否	https://openalex.org/W4417107208
+W4417123341	2025	Weakly separated self-affine carpets	https://doi.org/10.48550/arxiv.2506.06851		20			是	否	https://openalex.org/W4417123341
+W4417511123	2025	The little lip and big Lip functions of the Takagi function	https://doi.org/10.1007/s13398-025-01815-z		1,2,5	是	tak theory	否	否	https://openalex.org/W4417511123
+W7161607174	2025	Analyse différentielle de courbes et surfaces fractales	https://doi.org/10.70675/696cc5d9zd4dez4c73z9c96z8579c3f960bf		1	是		是	否	https://openalex.org/W7161607174
+W4392329121	2024	Pseudo-Curvature of Fractal Curves for Geometric Control of Roughness	https://doi.org/10.5220/0012574800003660		1	是		是	否	https://openalex.org/W4392329121
+W4392720123	2024	Fractal Time Series: Background, Estimation Methods, and Performances	https://doi.org/10.1007/978-3-031-47606-8_5		1,2	是		否	否	https://openalex.org/W4392720123
+W4395009956	2024	BOX DIMENSION OF FRACTAL INTERPOLATION SURFACES WITH VERTICAL SCALING FUNCTION	https://doi.org/10.1142/s0218348x24500713		1	是		是	否	https://openalex.org/W4395009956
+W4395071109	2024	Self-similar fractals and common hypercyclicity	https://doi.org/10.1016/j.jfa.2024.110473		1	是		否	否	https://openalex.org/W4395071109
+W4396770861	2024	Summing the sum of digits	https://doi.org/10.46298/cm.12610		1,2	是		是	否	https://openalex.org/W4396770861
+W4396804142	2024	The Collatz Conjecture & Non-Archimedean Spectral Theory - Part I - Arithmetic Dynamical Systems and Non-Archimedean Value Distribution Theory	https://doi.org/10.1134/s2070046624020055		2	是		是	否	https://openalex.org/W4396804142
+W4399365844	2024	Direct estimation of fractal dimension for an irregular surface using the roughness parameter approach	https://doi.org/10.1016/j.measurement.2024.115059		2	是		否	否	https://openalex.org/W4399365844
+W4402762579	2024	Avoiding intersections of given size in finite affine spaces AG(n,2)	https://doi.org/10.1016/j.jcta.2024.105959		2	是		是	否	https://openalex.org/W4402762579
+W4403552109	2024	On the derived numbers of a real function	https://doi.org/10.37193/cmi.2024.02.09		1	是		是	否	https://openalex.org/W4403552109
+W4403637377	2024	A characterization of the nowhere differentiable functions in the Generalized Takagi class	https://doi.org/10.1007/s13398-024-01673-1		1,2,14	是	tak theory	否	否	https://openalex.org/W4403637377
+W4404016347	2024	A simple proof of the rationality of Takagi-like functions	https://doi.org/10.1007/s00010-024-01134-5		12		tak theory	否	否	https://openalex.org/W4404016347
+W4404815515	2024	Bézier curves and the Takagi function	https://doi.org/10.1016/j.bulsci.2024.103543		2	是	tak theory	否	否	https://openalex.org/W4404815515
+W4406443864	2024	A $q$-weighted analogue of the Trollope-Delange formula	https://doi.org/10.3929/ethz-c-000801714		1,2	是	theory	是	否	https://openalex.org/W4406443864
+W7152012321	2024	Definition and characterization of pseudo-curvatures for fractal curves	https://doi.org/10.70675/9039c95cz6fd2z4531zb06bz4a787b210ccd		1	是		是	否	https://openalex.org/W7152012321
+W7235817439	2024	The roughness exponent and its application in finance			1,2	是		是	否	https://openalex.org/W7235817439
+W4367296857	2023	Resolution of 2 Dimensional Reconstruction of Functions with Nonsmooth Edges from Discrete Radon Transform Data	https://doi.org/10.1137/21m1466712		10			是	否	https://openalex.org/W4367296857
+W4382490820	2023	Beyond dynamic programming	https://doi.org/10.48550/arxiv.2306.15029		2	是		是	否	https://openalex.org/W4382490820
+W4385264789	2023	Maximum mutational robustness in genotype–phenotype maps follows a self-similar blancmange-like curve	https://doi.org/10.1098/rsif.2023.0169		2	是		是	否	https://openalex.org/W4385264789
+W4385491922	2023	WEAK TANGENTS ON CLOSED POPCORN GRAPHS	https://doi.org/10.1142/s0218348x23500731		10			是	否	https://openalex.org/W4385491922
+W4385806920	2023	A note on exceptional sets in Erdös–Rényi limit theorem	https://doi.org/10.1007/s43034-023-00294-w		16			否	否	https://openalex.org/W4385806920
+W4385831135	2023	On global extrema of power Takagi functions	https://doi.org/10.15507/2079-6900.25.202302.22-36		1	是	tak theory	是	否	https://openalex.org/W4385831135
+W4387906193	2023	A Continuum Dimensional Algebra of Nowhere Differentiable Functions	https://doi.org/10.1556/314.2023.00017		11			是	否	https://openalex.org/W4387906193
+W4390043224	2023	Incidence Problems in Harmonic Analysis, Geometric Measure Theory, and Ergodic Theory	https://doi.org/10.4171/owr/2023/25		1,2,10,20	是		是	否	https://openalex.org/W4390043224
+W4390428154	2023	Identities and periodic oscillations of divide-and-conquer recurrences splitting at half	https://doi.org/10.1016/j.aam.2023.102653		1	是		否	否	https://openalex.org/W4390428154
+W4390887892	2023	On Logarithmic Holder Condition and Local Extrema of Power Takagi Functions	https://doi.org/10.15507/2079-6900.25.202304.223-241		1,2,10	是	tak theory	是	否	https://openalex.org/W4390887892
+W4391777482	2023	Optimización de la geometría de los escudos de estructuras espaciales y sus aplicaciones	https://doi.org/10.20868/upm.thesis.78445		1	是		是	否	https://openalex.org/W4391777482
+W2998174245	2022	Step roots of Littlewood polynomials and the extrema of functions in the Takagi class	https://doi.org/10.1017/s0305004122000020		1,2	是	tak	是	否	https://openalex.org/W2998174245
+W3214883965	2022	Explicit solution of divide-and-conquer dividing by a half recurrences with polynomial independent term	https://doi.org/10.1371/journal.pone.0274448		1	是		是	否	https://openalex.org/W3214883965
+W4205811215	2022	Sierpinski-Takagi combination for a uniform and optimal point-surface load transmission	https://doi.org/10.1016/j.apm.2021.12.040		1	是	theory	是	否	https://openalex.org/W4205811215
+W4206724196	2022	On Paradoxical Examples of Real Functions	https://doi.org/10.33915/etd.10300		1	是		是	否	https://openalex.org/W4206724196
+W4213243349	2022	Hamilton–Jacobi flows with nowhere differentiable initial data	https://doi.org/10.1007/s00208-021-02353-w		1	是		是	否	https://openalex.org/W4213243349
+W4220822614	2022	A Limit Theorem for Bernoulli Convolutions and the $$\Phi $$-Variation of Functions in the Takagi Class	https://doi.org/10.1007/s10959-022-01157-1		1	是	tak	否	否	https://openalex.org/W4220822614
+W4223522026	2022	Approximate Differentiability in the Generalized Takagi—Van Der Waerden Class	https://doi.org/10.1007/s10476-022-0135-9		1,2,14	是		否	否	https://openalex.org/W4223522026
+W4284973747	2022	Haros graphs: an exotic representation of real numbers	https://doi.org/10.1093/comnet/cnac043		2	是		是	否	https://openalex.org/W4284973747
+W4310829263	2022	Limitations on approximation by deep and shallow neural networks	https://doi.org/10.48550/arxiv.2212.02223		1	是		是	否	https://openalex.org/W4310829263
+W4315795635	2022	Grafos de Haros: una representación exótica de los números reales	https://doi.org/10.20868/upm.thesis.72374		2	是		是	否	https://openalex.org/W4315795635
+W4317519240	2022	La rugosité des surfaces et ses applications			1	是		是	否	https://openalex.org/W4317519240
+W2910247867	2021	Dimension Theory of Some Non-Markovian Repellers Part II: Dynamically Defined Function Graphs	https://doi.org/10.1007/978-981-16-0174-3_3		1	是	theory	否	否	https://openalex.org/W2910247867
+W3160447895	2021	Nonlinear Approximation and (Deep) $$\mathrm {ReLU}$$ Networks	https://doi.org/10.1007/s00365-021-09548-z		1	是		否	否	https://openalex.org/W3160447895
+W3193520976	2021	A Class of Trees Having Near-Best Balance	https://doi.org/10.48550/arxiv.2108.11496		1,2	是		是	否	https://openalex.org/W3193520976
+W3201636641	2021	On the roughness of paths and processes			1	是		是	否	https://openalex.org/W3201636641
+W3214730719	2021	The Collatz Conjecture & Non-Archimedean Spectral Theory -- Part I.5 -- How To Write The (Weak) Collatz Conjecture As A Contour Integral	https://doi.org/10.48550/arxiv.2111.07883		2	是		是	否	https://openalex.org/W3214730719
+W3216628783	2021	Superdifferential Analysis of the Takagi-Van Der Waerden Functions	https://doi.org/10.1007/s11228-021-00620-1		1,2,14	是	tak	是	否	https://openalex.org/W3216628783
+W4226138339	2021	On the properties of functions of the Takagi power class	https://doi.org/10.48550/arxiv.2112.08420		1,2,3,10	是	tak	是	否	https://openalex.org/W4226138339
+W2791144950	2020	Dimension of the repeller for a piecewise expanding affine map	https://doi.org/10.5186/aasfm.2020.4560		1	是	theory	是	否	https://openalex.org/W2791144950
+W2884643905	2020	Non Approximate Derivability of the Takagi Function	https://doi.org/10.68381/jca27017		1	是	tak theory	是	否	https://openalex.org/W2884643905
+W2895133679	2020	Differentiability of continuous functions in terms of Haar-smallness	https://doi.org/10.1016/j.topol.2020.107353		1	是	theory	否	否	https://openalex.org/W2895133679
+W2956167105	2020	On the minimum value of the Colless index and the bifurcating trees that achieve it	https://doi.org/10.1007/s00285-020-01488-9		1	是	altb	否	否	https://openalex.org/W2956167105
+W3008022706	2020	Глобальные экстремумы функции Деланжа, оценки цифровых сумм и вогнутые функции	https://doi.org/10.4213/sm9143		1,2	是	del	是	否	https://openalex.org/W3008022706
+W3012380197	2020	Functions consistent with real numbers, and global extrema of functions in exponential Takagi class	https://doi.org/10.48550/arxiv.2003.08540		1,2,3,4	是	tak theory	是	否	https://openalex.org/W3012380197
+W3013740178	2020	Fractional integrals, derivatives and integral equations with weighted Takagi–Landsberg functions	https://doi.org/10.15388/namc.2020.25.20566		1,2	是	tak	是	否	https://openalex.org/W3013740178
+W3021773144	2020	Limiting Curves for the Dyadic Odometer	https://doi.org/10.1007/s10958-020-04831-z		1,2	是		否	否	https://openalex.org/W3021773144
+W3022983756	2020	Assouad Dimension and Fractal Geometry	https://doi.org/10.1017/9781108778459		1,10	是		是	否	https://openalex.org/W3022983756
+W3024479672	2020	Computationally Inequivalent Summations and Their Parenthetic Forms	https://doi.org/10.48550/arxiv.2005.05387		2	是		是	否	https://openalex.org/W3024479672
+W3026403835	2020	On the $p$th variation of a class of fractal functions	https://doi.org/10.1090/proc/15171		1	是		是	否	https://openalex.org/W3026403835
+W3094334769	2020	All the generalized characteristics for the solution to a Hamilton–Jacobi equation with the initial data of the Takagi function	https://doi.org/10.1007/s42985-020-00039-7		1,2	是	tak theory	否	否	https://openalex.org/W3094334769
+W3112295604	2020	Análisis dimensional conforme a la dinámica y complejidad de las señales biológicas	https://doi.org/10.20868/upm.thesis.65021		1	是		是	否	https://openalex.org/W3112295604
+W3113815841	2020	A Self-Affine Property of Evolutional Type Appearing in a Hamilton–Jacobi Flow Starting from the Takagi Function	https://doi.org/10.1307/mmj/20195782		1,2	是	tak theory	是	否	https://openalex.org/W3113815841
+W2794732955	2019	Hölder Exponents of Self-Similar Functions	https://doi.org/10.1007/s10688-019-0248-5		1,2	是		否	否	https://openalex.org/W2794732955
+W2810718425	2019	Geometrical properties of the mean-median map	https://doi.org/10.3934/jcd.2020004		1,2	是		是	否	https://openalex.org/W2810718425
+W2911709774	2019	О показателях Гeльдера самоподобных функций	https://doi.org/10.4213/faa3585		1,2	是		是	否	https://openalex.org/W2911709774
+W2915073411	2019	FracShell: From Fractal Surface to a Lattice Shell Structure	https://doi.org/10.1007/978-3-030-03676-8_59		1	是		否	否	https://openalex.org/W2915073411
+W2936379650	2019	Extremal properties of the Colless balance index for rooted binary trees	https://doi.org/10.48550/arxiv.1904.09771		1	是	altb	是	否	https://openalex.org/W2936379650
+W2950921187	2019	Infinite derivatives of the Takagi-Van der Waerden functions	https://doi.org/10.1016/j.jmaa.2019.06.063		1,2,14	是	tak	否	否	https://openalex.org/W2950921187
+W2968796568	2019	On the rate of convergence for Takagi class functions	https://doi.org/10.1007/s13160-019-00398-8		1,2	是	tak theory	否	否	https://openalex.org/W2968796568
+W2969328710	2019	Fractal and Hausdorff dimensions for systems of iterative functional equations	https://doi.org/10.1016/j.jmaa.2019.123429		16			否	否	https://openalex.org/W2969328710
+W2976707255	2019	Differentiability of the functions of the generalized Takagi Class	https://doi.org/10.1007/s13163-019-00326-x		1,2	是	tak theory	否	否	https://openalex.org/W2976707255
+W2995949636	2019	A class of nowhere differentiable functions satisfying some concavity-type estimate	https://doi.org/10.1007/s10474-019-01007-3		1	是		否	否	https://openalex.org/W2995949636
+W2996670141	2019	Global extrema of the Delange function, bounds for digital sums and concave functions	https://doi.org/10.1070/sm9143		1,2	是	del	是	否	https://openalex.org/W2996670141
+W3005160615	2019	Application of extreme sub- and epiarguments, convex and concave envelopes to search for global extrema	https://doi.org/10.20537/vm190402		1	是		是	否	https://openalex.org/W3005160615
+W7148750576	2019	Contribution à la construction et au décodage des codes polaires	https://doi.org/10.70675/00caaa41zf9fdz4b15z80f8ze8a14b94028f		2	是		是	否	https://openalex.org/W7148750576
+W2106594388	2018	On the Number of ON Cells in Cellular Automata	https://doi.org/10.1017/9781316650295.003		1,2	是		是	否	https://openalex.org/W2106594388
+W2532155180	2018	An Amusing Sequence of Functions	https://doi.org/10.1080/0025570x.2018.1491768		1,2	是		是	否	https://openalex.org/W2532155180
+W2782764801	2018	Limiting curves for the dyadic odometer and the generalized Trollope-Delange formula	https://doi.org/10.48550/arxiv.1801.03120		1,2	是		是	否	https://openalex.org/W2782764801
+W2787905330	2018	Funktionen mit Stammfunktion: I: Charakterisierungen und Eigenschaften	https://doi.org/10.1007/s00591-017-0215-2		1	是		否	否	https://openalex.org/W2787905330
+W2788710561	2018	The Edge-Isoperimetric Problem on Sierpinski Graphs: Final Resolution	https://doi.org/10.48550/arxiv.1802.08355		2	是		是	否	https://openalex.org/W2788710561
+W2791482837	2018	From fractal geometry to architecture: Designing a grid-shell-like structure using the Takagi–Landsberg surface	https://doi.org/10.1016/j.cad.2018.01.004		1	是		否	否	https://openalex.org/W2791482837
+W2898801856	2018	A theory on the absence of spurious solutions for nonconvex and nonsmooth optimization	https://doi.org/10.48550/arxiv.1805.08204		2	是		是	否	https://openalex.org/W2898801856
+W2899230087	2018	El teorema de derivación de Lebesgue, un hito del Análisis Real.			7			是	否	https://openalex.org/W2899230087
+W2901169040	2018	On functions without pseudo derivatives having fractional pseudo derivatives	https://doi.org/10.2989/16073606.2018.1523247		2	是		是	否	https://openalex.org/W2901169040
+W2963263803	2018	On (signed) Takagi–Landsberg functions: pth variation, maximum, and modulus of continuity	https://doi.org/10.1016/j.jmaa.2018.12.047		1,2	是	tak	否	否	https://openalex.org/W2963263803
+W3209679608	2018	Meromorphic Dirichlet Series			2	是		是	否	https://openalex.org/W3209679608
+W2319873636	2017	Pointwise Hölder exponents of the complex analogues of the Takagi function in random complex dynamics	https://doi.org/10.1016/j.aim.2017.04.021		1	是	tak theory	否	否	https://openalex.org/W2319873636
+W2590243603	2017	A new proof of the approximate convexity of the Takagi function	https://doi.org/10.1007/s10474-017-0695-5		1,5	是	tak theory	否	否	https://openalex.org/W2590243603
+W2605010031	2017	Mahler Takes a Regular View of Zaremba	https://doi.org/10.48550/arxiv.1703.04287		2	是		是	否	https://openalex.org/W2605010031
+W2754266248	2017	On the support of the Kloosterman paths	https://doi.org/10.48550/arxiv.1709.05192		2	是		是	否	https://openalex.org/W2754266248
+W2765457434	2017	Exact and Asymptotic Solutions of a Divide-and-Conquer Recurrence Dividing at Half: Theory and Applications	https://doi.org/10.1145/3127585		1	是		是	否	https://openalex.org/W2765457434
+W2767506723	2017	Non-differentiability and Hölder properties of self-affine functions	https://doi.org/10.1016/j.exmath.2017.10.002		1,2	是		否	否	https://openalex.org/W2767506723
+W2793361576	2017	Asymptotic Formula for the Moments of the Takagi Function	https://doi.org/10.3103/s0146411617070197		1	是	tak theory	是	否	https://openalex.org/W2793361576
+W1820704646	2016	Products of binomial coefficients and unreduced Farey fractions	https://doi.org/10.1142/s1793042116500044		2	是		是	否	https://openalex.org/W1820704646
+W2337194232	2016	Asymptotic Formula for the Moments of Takagi Function	https://doi.org/10.18255/1818-1015-2016-1-5-11		1	是	tak theory	是	否	https://openalex.org/W2337194232
+W2402767187	2016	Limiting Curves for the Pascal Adic Transformation	https://doi.org/10.1007/s10958-016-2890-2		1	是		否	否	https://openalex.org/W2402767187
+W2468818353	2016	Köppen–Geiger Climate Classification for Europe Recaptured via the Hölder Regularity of Air Temperature Data	https://doi.org/10.1007/s00024-016-1339-3		1	是		否	否	https://openalex.org/W2468818353
+W2530189033	2016	The edge-isorperimetric problem on Sierpinski graphs	https://doi.org/10.48550/arxiv.1610.02089		2	是		是	否	https://openalex.org/W2530189033
+W2994254308	2016	一般化された高木関数とそのウェーブレット展開について (ウェーブレット解析と信号処理 : RIMS共同研究報告集)			1	是		是	否	https://openalex.org/W2994254308
+W3202402535	2016	The Hausdorff dimensions of strange invariant graphs in skew product systems with chaotic basis including Weierstrass-type functions			1	是		是	否	https://openalex.org/W3202402535
+W1590094569	2015	On a class of generalized Takagi functions with linear pathwise quadratic variation	https://doi.org/10.1016/j.jmaa.2015.08.022		1,2	是	tak theory	否	否	https://openalex.org/W1590094569
+W1923740050	2015	Generalized Kiesswetter's Functions	https://doi.org/10.14321/realanalexch.40.1.0141		1	是		是	否	https://openalex.org/W1923740050
+W1979872905	2015	Analysis of a Fractal Boundary: The Graph of the Knopp Function	https://doi.org/10.1155/2015/587347		1	是		是	否	https://openalex.org/W1979872905
+W2147978617	2015	Jimm, a Fundamental Involution	https://doi.org/10.48550/arxiv.1501.03787		2	是		是	否	https://openalex.org/W2147978617
+W2179517869	2015	Random Deviations of Ergodic Sums for the Pascal Adic Transformation in the Case of the Lebesgue Measure	https://doi.org/10.1007/s10958-015-2540-0		1	是		否	否	https://openalex.org/W2179517869
+W2259634959	2015	Edge-Isoperimetric Problem for Cayley Graphs and Generalized Takagi Functions	https://doi.org/10.1137/130942796		1	是	tak theory	是	否	https://openalex.org/W2259634959
+W2406173510	2015	Baire Category Approach	https://doi.org/10.1007/978-3-319-12670-8_7		1,2,9	是		否	否	https://openalex.org/W2406173510
+W2407449055	2015	Bolzano-Type Functions II	https://doi.org/10.1007/978-3-319-12670-8_10		1,2,9	是		否	否	https://openalex.org/W2407449055
+W2408405180	2015	Takagi–van der Waerden-Type Functions I	https://doi.org/10.1007/978-3-319-12670-8_4		1,2,9	是	tak	否	否	https://openalex.org/W2408405180
+W2412319296	2015	Linear Spaces of Nowhere Differentiable Functions	https://doi.org/10.1007/978-3-319-12670-8_12		1,2,9	是		否	否	https://openalex.org/W2412319296
+W2563342451	2015	On properties of functions in exponential Takagi class	https://doi.org/10.13108/2015-7-3-28		1,2,14	是	tak	是	否	https://openalex.org/W2563342451
+W2771655750	2015	Transversal families of piecewise expanding maps	https://doi.org/10.11606/t.55.2015.tde-01092015-215746		1	是		是	否	https://openalex.org/W2771655750
+W4211175984	2015	Other Examples	https://doi.org/10.1007/978-3-319-12670-8_6		1,2,9	是		否	否	https://openalex.org/W4211175984
+W4211261177	2015	Takagi–van der Waerden-Type Functions II	https://doi.org/10.1007/978-3-319-12670-8_9		1,2,9	是	tak	否	否	https://openalex.org/W4211261177
+W1975849168	2014	Asymptotic expansions for linear homogeneous divide-and-conquer recurrences: Algebraic and analytic approaches collated	https://doi.org/10.1016/j.tcs.2014.06.036		1,2	是		否	否	https://openalex.org/W1975849168
+W1979932824	2014	Fractal random series generated by Poisson-Voronoi tessellations	https://doi.org/10.1090/s0002-9947-2014-06267-3		1,2	是		是	否	https://openalex.org/W1979932824
+W2038536144	2014	Which Boolean Functions Maximize Mutual Information on Noisy Inputs?	https://doi.org/10.1109/tit.2014.2326877		1	是		是	否	https://openalex.org/W2038536144
+W2042821485	2014	The Kruskal − Katona Function, Conway Sequence, Takagi Curve, and Pascal Adic	https://doi.org/10.1007/s10958-013-1652-7		1,2	是	tak	否	否	https://openalex.org/W2042821485
+W2081121904	2014	Number theoretic applications of a class of Cantor series fractal functions. I	https://doi.org/10.1007/s10474-014-0456-7		1	是		否	否	https://openalex.org/W2081121904
+W2125533006	2014	Distribution of the sum-of-digits function of random integers: A survey	https://doi.org/10.1214/12-ps213		2	是		是	否	https://openalex.org/W2125533006
+W1494121934	2013	Rational series and asymptotic expansion for linear homogeneous divide-and-conquer recurrences	https://doi.org/10.48550/arxiv.1307.0189		2	是		是	否	https://openalex.org/W1494121934
+W1857491799	2013	Nonstandard techniques and nowhere differentiable functions I: A dense family of generalized blancmange functions	https://doi.org/10.48550/arxiv.1306.6900		1	是	blanc tent	是	否	https://openalex.org/W1857491799
+W2008888515	2013	A singular function with a non-zero finite derivative on a dense set	https://doi.org/10.1016/j.na.2013.10.001		11			否	否	https://openalex.org/W2008888515
+W2044408697	2013	Properties of functions with monotone graphs	https://doi.org/10.1007/s10474-013-0367-z		1	是		否	否	https://openalex.org/W2044408697
+W2057887813	2013	No-where averagely differentiable functions: Baire category and the Takagi function	https://doi.org/10.1007/s00605-013-0485-2		1	是	tak theory	否	否	https://openalex.org/W2057887813
+W2126545729	2013	Which Boolean functions are most informative?	https://doi.org/10.1109/isit.2013.6620221		1	是		是	否	https://openalex.org/W2126545729
+W1137968287	2012	Paraconvex, but not strongly, Takagi functions			1,2	是	tak theory	是	否	https://openalex.org/W1137968287
+W1963886846	2011	Singular Functions with Applications to Fractal Dimensions and Generalized Takagi Functions	https://doi.org/10.1007/s10440-011-9665-z		11,12		tak theory	否	否	https://openalex.org/W1963886846
+W2031366466	2011	An inequality for sums of binary digits, with application to Takagi functions	https://doi.org/10.1016/j.jmaa.2011.03.039		12		tak theory	否	否	https://openalex.org/W2031366466
+W2558371261	2011	A Function Related to the Rumor Sequence Conjecture			12			是	否	https://openalex.org/W2558371261
+W7221891338	2026	Quasistatic Identification of The Shading Structure of Solar Panels by The Method of Cardinal Number Vectors	https://doi.org/10.20535/2523-4455.mea.362283				coll	是	是	https://openalex.org/W7221891338
+W7240230163	2026	dreamjade/Interval_Coloring: v3	https://doi.org/10.5281/zenodo.24588731				theory	是	是	https://openalex.org/W7240230163
+W7242372601	2026	All equality intervals in the ternary Delange midpoint inequality	https://doi.org/10.5281/zenodo.24765771				del	是	是	https://openalex.org/W7242372601
+W7242389126	2026	Horizontal fibres attaining the Assouad slice bound for Takagi–Landsberg graphs	https://doi.org/10.5281/zenodo.24794592				theory	是	是	https://openalex.org/W7242389126
+W7242420788	2026	A sharp Assouad bound for every ternary Delange fibre	https://doi.org/10.5281/zenodo.24765766				del	是	是	https://openalex.org/W7242420788
+W7242637950	2026	Finite and countably infinite fibres of Delange functions	https://doi.org/10.5281/zenodo.24808514				theory coll del	是	是	https://openalex.org/W7242637950
+W7244248580	2026	Maximal Level-Set Dimension of the Delange Function in Prime Bases p ≥ 5	https://doi.org/10.5281/zenodo.24862820				del	是	是	https://openalex.org/W7244248580
+W7246155457	2026	Daniele Del Gobbo's Universal-Spectrum Numbers (NSU): A New Family of Integers with Intrinsic Arithmetic and Fractal Structure	https://doi.org/10.5281/zenodo.24904461				theory	是	是	https://openalex.org/W7246155457
+W7250028172	2026	Maximum Span of Interval Edge-Colorings: Upper-Quarter Odd Resolution, the Infinite Family 3*2^s - 1, Full-Width Rigidity, M(19) = 31, and K_5-Free Graphs	https://doi.org/10.5281/zenodo.25018134				theory	是	是	https://openalex.org/W7250028172
+W2806604646	2018	Contributions to analysis and control of Takagi-Sugeno systems via piecewise, parameter-dependent, and integral Lyapunov functions	https://doi.org/10.4995/thesis/10251/101282				tak	是	是	https://openalex.org/W2806604646
+W2061160706	2011	Fault Estimation Observer Design for Discrete-Time Takagi–Sugeno Fuzzy Systems Based on Piecewise Lyapunov Functions	https://doi.org/10.1109/tfuzz.2011.2168961				tak	是	是	https://openalex.org/W2061160706
+W1975548268	2008	Grouting stratum identification based on fuzzy SVM	https://doi.org/10.1109/asc-icsc.2008.4675543				coll	是	是	https://openalex.org/W1975548268
+W2154488468	2004	Context dependent information aggregation	https://doi.org/10.1109/fuzz.2003.1209444				coll	是	是	https://openalex.org/W2154488468
+W4417248188	2026	Centered Takagi–van der Waerden functions and their Lipschitz derivatives	https://doi.org/10.1007/s00025-026-02648-x				tak	否	否	https://openalex.org/W4417248188
+W7123342147	2026	ψ-Type multistability of takagi-Sugeno fuzzy neural networks with general discontinuous activation functions	https://doi.org/10.1016/j.fss.2026.109768				tak	否	否	https://openalex.org/W7123342147
+W7131901164	2026	Improved Observer Design with Time-Delay Membership Functions for Takagi-Sugeno Fuzzy Systems	https://doi.org/10.1109/sii64115.2026.11404567				tak	是	否	https://openalex.org/W7131901164
+W7164584329	2026	Unified theoretical framework for Hartree-Fock-Bogoliubov resonant states: Integration of the complex-scaled Jost function and Autonne-Takagi normalization	https://doi.org/10.1103/zmjz-42kp				tak	是	否	https://openalex.org/W7164584329
+W7204775560	2026	A robust audio watermarking system with SC-SGELU-DCNN and BCC algorithm for security	https://doi.org/10.1007/s11042-026-21865-8				altb	否	否	https://openalex.org/W7204775560
+W7204878418	2026	The AD+ duality program, the HOD conjecture, and the Ultimate-L conjecture	https://doi.org/10.1007/s11537-026-2541-4				coll	是	否	https://openalex.org/W7204878418
+W7210761214	2026	Homogeneous rational Lyapunov functions for stability analysis of continuous-time Takagi-Sugeno fuzzy systems					tak	否	否	https://openalex.org/W7210761214
+W7213396706	2026	Further Results on Controller Design Based on the Takagi–Sugeno Fuzzy Model Using Piecewise Lyapunov Functions	https://doi.org/10.1007/s40815-026-02296-x				tak	否	否	https://openalex.org/W7213396706
+W7214004613	2026	On variation functions of lacunary series	https://doi.org/10.48550/arxiv.2609.22498				theory	是	否	https://openalex.org/W7214004613
+W7220896593	2026	Ichinosuke Takagi Appearing in Modern Newspapers of Colonial Korea -Focusing on the Social Functions Carried Out by a Professor at Keijō Imperial University-	https://doi.org/10.18704/kjjll.2026.09.110.393				tak	是	否	https://openalex.org/W7220896593
+W7233573830	2026	The Möbius–Klein–Laplace Transformation V: Dilations, Return Maps and Singularities	https://doi.org/10.5281/zenodo.24243480				theory	是	否	https://openalex.org/W7233573830
+W7236304071	2026	Multifractal analysis of Takagi-type functions built from beta-expansion cylinders	https://doi.org/10.48550/arxiv.2611.23195				tak theory	是	否	https://openalex.org/W7236304071
+W7239377712	2026	Do radial basis function (RBF) units and validated model selection help robust Takagi–Sugeno fuzzy identification? A comparative study	https://doi.org/10.21203/rs.3.rs-11586570/v1				tak	是	否	https://openalex.org/W7239377712
+W7241983868	2026	An Affine Takagi–Sugeno Fuzzy Systems Design under Piecewise Lyapunov Functions	https://doi.org/10.1109/iicaiet70567.2026.11805597				tak	是	否	https://openalex.org/W7241983868
+W7242377595	2026	Sharp four-sided Dini spreads for the Takagi and ternary Delange functions	https://doi.org/10.5281/zenodo.24802965				tak theory del	是	否	https://openalex.org/W7242377595
+W7242480769	2026	Prime-square divisibility and isolated Delange contact points	https://doi.org/10.5281/zenodo.24795260				del	是	否	https://openalex.org/W7242480769
+W7247706274	2026	Sharp continuity for complex weighted Takagi functions	https://doi.org/10.6084/m9.figshare.35245987				tak theory	是	否	https://openalex.org/W7247706274
+W7248144878	2026	"Lean 4 formalization of ""Assouad dimension of the Takagi function"" (arXiv:2502.01140)"					tak theory	是	否	https://openalex.org/W7248144878
+W7248240876	2026	"Lean 4 formalization of ""Takagi-van der Waerden functions in metric spaces and their Lipschitz derivatives"" (arXiv:2406.05684)"					tak	是	否	https://openalex.org/W7248240876
+W7248301273	2026	"Lean 4 formalization of ""Bézier curves and the Takagi function"" (arxiv:2401.16178)"					tak theory	是	否	https://openalex.org/W7248301273
+W7248310197	2026	"Lean 4 formalization of ""The Takagi Curve and the $\beta$-Cantor Function from Mechanical Laws"" (arxiv:2012.01005)"					tak	是	否	https://openalex.org/W7248310197
+W7250257617	2026	Critical cusps and regularity of conjugate weighted Takagi series	https://doi.org/10.5281/zenodo.25030051				theory	是	否	https://openalex.org/W7250257617
+W4407743327	2025	Reconstructing Membership Functions for Observer-Based Controller Design of Takagi–Sugeno Fuzzy Model with Unmeasured Premise Variables	https://doi.org/10.1007/s40815-024-01963-1				tak	否	否	https://openalex.org/W4407743327
+W4409347717	2025	Non-monotonic Lyapunov function based membership function dependent robust control of Takagi–Sugeno fuzzy systems	https://doi.org/10.1016/j.engappai.2025.110785				tak	否	否	https://openalex.org/W4409347717
+W4410607766	2025	zn+1=zn2+c	https://doi.org/10.1093/oso/9780199607907.003.0017				altb	是	否	https://openalex.org/W4410607766
+W4411020985	2025	Robust Switched Non-parallel Distributed Controller for Continuous Takagi–Sugeno Fuzzy Systems Based on Generalized Lyapunov Function	https://doi.org/10.1007/s40815-025-02057-2				tak	否	否	https://openalex.org/W4411020985
+W4411864952	2025	On equivalence between Takagi-Sugeno-Kang fuzzy systems with triangular membership functions and Neural Networks with ReLU activation in two or more dimensions	https://doi.org/10.15837/ijccc.2025.4.7127				tak	是	否	https://openalex.org/W4411864952
+W4414053089	2025	Interactive Calculus Learning: merging Cognitive Roots, Documentational Genesis, and GeoGebra	https://doi.org/10.17648/acta.scientiae.8180				tent	是	否	https://openalex.org/W4414053089
+W4414526162	2025	Fractal Functions—An Overview	https://doi.org/10.1007/978-3-031-96993-5_2				theory	否	否	https://openalex.org/W4414526162
+W7117298592	2025	A Structural Perspective on the Takagi–Farey Reformulation	https://doi.org/10.5281/zenodo.18052865				theory tent	是	否	https://openalex.org/W7117298592
+W7117466063	2025	SDRIS: The Fractal Filter - Takagi Emergence and the Golden Damper Mechanism ($N=1$ to $N=30$	https://doi.org/10.5281/zenodo.18075961				theory	是	否	https://openalex.org/W7117466063
+W7159601518	2025	ℋ ∞ Control for Continuous-Time Takagi-Sugeno Fuzzy Systems With Integral Lyapunov Function	https://doi.org/10.1109/cac67268.2025.11487032				tak	是	否	https://openalex.org/W7159601518
+W4392682524	2024	Non-separation Method-Based Global Stability Criteria for Takagi–Sugeno Fuzzy Quaternion-Valued BAM Delayed Neural Networks Using Quaternion-valued Auxiliary Function-Based Integral Inequality	https://doi.org/10.1007/s11063-024-11559-3				tak	是	否	https://openalex.org/W4392682524
+W4399374795	2024	Membership-Functions-Derivative-Dependent Stability Criteria for Delayed Takagi–Sugeno Fuzzy Systems	https://doi.org/10.1109/tfuzz.2024.3409782				tak	是	否	https://openalex.org/W4399374795
+W4399563139	2024	A membership function-dependent L∞ performance based output interval estimation method for discrete-time Takagi–Sugeno fuzzy systems applied to fault detection	https://doi.org/10.1016/j.ins.2024.120973				tak	否	否	https://openalex.org/W4399563139
+W4400411618	2024	Takagi-Sugeno fuzzy sampled-data observer design for nonlinear permanent magnet synchronous generator-based wind turbine systems using auxiliary function-based integral inequality technique	https://doi.org/10.1016/j.ins.2024.121151				tak	否	否	https://openalex.org/W4400411618
+W4401329103	2024	Takagi-Sugeno Functional Fuzzy System for Function-on-Function Regression	https://doi.org/10.1109/fuzz-ieee60900.2024.10611822				tak	是	否	https://openalex.org/W4401329103
+W4401487170	2024	Observer design for Takagi–Sugeno systems with unmeasurable premise variables using a non-quadratic Lyapunov function	https://doi.org/10.1016/j.isatra.2024.08.008				tak	否	否	https://openalex.org/W4401487170
+W4402264163	2024	Local Stability Analysis and Estimation of Domains of Attraction for Discrete-Time Takagi-Sugeno Fuzzy Systems via Fuzzy-Modeled Membership Functions	https://doi.org/10.23919/acc60939.2024.10644856				tak	是	否	https://openalex.org/W4402264163
+W4402570330	2024	Quantized H∞ Control for Takagi-Sugeno Fuzzy Systems via Line-Integral Lyapunov Functions	https://doi.org/10.23919/ccc63176.2024.10661396				tak	是	否	https://openalex.org/W4402570330
+W4402916199	2024	Membership-Function-Dependent Reachable Set Synthesis of Takagi-Sugeno Fuzzy Singular Multi-Agent Systems Subject to Deception Attacks	https://doi.org/10.1109/tase.2024.3464580				tak	是	否	https://openalex.org/W4402916199
+W4403897698	2024	Output-feedback control design for Takagi-Sugeno fuzzy systems through Lyapunov functions depending polynomially on the states	https://doi.org/10.1016/j.fss.2024.109156				tak	否	否	https://openalex.org/W4403897698
+W4404308833	2024	Early Faults Analysis for Mechanical Transmission Systems Based on Function-Motion-Action Decomposition and Advanced Takagi-Sugeno Dynamic Fault Tree Analysis	https://doi.org/10.2139/ssrn.5019962				tak	否	否	https://openalex.org/W4404308833
+W4404916183	2024	Observer Design for Takagi-Sugeno Fuzzy Descriptor System Using a Lyapunov Function with Integrals of the Membership Functions	https://doi.org/10.1109/scisisis61014.2024.10759914				tak	是	否	https://openalex.org/W4404916183
+W4324133118	2023	Towards to solution of the fractional Takagi–Taupin equations. The Green function method	https://doi.org/10.1007/s13540-023-00137-4				tak	否	否	https://openalex.org/W4324133118
+W4384565570	2023	DIRECT MODEL REFERENCE TAKAGI–SUGENO FUZZY CONTROL OF SISO NONLINEAR SYSTEMS DESIGN BY MEMBERSHIP FUNCTION	https://doi.org/10.32010/26166127.2023.6.1.19.29				tak	是	否	https://openalex.org/W4384565570
+W4385469560	2023	Observer design for Takagi–Sugeno fuzzy systems with unmeasured premise variables: Conservatism reduction using line integral Lyapunov function	https://doi.org/10.1016/j.isatra.2023.07.039				tak	否	否	https://openalex.org/W4385469560
+W4386013230	2023	Takagi-Sugeno-Kang fuzzy system fusion: A survey at hierarchical, wide and stacked levels	https://doi.org/10.1016/j.inffus.2023.101977				taklevel	否	否	https://openalex.org/W4386013230
+W4386183496	2023	Design of improved direct torque control based on a five level torque controller and a new Sugeno-Takagi fuzzy super-twisting controller applied to an induction machine	https://doi.org/10.1016/j.engappai.2023.106900				taklevel	否	否	https://openalex.org/W4386183496
+W4386472877	2023	Filippov Systems With Nondifferentiable and Unbounded Delays: Periodicity, Stabilization, and Energy Consumption Estimation	https://doi.org/10.1109/tsmc.2023.3306568				theory	是	否	https://openalex.org/W4386472877
+W4386687858	2023	Membership function‐dependent predictive control for interval type‐2 Takagi–Sugeno fuzzy system	https://doi.org/10.1002/asjc.3216				tak	是	否	https://openalex.org/W4386687858
+W4387993163	2023	Dynamic event-triggered formation control for Takagi–Sugeno fuzzy multi-agent systems with mismatched membership functions	https://doi.org/10.1016/j.chaos.2023.114188				tak	否	否	https://openalex.org/W4387993163
+W4388153459	2023	Proportional multi-integral observer design for Takagi–Sugeno systems with unmeasurable premise variables: Conservatism reduction via polyquadratic Lyapunov function	https://doi.org/10.1016/j.ejcon.2023.100915				tak	否	否	https://openalex.org/W4388153459
+W4388430503	2023	Tracking Control Design for Takagi-Sugeno Fuzzy Systems Based on Membership Function-Dependent L∞ Performance	https://doi.org/10.1109/access.2023.3330631				tak	是	否	https://openalex.org/W4388430503
+W4388517672	2023	An Improved Fuzzy Controller Design via Higher Order Derivatives of Lyapunov Function for Takagi-Sugeno Fuzzy System	https://doi.org/10.1109/fuzz52849.2023.10309712				tak	是	否	https://openalex.org/W4388517672
+W4388904033	2023	New Control Design via Switching Approach with Higher Order Derivatives of Lyapunov Function for Takagi-Sugeno Fuzzy Systems	https://doi.org/10.1016/j.ifacol.2023.10.1126				tak	是	否	https://openalex.org/W4388904033
+W4388982530	2023	Equivalence Between 1-D Takagi-Sugeno Fuzzy Systems with Triangular Membership Functions and Neural Networks with ReLU Activation	https://doi.org/10.1007/978-3-031-46778-3_5				tak	否	否	https://openalex.org/W4388982530
+W4389355685	2023	Piecewise reconstruction of membership function approximation errors for Takagi–Sugeno fuzzy control	https://doi.org/10.1016/j.engappai.2023.107646				tak	否	否	https://openalex.org/W4389355685
+W4390357438	2023	Structural Relaxation Approach to H ∞ Control With Quadratic Fuzzy Lyapunov Function for Continuous-Time Takagi–Sugeno Fuzzy Systems	https://doi.org/10.1109/tfuzz.2023.3347728				tak	是	否	https://openalex.org/W4390357438
+W4391307299	2023	Stability Conditions and Control Designs via Improved Lyapunov Function for Takagi-Sugeno Fuzzy Descriptor Systems	https://doi.org/10.1109/smc53992.2023.10393890				tak	是	否	https://openalex.org/W4391307299
+W4391769583	2023	Observer Design for Takagi-Sugeno Fuzzy Systems Using Poly-Quadratic Lyapunov Function Based On Lipschitz Approach	https://doi.org/10.1109/iceeat60471.2023.10425905				tak	是	否	https://openalex.org/W4391769583
+W7120335134	2023	Switched control synthesis for Takagi-Sugeno fuzzy systems using a fuzzy Lyapunov function					tak	是	否	https://openalex.org/W7120335134
+W4210325999	2022	Event-triggered fault detection for Takagi-Sugeno fuzzy systems via an improved matching membership function approach	https://doi.org/10.1016/j.ins.2022.01.060				tak	否	否	https://openalex.org/W4210325999
+W4210814564	2022	Generic Stability Criteria for Switched Nonlinear Systems With Switching-Signal-Based Lyapunov Functions Using Takagi–Sugeno Fuzzy Model	https://doi.org/10.1109/tfuzz.2022.3146975				tak	是	否	https://openalex.org/W4210814564
+W4280583697	2022	DPWM Applying for Five-Level NPC VSI Powered by PV-Boost Converter Based on Takagi Sugeno Fuzzy Model	https://doi.org/10.18280/ejee.240205				taklevel	是	否	https://openalex.org/W4280583697
+W4289173799	2022	Discrete-Time System Conditional Optimization Based on Takagi–Sugeno Fuzzy Model Using the Full Transfer Function	https://doi.org/10.3390/app12157705				tak	是	否	https://openalex.org/W4289173799
+W4302775014	2022	Fuzzy Controller Design via Higher Order Derivatives of Lyapunov Function for Takagi-Sugeno Fuzzy System	https://doi.org/10.23919/sice56594.2022.9905794				tak	是	否	https://openalex.org/W4302775014
+W4304175541	2022	Fault estimation and fault tolerant control for interval type-2 Takagi–Sugeno fuzzy systems via membership-function-dependent approach	https://doi.org/10.1007/s11071-022-07914-5				tak	是	否	https://openalex.org/W4304175541
+W4313549033	2022	Membership Function Independent Global Stability Condition for Takagi-Sugeno Fuzzy Systems	https://doi.org/10.1109/scisisis55246.2022.10001986				tak	是	否	https://openalex.org/W4313549033
+W2909357248	2021	Dimension Theory of Some Non-Markovian Repellers Part I: A Gentle Introduction	https://doi.org/10.1007/978-981-16-0174-3_2				theory	否	否	https://openalex.org/W2909357248
+W3120479348	2021	H∞ control for continuous-time Takagi–Sugeno fuzzy model by applying generalized Lyapunov function and introducing outer variables	https://doi.org/10.1016/j.automatica.2020.109409				tak	否	否	https://openalex.org/W3120479348
+W3122734739	2021	Modeling and forecasting the spread of COVID-19 with stochastic and deterministic approaches: Africa and Europe	https://doi.org/10.1186/s13662-021-03213-2				tent	是	否	https://openalex.org/W3122734739
+W3207935891	2021	Monotonic Takagi–Sugeno models with cubic spline membership functions	https://doi.org/10.1016/j.eswa.2021.115997				tak	否	否	https://openalex.org/W3207935891
+W3209562529	2021	Takagi-Sugeno Fuzzy Systems with Triangular Membership Functions as Interpretable Neural Networks	https://doi.org/10.1007/978-3-030-82099-2_2				tak	否	否	https://openalex.org/W3209562529
+W2964319035	2020	The pointwise Hölder spectrum of general self-affine functions on an interval	https://doi.org/10.1016/j.jmaa.2020.124096				theory	否	否	https://openalex.org/W2964319035
+W3009756895	2020	Characterization of Functions Using Artificial Intelligence to Reproduce Complex Systems Behavior: Takagi Sugeno Kang Order 2 to Reproduce Cardiac PQRST Complex	https://doi.org/10.1007/978-3-030-42520-3_18				tak	否	否	https://openalex.org/W3009756895
+W3012712409	2020	Value Function Estimation in Optimal Control via Takagi-Sugeno Models and Linear Programming	https://doi.org/10.4995/thesis/10251/139135				tak	是	否	https://openalex.org/W3012712409
+W3024925104	2020	Design of robust fuzzy sliding-mode control for a class of the Takagi-Sugeno uncertain fuzzy systems using scalar sign function	https://doi.org/10.22111/ijfs.2020.5518				tak	是	否	https://openalex.org/W3024925104
+W3032631182	2020	Spectral Gap Property for Random Dynamics on the Real Line and Multifractal Analysis of Generalised Takagi Functions	https://doi.org/10.1007/s00220-020-03766-5				tak theory	否	否	https://openalex.org/W3032631182
+W3036052903	2020	Optimal parallel-distributed-compensation controller design for a class of time-varying Takagi–Sugeno fuzzy model–based time-delay systems by using the orthogonal function approach–assisted genetic algorithm	https://doi.org/10.1177/1077546320936901				tak	是	否	https://openalex.org/W3036052903
+W3043293417	2020	The 2-Adic Derivatives and Fractal Dimension of Takagi-Like Function on 2-Series Field	https://doi.org/10.1515/fca-2020-0044				tak	否	否	https://openalex.org/W3043293417
+W3043666481	2020	Stability analysis of Takagi–Sugeno systems using a switched fuzzy Lyapunov function	https://doi.org/10.1016/j.ins.2020.07.020				tak	否	否	https://openalex.org/W3043666481
+W3080892121	2020	Generalized non-monotonic Lyapunov functions for analysis and synthesis of Takagi-Sugeno fuzzy systems	https://doi.org/10.3233/jifs-200262				tak	是	否	https://openalex.org/W3080892121
+W3083358500	2020	Approximation of two-variable functions using high-order Takagi–Sugeno fuzzy systems, sparse regressions, and metaheuristic optimization	https://doi.org/10.1007/s00500-020-05238-3				tak	是	否	https://openalex.org/W3083358500
+W3087004455	2020	A Deep-Ensemble-Level-Based Interpretable Takagi–Sugeno–Kang Fuzzy Classifier for Imbalanced Data	https://doi.org/10.1109/tcyb.2020.3016972				taklevel	是	否	https://openalex.org/W3087004455
+W3094407262	2020	Riemann-Liouville Fractional Calculus of Blancmange Curve and Cantor Functions	https://doi.org/10.26855/jamc.2020.12.003				blanc altb	是	否	https://openalex.org/W3094407262
+W3106790568	2020	The Takagi Curve and the $β$-Cantor Function from Mechanical Laws	https://doi.org/10.48550/arxiv.2012.01005				tak	是	否	https://openalex.org/W3106790568
+W7207591806	2020	Directed networks and self-similar systems	https://doi.org/10.15099/00020798				theory	是	否	https://openalex.org/W7207591806
+W7248896782	2020	Haar and Shannon wavelet expansions with explicit coefficients of the Takagi function					tak theory	否	否	https://openalex.org/W7248896782
+W2911640009	2019	Global non-quadratic D -stabilization of Takagi–Sugeno systems with piecewise continuous membership functions	https://doi.org/10.1016/j.amc.2019.01.031				tak	否	否	https://openalex.org/W2911640009
+W2911728094	2019	Efficient LMI Conditions for Enhanced Stabilization of Discrete-Time Takagi–Sugeno Models via Delayed Nonquadratic Lyapunov Functions	https://doi.org/10.1109/tfuzz.2019.2892341				tak	是	否	https://openalex.org/W2911728094
+W2913591856	2019	A novel double-level observer-based fault estimation for Takagi–Sugeno fuzzy systems with unknown nonlinear dynamics	https://doi.org/10.1177/0142331219826655				taklevel	是	否	https://openalex.org/W2913591856
+W2943700163	2019	Stability and Stabilization With Additive Freedom for Delayed Takagi–Sugeno Fuzzy Systems by Intermediary-Polynomial-Based Functions	https://doi.org/10.1109/tfuzz.2019.2914615				tak	是	否	https://openalex.org/W2943700163
+W2991327194	2019	Multistability for Almost-Periodic Solutions of Takagi–Sugeno Fuzzy Neural Networks With Nonmonotonic Discontinuous Activation Functions and Time-Varying Delays	https://doi.org/10.1109/tfuzz.2019.2955886				tak	是	否	https://openalex.org/W2991327194
+W3039160187	2019	MULTIFRACTAL ANALYSIS OF GENERALISED TAKAGI FUNCTIONS ON THE REAL LINE (Integrated Research on the Theory of Random Dynamical Systems)					tak theory	是	否	https://openalex.org/W3039160187
+W4253406176	2019	Averages of the Dirichlet convolution of the binary digital sum	https://doi.org/10.7546/nntdm.2019.25.1.122-127				theory	是	否	https://openalex.org/W4253406176
+W2818154096	2018	Dimension of Riemann-Liouville fractional integral of Takagi function	https://doi.org/10.1109/ccdc.2018.8407523				tak theory	是	否	https://openalex.org/W2818154096
+W2895367856	2018	Editorial Comment from Dr Takagi to Acute kidney injury and intermediate‐term renal function after clampless partial nephrectomy	https://doi.org/10.1111/iju.13814				tak	否	否	https://openalex.org/W2895367856
+W2895787498	2018	On switched control of discrete-time Takagi-Sugeno fuzzy systems with unknown membership functions	https://doi.org/10.1109/fuzz-ieee.2018.8491671				tak	是	否	https://openalex.org/W2895787498
+W2905673501	2018	Fitted Q-Function Control Methodology Based on Takagi–Sugeno Systems	https://doi.org/10.1109/tcst.2018.2885689				tak	是	否	https://openalex.org/W2905673501
+W4417436040	2018	Modelado borroso de tipo Takagi Sugeno y control predictivo de una planta de nivel	https://doi.org/10.71701/541q0m10				taklevel	是	否	https://openalex.org/W4417436040
+W2599990735	2017	Global extrema of the Gray Takagi function of Kobayashi and binary digital sums	https://doi.org/10.20537/vm170102				tak theory	否	否	https://openalex.org/W2599990735
+W2608452101	2017	Fault Estimation Observer Design for Discrete-Time Takagi–Sugeno Fuzzy Systems Based on Homogenous Polynomially Parameter-Dependent Lyapunov Functions	https://doi.org/10.1109/tcyb.2017.2693323				tak	是	否	https://openalex.org/W2608452101
+W2608500749	2017	On the use of a general quadratic Lyapunov function for studying the stability of Takagi–Sugeno systems	https://doi.org/10.3103/s1066369x17050097				tak	是	否	https://openalex.org/W2608500749
+W2755552482	2017	New characterizations of the Takagi function via functional equations	https://doi.org/10.1007/s00010-017-0501-z				tak theory	是	否	https://openalex.org/W2755552482
+W2766111479	2017	A generalisation of Line-Integral Lyapunov Function for Takagi-Sugeno systems	https://doi.org/10.1016/j.ifacol.2017.08.664				tak	是	否	https://openalex.org/W2766111479
+W2770555181	2017	Takagi function revisited	https://doi.org/10.1515/jaa-2017-0012				tak theory	是	否	https://openalex.org/W2770555181
+W3044174518	2017	MUTIFRACTAL ANALYSIS FOR POINTWISE HOLDER EXPONENTS OF THE COMPLEX TAKAGI FUNCTIONS IN RANDOM COMPLEX DYNAMICS (The Theory of Random Dynamical Systems and Its Applications)					tak theory	是	否	https://openalex.org/W3044174518
+W7248975641	2017	On approximate Takagi-Sugeno linear representations of nonlinear functions					tak	否	否	https://openalex.org/W7248975641
+W2291272577	2016	Nonquadratic Lyapunov Functions for Nonlinear Takagi-Sugeno Discrete Time Uncertain Systems Analysis and Control	https://doi.org/10.14569/ijacsa.2016.070242				tak	是	否	https://openalex.org/W2291272577
+W2321469413	2016	Relaxed stability conditions for the Takagi–Sugeno fuzzy system using a polynomial non‐quadratic Lyapunov function	https://doi.org/10.1049/iet-cta.2015.1273				tak	是	否	https://openalex.org/W2321469413
+W2443741368	2016	$H_\infty $ Observer Design for Continuous-Time Takagi–Sugeno Fuzzy Model With Unknown Premise Variables via Nonquadratic Lyapunov Function	https://doi.org/10.1109/tcyb.2015.2459016				tak	是	否	https://openalex.org/W2443741368
+W2471632852	2016	Novel continuous function prediction model using an improved Takagi–Sugeno fuzzy rule and its application based on chaotic time series	https://doi.org/10.1016/j.engappai.2016.06.013				tak	否	否	https://openalex.org/W2471632852
+W2495992877	2016	Modeling and robust controlling of laser welding process on high strength titanium alloy using fuzzy basis function networks and robust Takagi-Sugeno fuzzy controller	https://doi.org/10.1007/s00170-016-9104-4				tak	否	否	https://openalex.org/W2495992877
+W2507836254	2016	Event-triggered H∞ filtering for networked Takagi-Sugeno fuzzy systems using deviation bounds of normalized membership functions	https://doi.org/10.1109/ccdc.2016.7531123				tak	是	否	https://openalex.org/W2507836254
+W2560509518	2016	New Approach of Stabilization Based on New Lyapunov Function for Nonlinear Takagi–Sugeno Discrete-Time Uncertain Systems	https://doi.org/10.1007/s40313-016-0293-8				tak	否	否	https://openalex.org/W2560509518
+W2964003670	2016	The space of 2-generator postcritically bounded polynomial semigroups and random complex dynamics	https://doi.org/10.1016/j.aim.2015.12.011				theory	否	否	https://openalex.org/W2964003670
+W1588955232	2015	Stabilization of a class of Takagi-Sugeno fuzzy control systems via piecewise fuzzy Lyapunov function approach	https://doi.org/10.1109/chicc.2015.7259868				tak	是	否	https://openalex.org/W1588955232
+W1648323784	2015	The construction of nowhere differentiable continuous function					theory	是	否	https://openalex.org/W1648323784
+W2012790344	2015	Relaxed stability criteria for discrete-time Takagi–Sugeno fuzzy systems via new augmented nonquadratic Lyapunov functions	https://doi.org/10.1016/j.neucom.2015.03.038				tak	否	否	https://openalex.org/W2012790344
+W2122855733	2015	On a distribution function of a probability measure involving a permutation	https://doi.org/10.48550/arxiv.1505.04230				theory	是	否	https://openalex.org/W2122855733
+W2157125439	2015	A new generalization of the Takagi function	https://doi.org/10.1016/j.jmaa.2015.09.031				tak theory	否	否	https://openalex.org/W2157125439
+W2172813876	2015	Stabilization of type-2 fuzzy Takagi-Sugeno-Kang identifier using Lyapunov functions	https://doi.org/10.1109/fuzz-ieee.2015.7337809				tak	是	否	https://openalex.org/W2172813876
+W2180158598	2015	ISS for nonlinear systems in Takagi-Sugeno's form using quadratic and non-quadratic Lyapunov functions	https://doi.org/10.1109/fuzz-ieee.2015.7338089				tak	是	否	https://openalex.org/W2180158598
+W2288409718	2015	New Lyapunov function for Takagi-Sugeno discrete time uncertain systems	https://doi.org/10.1109/icmic.2015.7409347				tak	是	否	https://openalex.org/W2288409718
+W267505688	2015	Power and exponential sums for generalized coding systems by a measure theoretic approach	https://doi.org/10.1016/j.tcs.2015.05.010				theory	否	否	https://openalex.org/W267505688
+W7240123294	2015	H8 and H2 nonquadratic stabilisation of discrete-time Takagi–Sugeno systems based on multi-instant fuzzy Lyapunov functions					tak	是	否	https://openalex.org/W7240123294
+W7249077232	2015	Takagi's function					tak theory	否	否	https://openalex.org/W7249077232
+W1987200501	2014	Nature-inspired optimal tuning of input membership functions of Takagi-Sugeno-Kang fuzzy models for Anti-lock Braking Systems	https://doi.org/10.1016/j.asoc.2014.07.004				tak	否	否	https://openalex.org/W1987200501
+W1993601591	2014	Non-quadratic stabilization of second order continuous Takagi-Sugeno descriptor systems via line-integral Lyapunov function	https://doi.org/10.1109/fuzz-ieee.2014.6891868				tak	是	否	https://openalex.org/W1993601591
+W2068834482	2014	Optimization of membership functions of Sugeno-Takagi fuzzy logic controllers with two inputs and one output using genetic algorithms	https://doi.org/10.1109/bihtel.2014.6987656				tak	是	否	https://openalex.org/W2068834482
+W2074743146	2014	Parallel distributed compensator design of tank level control based on fuzzy Takagi–Sugeno model	https://doi.org/10.1016/j.asoc.2014.03.024				taklevel	否	否	https://openalex.org/W2074743146
+W2078871146	2014	A novel cost function based on decomposing least‐square support vector machine for Takagi–Sugeno fuzzy system identification	https://doi.org/10.1049/iet-cta.2013.0707				tak	是	否	https://openalex.org/W2078871146
+W2079751466	2014	Process Takagi–Sugeno model: A novel approach for handling continuous input and output functions and its application to time series prediction	https://doi.org/10.1016/j.knosys.2014.03.012				tak	否	否	https://openalex.org/W2079751466
+W2144677213	2014	Financial Time-Series Forecasting based on a Neural Network with Weighted Fuzzy Membership Functions and the Takagi-Sugeno Fuzzy Model	https://doi.org/10.12785/amis/080444				tak	是	否	https://openalex.org/W2144677213
+W2162559498	2014	Non-PDC controller design for Takagi-Sugeno models via line-integral Lyapunov functions	https://doi.org/10.1109/fuzz-ieee.2014.6891675				tak	是	否	https://openalex.org/W2162559498
+W2317563360	2014	Robust Stabilization for Discrete Uncertain Takagi–Sugeno Fuzzy Systems Based on a Piecewise Lyapunov Function	https://doi.org/10.1021/ie5008757				tak	是	否	https://openalex.org/W2317563360
+W2335382956	2014	Digital sum inequalities and approximate convexity of Takagi-type functions	https://doi.org/10.7153/mia-17-50				tak	是	否	https://openalex.org/W2335382956
+W2358511877	2014	Nonlinear system modeling based on Takagi-Sugeno fuzzy radial basis function neural network optimized by improved particle swarm optimization					tak	是	否	https://openalex.org/W2358511877
+W2416312916	2014	A New Relaxed Stability Condition for Takagi-Sugeno Fuzzy Control Systems Using Quadratic Fuzzy Lyapunov Functions and Staircase Membership Functions					tak	否	否	https://openalex.org/W2416312916
+W1968609240	2013	Kernel functions in Takagi-Sugeno-Kang fuzzy system with nonsingleton fuzzy input	https://doi.org/10.1109/fuzz-ieee.2013.6622409				tak	是	否	https://openalex.org/W1968609240
+W1974298683	2013	Local stability analysis of continuous-time Takagi–Sugeno fuzzy systems: A fuzzy Lyapunov function approach	https://doi.org/10.1016/j.ins.2013.08.036				tak	否	否	https://openalex.org/W1974298683
+W1997987485	2013	Stability and stabilization conditions for Takagi-Sugeno fuzzy model via polyhedral Lyapunov functions	https://doi.org/10.1109/acc.2013.6580720				tak	是	否	https://openalex.org/W1997987485
+W2007671387	2013	A new fuzzy lyapunov function approach to stability analysis and control synthesis for Takagi-Sugeno fuzzy systems	https://doi.org/10.1109/ccdc.2013.6561472				tak	是	否	https://openalex.org/W2007671387
+W2024212047	2013	Stabilization conditions of Takagi-Sugeno fuzzy systems based on the fuzzy Lyapunov functions under the imperfect premise matching	https://doi.org/10.1109/acc.2013.6580721				tak	是	否	https://openalex.org/W2024212047
+W2031795835	2013	and nonquadratic stabilisation of discrete-time Takagi–Sugeno systems based on multi-instant fuzzy Lyapunov functions	https://doi.org/10.1080/00207721.2013.775383				tak	是	否	https://openalex.org/W2031795835
+W2036488794	2013	On the definition of non quadratic Lyapunov function for continuous Takagi Sugeno fuzzy models through their discretized forms	https://doi.org/10.1109/fuzz-ieee.2013.6622505				tak	是	否	https://openalex.org/W2036488794
+W2038687744	2013	On approximately convex Takagi type functions	https://doi.org/10.1090/s0002-9939-2013-11486-3				tak	是	否	https://openalex.org/W2038687744
+W2044931998	2013	Fuzzy integral Lyapunov function based fuzzy control for Takagi-Sugeno fuzzy systems with passive constraints	https://doi.org/10.1109/icca.2013.6564967				tak	是	否	https://openalex.org/W2044931998
+W2081445106	2013	Finsler's relaxation for local H-infinity controller design of continuous-time Takagi-Sugeno models via non-quadratic Lyapunov functions	https://doi.org/10.1109/acc.2013.6580722				tak	是	否	https://openalex.org/W2081445106
+W2081760739	2013	Improved stability and stabilization conditions for Takagi-Sugeno fuzzy systems via fuzzy lyapunov functions	https://doi.org/10.1109/ccdc.2013.6561471				tak	是	否	https://openalex.org/W2081760739
+W2095020291	2013	Local stability and stabilization of discrete-time Takagi-Sugeno fuzzy systems using bounded variation rates of the membership functions	https://doi.org/10.1109/cica.2013.6611665				tak	是	否	https://openalex.org/W2095020291
+W2120828308	2013	Cooperation principle, stability and bifurcation in random complex dynamics	https://doi.org/10.1016/j.aim.2013.05.023				theory	否	否	https://openalex.org/W2120828308
+W2124895240	2013	New condition of stabilization for continuous Takagi-Sugeno fuzzy system based on fuzzy Lyapunov function	https://doi.org/10.1109/iceesa.2013.6578391				tak	是	否	https://openalex.org/W2124895240
+W2238407353	2013	Monster: Everywhere Continuous, Nowhere Differentiable Functions					theory	是	否	https://openalex.org/W2238407353
+W2550948936	2013	Sum-of-Squares Stability Analysis of Takagi-Sugeno Systems Based on Multiple Polynomial Lyapunov Functions					tak	是	否	https://openalex.org/W2550948936
+W29467838	2013	Improvements on Non-quadratic Stabilization of Takagi-Sugeno Models via Line-Integral Lyapunov Functions	https://doi.org/10.3182/20130902-3-cn-3020.00165				tak	否	否	https://openalex.org/W29467838
+W1938726772	2012	Fractal diffusion coefficients in simple dynamical systems					theory	是	否	https://openalex.org/W1938726772
+W1995171286	2012	Effect of aggregation functions on the habitat preference modelling using a genetic Takagi-Sugeno fuzzy system	https://doi.org/10.1109/fuzz-ieee.2012.6251172				tak	是	否	https://openalex.org/W1995171286
+W2010396557	2012	Sampled-data stabilization for Takagi-Sugeno fuzzy systems using membership function deviations	https://doi.org/10.1109/iecon.2012.6388858				tak	是	否	https://openalex.org/W2010396557
+W2054011692	2012	Fault-Tolerant Control of a Six-Phase Motor Drive System Using a Takagi–Sugeno–Kang Type Fuzzy Neural Network With Asymmetric Membership Function	https://doi.org/10.1109/tpel.2012.2224888				tak	是	否	https://openalex.org/W2054011692
+W2064060349	2012	New Condition of Stabilization of Uncertain Continuous Takagi-Sugeno Fuzzy System based on Fuzzy Lyapunov Function	https://doi.org/10.5815/ijisa.2012.04.03				tak	是	否	https://openalex.org/W2064060349
+W2124320708	2012	Takagi–Sugeno Fuzzy Models in the Framework of Orthonormal Basis Functions	https://doi.org/10.1109/tsmcb.2012.2217323				tak	是	否	https://openalex.org/W2124320708
+W2137675350	2012	ANALISIS KEKONTINUAN, KETERDIFERENSIALAN DAN KETERINTEGRALAN FUNGSI BLANCMANGE					tent	是	否	https://openalex.org/W2137675350
+W2224113634	2012	Controller Design for Continuous-Time Takagi-Sugeno Fuzzy Systems with Fuzzy Lyapunov Functions : LMI Approach	https://doi.org/10.5391/ijfis.2012.12.3.187				tak	是	否	https://openalex.org/W2224113634
+W2233798912	2012	Comparison of Multi-objective Algorithms Applied to Feature Selection	https://doi.org/10.1007/978-3-642-30278-7_28				coll	否	否	https://openalex.org/W2233798912
+W2391399472	2012	Takagi-Sugeno Fuzzy Control and Lyapunov-Function Based Stability Control of Active Power Filter					tak	是	否	https://openalex.org/W2391399472
+W1532502481	2011	Volcans d'isogènies de corbes el·líptique : aplicacions criptogràfiques en targetes intel·ligents					coll	是	否	https://openalex.org/W1532502481
+W1558266180	2011	Robust fuzzy control of Takagi-Sugeno fuzzy neural networks with discontinuous activation functions and time delays	https://doi.org/10.3969/j.issn.1004-4132.2011.03.016				tak	是	否	https://openalex.org/W1558266180
+W1983591961	2011	On Data-driven Takagi-Sugeno Modeling of Heterogeneous Systems with Multidimensional Membership Functions	https://doi.org/10.3182/20110828-6-it-1002.00266				tak	否	否	https://openalex.org/W1983591961
+W2010286985	2011	A membership function deviation approach to network-based H∞ fuzzy output feedback control for Takagi-Sugeno fuzzy systems	https://doi.org/10.1109/iecon.2011.6119666				tak	是	否	https://openalex.org/W2010286985
+W2034132276	2011	Digital Sums and Functional Equations	https://doi.org/10.1515/integ.2011.091				theory	是	否	https://openalex.org/W2034132276
+W2035624163	2011	Stability condition of continuous Takagi-Sugeno fuzzy system based on fuzzy Lyapunov function	https://doi.org/10.1109/ccca.2011.6031521				tak	是	否	https://openalex.org/W2035624163
+W2097477862	2011	A New Fuzzy Lyapunov Function for Relaxed Stability Condition of Continuous-Time Takagi–Sugeno Fuzzy Systems	https://doi.org/10.1109/tfuzz.2011.2142315				tak	是	否	https://openalex.org/W2097477862
+W2109670219	2011	Stability analysis of Takagi-Sugeno fuzzy systems via LMI: methodologies based on a new fuzzy Lyapunov function	https://doi.org/10.1590/s0103-17592011000600011				tak	是	否	https://openalex.org/W2109670219
+W2110802664	2011	A new stability region analysis of continuous-time Takagi-Sugeno fuzzy systems using fuzzy Lyapunov functions					tak	是	否	https://openalex.org/W2110802664
+W2112699333	2011	Improved stabilization conditions for Takagi-Sugeno fuzzy systems via fuzzy integral lyapunov functions	https://doi.org/10.1109/acc.2011.5990953				tak	是	否	https://openalex.org/W2112699333
+W2120132346	2011	Evolutionarily adjusting membership functions in Takagi-Sugeno fuzzy systems	https://doi.org/10.1504/ijiids.2011.040087				tak	是	否	https://openalex.org/W2120132346
+W2123505158	2011	A fuzzy Lyapunov function approach to estimating the domain of attraction for continuous-time Takagi–Sugeno fuzzy systems	https://doi.org/10.1016/j.ins.2011.06.008				tak	否	否	https://openalex.org/W2123505158
+W2159637242	2011	Stabilization of switching Takagi–Sugeno systems by switched Lyapunov function	https://doi.org/10.1002/acs.1256				tak	是	否	https://openalex.org/W2159637242
+W2185016385	2011	Active Fault Tolerant Control (FTC) Design for Takagi-Sugeno Fuzzy Systems with Weighting Functions Depending on the FTC					tak	是	否	https://openalex.org/W2185016385
+W1529757038	2010	Improvement of Takagi‐Sugeno fuzzy model for the estimation of nonlinear functions	https://doi.org/10.1002/asjc.310				tak	是	否	https://openalex.org/W1529757038
+W2027444471	2010	Approximate convexity of Takagi type functions	https://doi.org/10.1016/j.jmaa.2010.03.063				tak	否	否	https://openalex.org/W2027444471
+W2067505367	2010	A parameter varying lyapunov function approach for tracking control for Takagi-Sugeno class of nonlinear systems	https://doi.org/10.1109/icca.2010.5524409				tak	是	否	https://openalex.org/W2067505367
+W2113020990	2010	A less conservative LMI condition for stability analysis of continuous-time Takagi-Sugeno fuzzy systems via a new fuzzy Lyapunov function	https://doi.org/10.1109/fuzzy.2010.5584596				tak	是	否	https://openalex.org/W2113020990
+W2161953807	2010	Linear and fractal diffusion coefficients in a family of one-dimensional chaotic maps	https://doi.org/10.1088/0951-7715/24/1/011				theory	是	否	https://openalex.org/W2161953807
+W2171268682	2010	Robust stability analysis of delayed Takagi-Sugeno fuzzy Hopfield neural networks with discontinuous activation functions	https://doi.org/10.1007/s11571-010-9123-z				tak	否	否	https://openalex.org/W2171268682
+W2180433489	2010	Takagi’s Function: Construction and History					tak theory	是	否	https://openalex.org/W2180433489
+W2962856088	2010	The improper infinite derivatives of Takagi's nowhere-differentiable function	https://doi.org/10.1016/j.jmaa.2010.06.059				tak	否	否	https://openalex.org/W2962856088
+W2036595868	2009	Takagi functions and approximate midconvexity	https://doi.org/10.1016/j.jmaa.2009.03.053				tak theory	否	否	https://openalex.org/W2036595868
+W2071046781	2009	A membership-function-dependent approach for stability analysis and controller synthesis of Takagi–Sugeno models	https://doi.org/10.1016/j.fss.2009.02.005				tak	否	否	https://openalex.org/W2071046781
+W2079860343	2009	Relaxed LMI-based stability conditions for takagi-sugeno fuzzy control systems using regional membership-function-shape-dependent analysis approach	https://doi.org/10.1109/fuzzy.2009.5277410				tak	是	否	https://openalex.org/W2079860343
+W2097277562	2009	SOS-based stability analysis of takagi-sugeno fuzzy control systems via polynomial membership functions	https://doi.org/10.1109/fuzzy.2009.5277278				tak	是	否	https://openalex.org/W2097277562
+W2110314533	2009	Asymptotically necessary and sufficient stability with respect to nonquadratic Lyapunov function for Takagi-Sugeno model	https://doi.org/10.1109/cdc.2009.5400013				tak	是	否	https://openalex.org/W2110314533
+W2134140998	2009	Learning Membership Functions in Takagi-Sugeno Fuzzy Systems by Genetic Algorithms	https://doi.org/10.1109/aciids.2009.18				tak	是	否	https://openalex.org/W2134140998
+W2134584586	2009	Relaxed LMI based designs for Takagi Sugeno fuzzy regulators and observers poly-quadratic lyapunov function approach	https://doi.org/10.1109/icsmc.2009.5345928				tak	是	否	https://openalex.org/W2134584586
+W2151825207	2009	LMI relaxations for nonquadratic stabilization of discrete-time Takagi-Sugeno systems based on polynomial fuzzy Lyapunov functions	https://doi.org/10.1109/med.2009.5164506				tak	是	否	https://openalex.org/W2151825207
+W2153142762	2009	Relaxed LMI-Based Stability Conditions for Takagi–Sugeno Fuzzy Control Systems Using Regional-Membership-Function-Shape-Dependent Analysis Approach	https://doi.org/10.1109/tfuzz.2009.2025959				tak	是	否	https://openalex.org/W2153142762
+W2155941734	2009	Asymptotically necessary and sufficient stability conditions in the sense of homogeneously polynomially nonquadratic Lyapunov functions for discrete-time Takagi-Sugeno systems	https://doi.org/10.1109/icca.2009.5410281				tak	是	否	https://openalex.org/W2155941734
+W7248999863	2009	Takagi's function revisited from an arithmetical point of view					tak theory	否	否	https://openalex.org/W7248999863
+W89428957	2009	MISO Takagi-Sugeno Fuzzy System with Linear Membership Functions	https://doi.org/10.1007/978-3-540-89927-3_2				tak	否	否	https://openalex.org/W89428957
+W2012398687	2008	Distribution of the maxima of random Takagi functions	https://doi.org/10.1007/s10474-008-7117-7				tak theory coll	否	否	https://openalex.org/W2012398687
+W2060151835	2008	A membership-function-dependent stability analysis of Takagi-Sugeno models	https://doi.org/10.3182/20080706-5-kr-1001.00946				tak	否	否	https://openalex.org/W2060151835
+W2107376326	2008	Nonlinear Function Approximation Based on Least Wilcoxon Takagi-Sugeno Fuzzy Model	https://doi.org/10.1109/isda.2008.261				tak	是	否	https://openalex.org/W2107376326
+W2121571462	2008	A membership-function-dependent H∞ controller design for Takagi-Sugeno models	https://doi.org/10.1109/fuzzy.2008.4630514				tak	是	否	https://openalex.org/W2121571462
+W2132072116	2008	Relaxed Stability and Performance LMI Conditions for Takagi--Sugeno Fuzzy Systems With Polynomial Constraints on Membership Function Shapes	https://doi.org/10.1109/tfuzz.2008.926585				tak	是	否	https://openalex.org/W2132072116
+W2322286851	2008	Seppo Santavirta: The Life and Work of an Orthopaedic Surgeon and Scientist. A Tribute From His Friends	https://doi.org/10.5435/00124635-200800001-00002				coll	是	否	https://openalex.org/W2322286851
+W2324762166	2008	An inequality for the Takagi function	https://doi.org/10.7153/mia-11-65				tak theory	是	否	https://openalex.org/W2324762166
+W2546506956	2008	Takagi's continuous nowhere dierentiable function and binary digital sums					tak	是	否	https://openalex.org/W2546506956
+W4232963216	2008	Takagi Curve	https://doi.org/10.3840/08004401				altb	是	否	https://openalex.org/W4232963216
+W7248952095	2008	Takagi's continuous nowhere differentiable function and binary digital sums					tak	否	否	https://openalex.org/W7248952095
+W1497720313	2007	Slow Points for Functions in the Zygmund Class Λ∗d	https://doi.org/10.14321/realanalexch.32.1.0145				theory	是	否	https://openalex.org/W1497720313
+W2083785358	2007	A Current-Mode, First-Order Takagi-Sugeno-Kang Fuzzy Logic Controller, Supporting Rational-Powered Membership Functions	https://doi.org/10.1093/ietele/e90-c.6.1258				tak	是	否	https://openalex.org/W2083785358
+W2135411176	2007	Relaxed Stability and Performance Conditions for Takagi–Sugeno Fuzzy Systems With Knowledge on Membership Function Overlap	https://doi.org/10.1109/tsmcb.2006.887949				tak	是	否	https://openalex.org/W2135411176
+W2137494113	2007	Extraction of fuzzy rules from support vector machines	https://doi.org/10.1016/j.fss.2007.04.014				coll	否	否	https://openalex.org/W2137494113
+W2626449324	2007	The famous everywhere continuous, nowhere differentiable functions: van der Waerden’s and others	https://doi.org/10.1007/978-93-86279-35-4_3				tent	是	否	https://openalex.org/W2626449324
+W4231651308	2007	Conway Sequence with Varying Initial Conditions	https://doi.org/10.3840/07001340				tent	是	否	https://openalex.org/W4231651308
+W7249237215	2007	On the extrema and the improper derivatives of Takagi's continuous nowhere differentiable function					tak	否	否	https://openalex.org/W7249237215
+W2004358784	2006	A new fuzzy Lyapunov function approach for a Takagi–Sugeno fuzzy control system design	https://doi.org/10.1016/j.fss.2005.12.020				tak	否	否	https://openalex.org/W2004358784
+W2110785107	2006	Extreme values of some continuous nowhere differentiable functions	https://doi.org/10.1017/s0305004105008984				theory	是	否	https://openalex.org/W2110785107
+W2178159217	2006	Sieve estimation of the regression function by an interpretable Takagi-Sugeno fuzzy system with linear rule consequents	https://doi.org/10.14864/softscis.2006.0.602.0				tak	是	否	https://openalex.org/W2178159217
+W2782656623	2006	A Study On Controller Desgin For Takagi-Sugeno Fuzzy Systems Using Fuzzy Lyapunov Functions					tak	否	否	https://openalex.org/W2782656623
+W430446910	2006	The space of postcritically bounded 2-generator polynomial semigroups with hyperbolicity					theory	是	否	https://openalex.org/W430446910
+W4312868812	2006	Euler products, Farey series, and the Riemann hypothesis. II.	https://doi.org/10.5486/pmd.2006.3111				theory	是	否	https://openalex.org/W4312868812
+W1967326780	2005	SELF-SIMILAR CORRECTIONS TO THE ERGODIC THEOREM FOR THE PASCAL-ADIC TRANSFORMATION	https://doi.org/10.1142/s0219493705001250				tent	是	否	https://openalex.org/W1967326780
+W1557922578	2004	Scaling exponents of self-similar functions and wavelet analysis	https://doi.org/10.1090/s0002-9939-04-07806-2				theory	是	否	https://openalex.org/W1557922578
+W2481166322	2004	Solutions of Takagi-Sugeno Fuzzy-Model-Based Dynamic Equations via Orthogonal Functions					tak	是	否	https://openalex.org/W2481166322
+W2024279059	2003	Smooth Interpolation, Holder Continuity, and the Takagi-van der Waerden Function	https://doi.org/10.1080/00029890.2003.11919948				tak	是	否	https://openalex.org/W2024279059
+W2044515846	2003	On construction of continuous functions with cusp singularities	https://doi.org/10.14492/hokmj/1350652418				theory	是	否	https://openalex.org/W2044515846
+W2106606518	2003	Fractality of deterministic diffusion in the nonhyperbolic climbing sine map	https://doi.org/10.1016/s0167-2789(03)00231-8				theory	否	否	https://openalex.org/W2106606518
+W2167259173	2003	Takagi-Sugeno fuzzy models within orthonormal basis function framework and their application to process control	https://doi.org/10.1109/fuzz.2002.1006709				tak	是	否	https://openalex.org/W2167259173
+W3048076482	2003	Micro tangent sets of continuous functions	https://doi.org/10.21136/mb.2003.134036				theory	是	否	https://openalex.org/W3048076482
+W135931724	2002	Design of Takagi-Sugeno Controllers Using Piecewise Constant Functions and a Normalized Fuzzification Transform	https://doi.org/10.1007/978-3-7908-1796-6_18				tak	否	否	https://openalex.org/W135931724
+W1580323951	2001	Effective Contraction Theorem and Its Application	https://doi.org/10.1007/3-540-45335-0_7				theory	否	否	https://openalex.org/W1580323951
+W1834458123	2001	Effective Fixed Point Theorem over a Non-Computably Separable Metric Space	https://doi.org/10.1007/3-540-45335-0_18				theory	否	否	https://openalex.org/W1834458123
+W2132115827	2001	On the scaling exponents of Takagi, Lévy and Weierstrass functions	https://doi.org/10.14492/hokmj/1350912792				tak	是	否	https://openalex.org/W2132115827
+W2115690767	2000	Entropy production in a persistent random walk	https://doi.org/10.1016/s0378-4371(00)00082-0				theory	否	否	https://openalex.org/W2115690767
+W2342326830	2000	"What do we ""see"" in geometric pictures? (the case of the blancmange function)"					blanc tent	是	否	https://openalex.org/W2342326830
+W2364899164	2000	The McFunction	https://doi.org/10.1016/s0012-365x(99)00176-4				theory	否	否	https://openalex.org/W2364899164
+W2028516096	1999	Thermodynamic behavior of an area-preserving multibaker map with energy	https://doi.org/10.1007/s002140050510				theory	否	否	https://openalex.org/W2028516096
+W7239200085	1999	Two Beam Diffraction in Perfect Crystals analyzed by Takagi's Equations. Part 4. Rocking Curves. Mathematica Function Definitions and Notebooks					tak	否	否	https://openalex.org/W7239200085
+W2305587097	1998	Sufficient conditions on uniform approximation of multivariate functions by general Takagi-Sugeno fuzzy systems with linear rule consequent	https://doi.org/10.1109/3468.686713				tak	是	否	https://openalex.org/W2305587097
+W3132329272	1998	Takagi’s function and its functional equations					tak theory	否	否	https://openalex.org/W3132329272
+W2030124251	1997	Entropy production in open volume-preserving systems	https://doi.org/10.1007/bf02732432				theory	否	否	https://openalex.org/W2030124251
+W7238977608	1997	Two Beam Diffraction in Perfect Crystals Analyzed by Takagi's Equations. Part 2-Function Definitions, Notebooks and Worksheets					tak	否	否	https://openalex.org/W7238977608
+W1984315351	1996	A generalization of Hata-Yamaguti’s results on the Takagi function II: Multinomial case	https://doi.org/10.1007/bf03167257				tak theory	否	否	https://openalex.org/W1984315351
+W51000157	1996	Hata-Yamaguti's result on Takagi function and its applications to digital sum problems(Analytic Number Theory)					tak theory	否	否	https://openalex.org/W51000157
+W2014158714	1995	Minimum shadows in uniform hypergraphs and a generalization of the Takagi function	https://doi.org/10.1016/0097-3165(95)90110-8				tak theory	否	否	https://openalex.org/W2014158714
+W2056000001	1995	Fick's law and fractality of nonequilibrium stationary states in a reversible multibaker map	https://doi.org/10.1007/bf02179299				theory	否	否	https://openalex.org/W2056000001
+W7248077367	1995	On the function without derivative of Takagi					tak	否	否	https://openalex.org/W7248077367
+W2082199868	1991	A generalization of Hata-Yamaguti’s results on the Takagi function	https://doi.org/10.1007/bf03167680				tak theory	否	否	https://openalex.org/W2082199868
+W1550324611	1990	On a probabilistic properties of Takagi’s function	https://doi.org/10.1215/kjm/1250520068				tak theory	否	否	https://openalex.org/W1550324611
+W1996769567	1990	Remarks on self-similarity	https://doi.org/10.1007/bf03167898				theory	否	否	https://openalex.org/W1996769567
+W2051176535	1988	Fractal basin boundary in dynamical systems and the Weierstrass-Takagi functions	https://doi.org/10.1016/0375-9601(88)90878-x				tak theory	否	否	https://openalex.org/W2051176535
+W2045169823	1987	On generalized Takagi functions	https://doi.org/10.1007/bf01950992				tak theory	否	否	https://openalex.org/W2045169823
+W7145551403	1986	Gauss and elliptic functions. (Based on ``Topics from the history of mathematics of the 19th century'' by Teiji Takagi)					tak	否	否	https://openalex.org/W7145551403
+W1484520943	1985	On modified Takagi functions of two variables	https://doi.org/10.1215/kjm/1250521072				tak theory	否	否	https://openalex.org/W1484520943
+W1979645464	1984	On Maxima of Takagi-van der Waerden Functions	https://doi.org/10.1090/s0002-9939-1984-0744632-0				tak theory	是	否	https://openalex.org/W1979645464
+W1979961150	1984	Physical models of fractal functions	https://doi.org/10.1007/bf03167868				theory	否	否	https://openalex.org/W1979961150
+W2064248660	1984	The Takagi function and its generalization	https://doi.org/10.1007/bf03167867				tak theory	否	否	https://openalex.org/W2064248660
+W390044295	1984	Multiplicative System and Generalized Takagi Functions					tak theory	否	否	https://openalex.org/W390044295
+W2586474906	1982	The Blancmange Function Continuous Everywhere but Differentiable Nowhere	https://doi.org/10.1017/s0025557200099320				blanc tent	是	否	https://openalex.org/W2586474906
+W2056352184	1977	Green's-function theory of the Takagi model	https://doi.org/10.1103/physrevb.15.2581				tak	是	否	https://openalex.org/W2056352184
+W3010966397	1977	Green's Function Theory of the Takagi and Cheng - Models.					tak	否	否	https://openalex.org/W3010966397
+W2010534388	1975	A Green function for Takagi's equation of high-energy-electron diffraction	https://doi.org/10.1107/s0567739475001568				tak	是	否	https://openalex.org/W2010534388

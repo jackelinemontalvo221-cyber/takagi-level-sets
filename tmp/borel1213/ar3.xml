@@ -1,0 +1,205 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/2qi/9kGHBcUR83L/W2E38qjVwUE</id>
+  <title>arXiv Query: search_query=(abs:"level sets" OR abs:"preimages" OR abs:"indicatrix" OR abs:"fibers" OR abs:"fibres") AND (abs:"non-Borel" OR abs:"complete analytic" OR abs:"analytic complete" OR abs:"coanalytic complete" OR abs:"uncountable order")&amp;id_list=&amp;start=0&amp;max_results=70</title>
+  <updated>2026-12-13T08:39:25Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=(abs:%22level+sets%22+OR+(abs:%22preimages%22+OR+(abs:%22indicatrix%22+OR+(abs:%22fibers%22+OR+abs:%22fibres%22))))+AND+(abs:%22non-Borel%22+OR+(abs:%22complete+analytic%22+OR+(abs:%22analytic+complete%22+OR+(abs:%22coanalytic+complete%22+OR+abs:%22uncountable+order%22))))&amp;start=0&amp;max_results=70&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>70</opensearch:itemsPerPage>
+  <opensearch:totalResults>9</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/math/0610629v1</id>
+    <title>Compact Lorentz manifolds with local symmetry</title>
+    <updated>2006-10-20T20:11:02Z</updated>
+    <link href="https://arxiv.org/abs/math/0610629v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/math/0610629v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  We prove a structure theorem for compact aspherical Lorentz manifolds with abundant local symmetry. If M is a compact, aspherical, real-analytic, complete Lorentz manifold such that the isometry group of the universal cover has semisimple identity component, then the local isometry orbits in M are roughly fibers of a fiber bundle. A corollary is that if M has a dense local isometry orbit then M is locally homogeneous. The main result is analogous to a theorem of Farb and Weinberger on compact aspherical Riemannian manifolds, and an exposition of their arguments on rational cohomological dimension is included. Some aspects of dynamics on Lorentz manifolds are also presented, including totally geodesic, lightlike, codimension-one foliations associated to unbounded sequences of isometries.</summary>
+    <category term="math.DG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2006-10-20T20:11:02Z</published>
+    <arxiv:comment>dissertation; 64 pages</arxiv:comment>
+    <arxiv:primary_category term="math.DG"/>
+    <author>
+      <name>Karin Melnick</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/0903.5396v4</id>
+    <title>The unified theory of chirped-pulse oscillators</title>
+    <updated>2009-08-04T13:20:56Z</updated>
+    <link href="https://arxiv.org/abs/0903.5396v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/0903.5396v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  A completely analytical theory of chirped-pulse oscillators is presented. The theory is based on an approximate integration of the generalized nonlinear complex Ginzburg-Landau equation. The obtained parametric space of a chirped-pulse oscillator allows easy tracing the characteristics of both solid-state and fiber oscillators operating in the positive dispersion regime.</summary>
+    <category term="physics.optics" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="nlin.PS" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2009-03-31T08:39:37Z</published>
+    <arxiv:comment>12 pages; 9 figures; Conference EOO/SPIE 2009, Prague, Czech Republic; the mathematical apparatus is presented in detail in http://info.tuwien.ac.at/kalashnikov/NCGLE1.html, http://info.tuwien.ac.at/kalashnikov/NCGLE2.html and http://info.tuwien.ac.at/kalashnikov/genNCGLE.html</arxiv:comment>
+    <arxiv:primary_category term="physics.optics"/>
+    <arxiv:journal_ref>Proc. SPIE, vol. 7354, Nonlinear Optics and Applications III, Mario Bertolotti, Ed., p. 73540T (2009)</arxiv:journal_ref>
+    <author>
+      <name>Vladimir L. Kalashnikov</name>
+    </author>
+    <arxiv:doi>10.1117/12.820689</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1117/12.820689" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1703.04343v2</id>
+    <title>Diattenuation of Brain Tissue and its Impact on 3D Polarized Light Imaging</title>
+    <updated>2017-06-12T09:33:01Z</updated>
+    <link href="https://arxiv.org/abs/1703.04343v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1703.04343v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>3D-Polarized Light Imaging (3D-PLI) reconstructs nerve fibers in histological brain sections by measuring their birefringence. This study investigates another effect caused by the optical anisotropy of brain tissue - diattenuation. Based on numerical and experimental studies and a complete analytical description of the optical system, the diattenuation was determined to be below 4 % in rat brain tissue. It was demonstrated that the diattenuation effect has negligible impact on the fiber orientations derived by 3D-PLI. The diattenuation signal, however, was found to highlight different anatomical structures that cannot be distinguished with current imaging techniques, which makes Diattenuation Imaging a promising extension to 3D-PLI.</summary>
+    <category term="physics.med-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2017-03-13T11:42:32Z</published>
+    <arxiv:comment>32 pages, 15 figures</arxiv:comment>
+    <arxiv:primary_category term="physics.med-ph"/>
+    <arxiv:journal_ref>Biomed. Opt. Express 8(7), 3163-3197 (2017)</arxiv:journal_ref>
+    <author>
+      <name>Miriam Menzel</name>
+    </author>
+    <author>
+      <name>Julia Reckfort</name>
+    </author>
+    <author>
+      <name>Daniel Weigand</name>
+    </author>
+    <author>
+      <name>Hasan Köse</name>
+    </author>
+    <author>
+      <name>Katrin Amunts</name>
+    </author>
+    <author>
+      <name>Markus Axer</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/0811.1078v3</id>
+    <title>Chirped-pulse oscillators: a unified standpoint</title>
+    <updated>2009-06-12T12:26:14Z</updated>
+    <link href="https://arxiv.org/abs/0811.1078v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/0811.1078v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  A completely analytical and unified approach to the theory of chirped-pulse oscillators is presented. The approach developed is based on the approximate integration of the generalized nonlinear complex Ginzburg-Landau equation and demonstrates that a chirped-pulse oscillator is controlled by only two parameters. It makes it easy to trace spread of the real-world characteristics of both solid-state and fiber oscillators operating in the positive dispersion regime.</summary>
+    <category term="physics.optics" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="nlin.PS" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2008-11-07T15:18:30Z</published>
+    <arxiv:comment>12 pages, 11 figures, 5 tables; the mathematical apparatus is described in detail in http://info.tuwien.ac.at/kalashnikov/genNCGLE.html</arxiv:comment>
+    <arxiv:primary_category term="physics.optics"/>
+    <arxiv:journal_ref>Phys. Rev. A 79, 043829 (2009)</arxiv:journal_ref>
+    <author>
+      <name>V. L. Kalashnikov</name>
+    </author>
+    <author>
+      <name>A. Apolonski</name>
+    </author>
+    <arxiv:doi>10.1103/PhysRevA.79.043829</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1103/PhysRevA.79.043829" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2007.02545v1</id>
+    <title>Temporal Fresnel diffraction induced by phase jumps in linear and nonlinear optical fibres</title>
+    <updated>2020-07-06T06:24:37Z</updated>
+    <link href="https://arxiv.org/abs/2007.02545v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2007.02545v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We analytically and numerically study the temporal intensity pattern emerging from the linear or nonlinear evolutions of a single or double phase jump in an optical fiber. The results are interpreted in terms of interferences of the well-known diffractive patterns of a straight edge, strip and slit and a complete analytical framework is provided in terms of Fresnel integrals for the case of purely dispersive evolution. When Kerr nonlinearity affects the propagation, various coherent nonlinear structures emerge according to the regime of dispersion.</summary>
+    <category term="physics.optics" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-07-06T06:24:37Z</published>
+    <arxiv:primary_category term="physics.optics"/>
+    <author>
+      <name>Anastasiia Sheveleva</name>
+      <arxiv:affiliation>LICB</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Christophe Finot</name>
+      <arxiv:affiliation>LICB</arxiv:affiliation>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.11449v1</id>
+    <title>Ergoregion Mergers in a New Light: Five-Dimensional Myers-Perry Binaries</title>
+    <updated>2026-12-07T16:43:04Z</updated>
+    <link href="https://arxiv.org/abs/2612.11449v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.11449v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We present a complete analytical classification of ergoregion mergers in aligned binaries of extremal 5D Myers--Perry black holes within a recently constructed family of regular multicentered vacuum solutions. By recasting the ergosurface condition as a level-set problem, we uncover an exact criterion that determines the merger mechanism, governed by a single combination $δ$ of the individual black-hole dipole parameters. For $δ^2\leq1$, the ergoregions merge directly on the symmetry axis, whereas for $δ^2&gt;1$, they first merge along an off-axis critical circle, giving rise to a bounded non-ergoregion cavity that eventually vanishes through a subsequent axial transition. We determine the corresponding critical separations and characterize the resulting changes in the global topology of the spatial ergosurfaces. Finally, we prove that every regular bounded cavity admits a static timelike geodesic at a unique position on its internal symmetry axis and supports null Killing geodesics both on and away from it. The axial null orbit is unique, spatially closed along the compact $ψ$-fiber, and unstable under axial perturbations, whereas off-axis null Killing geodesics necessarily involve both rotational directions.</summary>
+    <category term="gr-qc" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="hep-th" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-07T16:43:04Z</published>
+    <arxiv:comment>37 pages, 4 figures. Comments are welcome</arxiv:comment>
+    <arxiv:primary_category term="gr-qc"/>
+    <author>
+      <name>Enrique Mier-Alonso</name>
+    </author>
+    <author>
+      <name>María J. Rodríguez</name>
+    </author>
+    <author>
+      <name>Samuel Rosende Herrero</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2306.11972v2</id>
+    <title>Effective Medium Theory for Mechanical Phase Transitions of Fiber Networks</title>
+    <updated>2023-09-22T02:13:40Z</updated>
+    <link href="https://arxiv.org/abs/2306.11972v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2306.11972v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Networks of stiff fibers govern the elasticity of biological structures such as the extracellular matrix of collagen. These networks are known to stiffen nonlinearly under shear or extensional strain. Recently, it has been shown that such stiffening is governed by a strain-controlled athermal but critical phase transition, from a floppy phase below the critical strain to a rigid phase above the critical strain. While this phase transition has been extensively studied numerically and experimentally, a complete analytical theory for this transition remains elusive. Here, we present an effective medium theory (EMT) for this mechanical phase transition of fiber networks. We extend a previous EMT appropriate for linear elasticity to incorporate nonlinear effects via an anharmonic Hamiltonian. The mean-field predictions of this theory, including the critical exponents, scaling relations and non-affine fluctuations qualitatively agree with previous experimental and numerical results.</summary>
+    <category term="cond-mat.soft" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cond-mat.stat-mech" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.bio-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-06-21T01:53:37Z</published>
+    <arxiv:primary_category term="cond-mat.soft"/>
+    <author>
+      <name>Sihan Chen</name>
+    </author>
+    <author>
+      <name>Tomer Markovich</name>
+    </author>
+    <author>
+      <name>Fred C. MacKintosh</name>
+    </author>
+    <arxiv:doi>10.1039/D3SM00810J</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1039/D3SM00810J" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/alg-geom/9408004v1</id>
+    <title>Cubics, Integrable Systems, and Calabi-Yau Threefolds</title>
+    <updated>1994-08-09T21:27:20Z</updated>
+    <link href="https://arxiv.org/abs/alg-geom/9408004v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/alg-geom/9408004v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  In this work we construct an analytically completely integrable Hamiltonian system which is canonically associated to any family of Calabi-Yau threefolds. The base of this system is a moduli space of gauged Calabi-Yaus in the family, and the fibers are Deligne cohomology groups (or intermediate Jacobians) of the threefolds. This system has several interesting properties: the multivalued sections obtained as Abel-Jacobi images, or ``normal functions'', of a family of curves on the generic variety of the family, are always Lagrangian; the natural affine coordinates on the base, which are used in the mirror correspondence, arise as action variables for the integrable system; and the Yukawa cubic, expressing the infinitesimal variation of Hodge structure in the family, is essentially equivalent to the symplectic structure on the total space.</summary>
+    <category term="math.AG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>1994-08-09T21:27:20Z</published>
+    <arxiv:comment>28 p., Latex</arxiv:comment>
+    <arxiv:primary_category term="math.AG"/>
+    <author>
+      <name>Ron Donagi</name>
+    </author>
+    <author>
+      <name>Eyal Markman</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1909.10947v1</id>
+    <title>Strict deformation quantization of the state space of $M_k(\mathbb{C})$ with applications to the Curie-Weiss model</title>
+    <updated>2019-09-24T14:19:42Z</updated>
+    <link href="https://arxiv.org/abs/1909.10947v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1909.10947v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Increasing tensor powers of the $k\times k$ matrices $M_k({\mathbb{C}})$ are known to give rise to a continuous bundle of $C^*$-algebras over $I=\{0\}\cup 1/\mathbb{N}\subset[0,1]$ with fibers $A_{1/N}=M_k({\mathbb{C}})^{\otimes N}$ and $A_0=C(X_k)$, where $X_k=S(M_k({\mathbb{C}}))$, the state space of $M_k({\mathbb{C}})$, which is canonically a compact Poisson manifold (with stratified boundary). Our first result is the existence of a strict deformation quantization of $X_k$ à la Rieffel, defined by perfectly natural quantization maps $Q_{1/N}: \tilde{A}_0\rightarrow A_{1/N}$ (where $\tilde{A}_0$ is an equally natural dense Poisson subalgebra of $A_0$). We apply this quantization formalism to the Curie--Weiss model (an exemplary quantum spin with long-range forces) in the parameter domain where its $\mathbb{Z}_2$ symmetry is spontaneously broken in the thermodynamic limit $N\raw\infty$. If this limit is taken with respect to the macroscopic observables of the model (as opposed to the quasi-local observables), it yields a classical theory with phase space $X_2\cong B^3$ (i.e\ the unit three-ball in $\R^3$). Our quantization map then enables us to take the classical limit of the sequence of (unique) algebraic vector states induced by the ground state eigenvectors $Ψ_N^{(0)}$ of this model as $N\raw\infty$, in which the sequence converges to a probability measure $μ$ on the associated classical phase space $X_2$. This measure is a symmetric convex sum of two Dirac measures related by the underlying $\Z_2$-symmetry of the model, and as such the classical limit exhibits spontaneous symmetry breaking, too. Our proof of convergence is heavily based on Perelomov-style coherent spin states and at some stage it relies on (quite strong) numerical evidence. Hence the proof is not completely analytic, but somewhat hybrid.</summary>
+    <category term="math-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-09-24T14:19:42Z</published>
+    <arxiv:comment>53 pages, 13 figures/tables</arxiv:comment>
+    <arxiv:primary_category term="math-ph"/>
+    <arxiv:journal_ref>Reviews in Mathematical Physics Vol. 32 (2020) 2050031 (54 pages)</arxiv:journal_ref>
+    <author>
+      <name>Klaas Landsman</name>
+    </author>
+    <author>
+      <name>Valter Moretti</name>
+    </author>
+    <author>
+      <name>Christiaan J. F. van de Ven</name>
+    </author>
+    <arxiv:doi>10.1142/S0129055X20500312</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1142/S0129055X20500312" title="doi"/>
+  </entry>
+</feed>

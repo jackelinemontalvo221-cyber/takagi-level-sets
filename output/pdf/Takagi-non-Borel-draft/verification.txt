@@ -1,0 +1,27 @@
+Takagi level sets | research draft | 13 December 2026
+Python 3.12.16 | python -B verify.py
+
+Appendix: 32 short rows and 8 seed rows verified by three calculations
+All intermediate branch positions and disappearance times verified
+Short words, initial witnesses, interval bounds OK
+Activation before long zero run: 149
+Entire activation: m = 3 ; hit = 224 ; three exits OK
+Entire activation: m = 4 ; hit = 338 ; three exits OK
+Entire activation: m = 5 ; hit = 1388 ; three exits OK
+Entire activation: m = 6 ; hit = 4170 ; three exits OK
+Entire activation: m = 7 ; hit = 16780 ; three exits OK
+Controls, -1 / correct / +1 quaternary zero: [1, 3, 5]
+Longer old memory example: surviving offset = 6441307882634196071481345
+Single ramp from original root: N = 5 ; bits = 1208 ; two exits OK
+Single ramp from original root: N = 6 ; bits = 4296 ; two exits OK
+Single ramp from original root: N = 7 ; bits = 16600 ; two exits OK
+Dual ramp: 93 phases, independently checked low and high paths OK
+Old-offset cases: 4092 ; simultaneous reloads: 7, OK
+
+Exit status 0
+
+SHA-256
+cd8e6a9195eb853c84be8921576dda90f9f9a4b4e98058444bb9f0b9f86b57f0  main.tex
+801a42261a3594efb45478222843833a40cf41c6890bcdce1fc9212cc495b0b7  Takagi-level-sets.pdf
+9a01e73b815acbabbee8eedb8a4ace6364f17779c2c034ce5418babafdeb5002  verify.py
+ff36050b5afaa4537116f2b0cad1b3e7bf6f1ce43a8e223598c6bec4be934f1e  README.md

@@ -1,0 +1,32 @@
+[
+ [
+  "oa4b",
+  "https://api.openalex.org/works?filter=title_and_abstract.search%3A%28%22level+sets%22+OR+%22fibers%22+OR+%22fibres%22%29+AND+%28%22analytic+complete%22+OR+%22complete+analytic%22+OR+%22coanalytic+complete%22+OR+%22non-Borel%22%29&per_page=100&select=id%2Ctitle%2Cdoi%2Cpublication_year%2Cabstract_inverted_index%2Creferenced_works%2Ccited_by_count",
+  0,
+  "HTTP Error 429: Too Many Requests"
+ ],
+ [
+  "cr3b",
+  "https://api.crossref.org/works?query.title=Delange+function+fibres&rows=40&select=DOI%2Ctitle%2Cpublished",
+  5154,
+  "63e7fff627b108557df453202171c871834741f7506304cf9f06a0673f326d02"
+ ],
+ [
+  "vol6",
+  "https://api.crossref.org/journals/0016-2736/works?filter=from-pub-date%3A1924-01-01%2Cuntil-pub-date%3A1924-12-31&rows=120&select=DOI%2Ctitle%2Cpage%2Cvolume",
+  8338,
+  "4cc53d44b117f6b02698d04aa86ddb0aa53cdb0af4bb0e7ec852f97612098cf2"
+ ],
+ [
+  "maz",
+  "https://api.crossref.org/works/10.4064/fm-6-1-161-169",
+  1650,
+  "3bd02bba07deda16933d171b775f6aee94d097b4296dd920002ef31921f049a0"
+ ],
+ [
+  "ar2",
+  "https://export.arxiv.org/api/query?search_query=%28abs%3A%22Takagi+function%22+OR+abs%3A%22Delange+function%22+OR+ti%3A%22Takagi%22+OR+abs%3A%22blancmange+function%22%29+AND+%28abs%3A%22Borel%22+OR+abs%3A%22level+sets%22+OR+abs%3A%22uncountable%22+OR+abs%3A%22countably%22+OR+abs%3A%22cardinalities%22%29&sortBy=submittedDate&sortOrder=descending&max_results=100",
+  33713,
+  "13ef8d44f1208111bec01b95d77dbf21d205c155bb452337fc00a7a189996b94"
+ ]
+]

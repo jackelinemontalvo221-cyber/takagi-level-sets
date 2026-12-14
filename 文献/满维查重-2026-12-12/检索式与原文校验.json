@@ -1,0 +1,247 @@
+{
+  "检索日期": "2026-12-12",
+  "范围": "目录项按库内标识去重，各库数字不可累加为论文篇数。题名和摘要用于初筛，原文核对见上级目录的查重报告。",
+  "统计": {
+    "OpenAlex": 494,
+    "有摘要": 330,
+    "引用种子": 213,
+    "引用有摘要": 147,
+    "引用原六种子": 181,
+    "初筛": 54,
+    "Crossref": 100,
+    "DataCite": 188,
+    "Zenodo": 17
+  },
+  "核心记录": [
+    {
+      "序号": 1,
+      "id": "W2109509083",
+      "题名": "The Takagi Function: a Survey",
+      "正向引文命中数": 146
+    },
+    {
+      "序号": 2,
+      "id": "W1591085177",
+      "题名": "The Takagi Function and Its Properties",
+      "正向引文命中数": 88
+    },
+    {
+      "序号": 3,
+      "id": "W2119842257",
+      "题名": "How large are the level sets of the Takagi function?",
+      "正向引文命中数": 19
+    },
+    {
+      "序号": 4,
+      "id": "W2060732645",
+      "题名": "Level sets of the Takagi function: local level sets",
+      "正向引文命中数": 17
+    },
+    {
+      "序号": 5,
+      "id": "W2089160162",
+      "题名": "The finite cardinalities of level sets of the Takagi function",
+      "正向引文命中数": 14
+    },
+    {
+      "序号": 6,
+      "id": "W2078561904",
+      "题名": "Correction and strengthening of “How large are the level sets of the Takagi function?”",
+      "正向引文命中数": 1
+    },
+    {
+      "序号": 7,
+      "id": "W2050162182",
+      "题名": "Level sets of the Takagi function: generic level sets",
+      "正向引文命中数": 15
+    },
+    {
+      "序号": 8,
+      "id": "W2060594575",
+      "题名": "Irregular 1-sets on the graphs of continuous functions",
+      "正向引文命中数": 21
+    },
+    {
+      "序号": 9,
+      "id": "W2049724044",
+      "题名": "Level sets of signed Takagi functions",
+      "正向引文命中数": 13
+    },
+    {
+      "序号": 10,
+      "id": "W3003972905",
+      "题名": "Weak tangent and level sets of Takagi functions",
+      "正向引文命中数": 17
+    },
+    {
+      "序号": 11,
+      "id": "W1967966752",
+      "题名": "The Hausdorff dimension of the level sets of Takagi’s function",
+      "正向引文命中数": 19
+    },
+    {
+      "序号": 12,
+      "id": "W2059464913",
+      "题名": "Level sets of the Takagi function: Hausdorff dimension",
+      "正向引文命中数": 16
+    },
+    {
+      "序号": 13,
+      "id": "W2353904606",
+      "题名": "The Local Level Sets of Takagi on Symbol Space",
+      "正向引文命中数": 0
+    },
+    {
+      "序号": 14,
+      "id": "W2095584058",
+      "题名": "On the level sets of the Takagi–van der Waerden functions",
+      "正向引文命中数": 14
+    },
+    {
+      "序号": 15,
+      "id": "W7214758562",
+      "题名": "Positive measure and level sets of the Takagi function",
+      "正向引文命中数": 0
+    },
+    {
+      "序号": 16,
+      "id": "W2094269796",
+      "题名": "Hausdorff dimension of local level sets of Takagi’s function",
+      "正向引文命中数": 4
+    },
+    {
+      "序号": 17,
+      "id": "W1564887454",
+      "题名": "The Hausdorff Dimension of the Generalized Level Sets of Takagi's Function",
+      "正向引文命中数": 1
+    },
+    {
+      "序号": 18,
+      "id": "W1983076573",
+      "题名": "Hausdorff dimension of level sets of generalized Takagi functions",
+      "正向引文命中数": 3
+    },
+    {
+      "序号": 19,
+      "id": "W4415105206",
+      "题名": "Local level sets of the Takagi-van der Waerden function",
+      "正向引文命中数": 1
+    },
+    {
+      "序号": 20,
+      "id": "W4390030559",
+      "题名": "Slices of the Takagi function",
+      "正向引文命中数": 22
+    }
+  ],
+  "查询": {
+    "start_1": "https://api.openalex.org/works?per_page=100&page=1&select=id%2Ctitle%2Cpublication_year%2Cdoi%2Ccited_by_count%2Cabstract_inverted_index%2Creferenced_works%2Cauthorships%2Ctype&filter=openalex%3AW2109509083%7CW4302049594%7CW2119842257%7CW2060732645%7CW2089160162%7CW2078561904",
+    "tak_1": "https://api.openalex.org/works?per_page=100&page=1&select=id%2Ctitle%2Cpublication_year%2Cdoi%2Ccited_by_count%2Cabstract_inverted_index%2Creferenced_works%2Cauthorships%2Ctype&filter=title.search%3Atakagi+function",
+    "taklevel_1": "https://api.openalex.org/works?per_page=100&page=1&select=id%2Ctitle%2Cpublication_year%2Cdoi%2Ccited_by_count%2Cabstract_inverted_index%2Creferenced_works%2Cauthorships%2Ctype&filter=title.search%3Atakagi+level",
+    "blanc_1": "https://api.openalex.org/works?per_page=100&page=1&select=id%2Ctitle%2Cpublication_year%2Cdoi%2Ccited_by_count%2Cabstract_inverted_index%2Creferenced_works%2Cauthorships%2Ctype&filter=title.search%3Ablancmange+function",
+    "tak_2": "https://api.openalex.org/works?per_page=100&page=2&select=id%2Ctitle%2Cpublication_year%2Cdoi%2Ccited_by_count%2Cabstract_inverted_index%2Creferenced_works%2Cauthorships%2Ctype&filter=title.search%3Atakagi+function",
+    "tak_3": "https://api.openalex.org/works?per_page=100&page=3&select=id%2Ctitle%2Cpublication_year%2Cdoi%2Ccited_by_count%2Cabstract_inverted_index%2Creferenced_works%2Cauthorships%2Ctype&filter=title.search%3Atakagi+function",
+    "old_1": "https://api.openalex.org/works?per_page=100&page=1&select=id%2Ctitle%2Cpublication_year%2Cdoi%2Ccited_by_count%2Cabstract_inverted_index%2Creferenced_works%2Cauthorships%2Ctype&filter=cites%3AW2109509083%7CW4302049594%7CW2119842257%7CW2060732645%7CW2089160162%7CW2078561904",
+    "old_2": "https://api.openalex.org/works?per_page=100&page=2&select=id%2Ctitle%2Cpublication_year%2Cdoi%2Ccited_by_count%2Cabstract_inverted_index%2Creferenced_works%2Cauthorships%2Ctype&filter=cites%3AW2109509083%7CW4302049594%7CW2119842257%7CW2060732645%7CW2089160162%7CW2078561904",
+    "theory_1": "https://api.openalex.org/works?per_page=100&page=1&select=id%2Ctitle%2Cpublication_year%2Cdoi%2Ccited_by_count%2Cabstract_inverted_index%2Creferenced_works%2Cauthorships%2Ctype&filter=title_and_abstract.search%3A%22Takagi+function%22",
+    "theory_2": "https://api.openalex.org/works?per_page=100&page=2&select=id%2Ctitle%2Cpublication_year%2Cdoi%2Ccited_by_count%2Cabstract_inverted_index%2Creferenced_works%2Cauthorships%2Ctype&filter=title_and_abstract.search%3A%22Takagi+function%22",
+    "buc_1": "https://api.openalex.org/works?per_page=100&page=1&select=id%2Ctitle%2Cpublication_year%2Cdoi%2Ccited_by_count%2Cabstract_inverted_index%2Creferenced_works%2Cauthorships%2Ctype&filter=title.search%3Airregular+1-sets+on+the+graphs",
+    "versions_1": "https://api.openalex.org/works?per_page=100&page=1&select=id%2Ctitle%2Cpublication_year%2Cdoi%2Ccited_by_count%2Cabstract_inverted_index%2Creferenced_works%2Cauthorships%2Ctype&filter=doi%3A10.48550%2FarXiv.1009.0855%7C10.48550%2FarXiv.1011.3183%7C10.48550%2FarXiv.1112.4205%7C10.48550%2FarXiv.1102.1616%7C10.48550%2FarXiv.1306.0167%7C10.48550%2FarXiv.1107.0712%7C10.48550%2FarXiv.1110.1691%7C10.48550%2FarXiv.2609.34377%7C10.48550%2FarXiv.2610.08572%7C10.48550%2FarXiv.2508.21683",
+    "cit_1": "https://api.openalex.org/works?per_page=100&page=1&select=id%2Ctitle%2Cpublication_year%2Cdoi%2Ccited_by_count%2Cabstract_inverted_index%2Creferenced_works%2Cauthorships%2Ctype&filter=cites%3AW2109509083%7CW1591085177%7CW2119842257%7CW2060732645%7CW2089160162%7CW2078561904%7CW2050162182%7CW2060594575%7CW2049724044%7CW3003972905%7CW1967966752%7CW2059464913%7CW2353904606%7CW2095584058%7CW7214758562%7CW2094269796%7CW1564887454%7CW1983076573%7CW4415105206%7CW4390030559",
+    "zen": "https://zenodo.org/api/records/24808514",
+    "dc": "https://api.datacite.org/dois/10.5281/zenodo.24808514",
+    "heoa": "https://api.openalex.org/works/W7242637950",
+    "dct": "https://api.datacite.org/dois?query=%28titles.title%3ATakagi+OR+titles.title%3ADelange+OR+titles.title%3Ablancmange%29+AND+publicationYear%3A2026&page%5Bsize%5D=100&sort=-created",
+    "cit_3": "https://api.openalex.org/works?per_page=100&page=3&select=id%2Ctitle%2Cpublication_year%2Cdoi%2Ccited_by_count%2Cabstract_inverted_index%2Creferenced_works%2Cauthorships%2Ctype&filter=cites%3AW2109509083%7CW1591085177%7CW2119842257%7CW2060732645%7CW2089160162%7CW2078561904%7CW2050162182%7CW2060594575%7CW2049724044%7CW3003972905%7CW1967966752%7CW2059464913%7CW2353904606%7CW2095584058%7CW7214758562%7CW2094269796%7CW1564887454%7CW1983076573%7CW4415105206%7CW4390030559",
+    "cr_1": "https://api.crossref.org/works?query.title=Takagi+function+level+sets&rows=100&select=DOI%2Ctitle%2Cpublished%2Cauthor",
+    "altb_1": "https://api.openalex.org/works?filter=title_and_abstract.search%3A%22blancmange+curve%22&per_page=100&select=id%2Ctitle%2Cpublication_year%2Cdoi%2Ccited_by_count%2Cabstract_inverted_index%2Creferenced_works%2Cauthorships%2Ctype",
+    "smallcit_2": "https://api.openalex.org/works?per_page=100&page=2&select=id%2Ctitle%2Cpublication_year%2Cdoi%2Cabstract_inverted_index%2Creferenced_works&filter=cites%3AW2109509083%7CW1591085177%7CW2119842257%7CW2060732645%7CW2089160162%7CW2078561904%7CW2050162182%7CW2060594575%7CW2049724044%7CW3003972905%7CW1967966752%7CW2059464913%7CW2353904606%7CW2095584058%7CW7214758562%7CW2094269796%7CW1564887454%7CW1983076573%7CW4415105206%7CW4390030559",
+    "dct2": "https://api.datacite.org/dois?query=%28titles.title%3ATakagi+OR+titles.title%3ADelange+OR+titles.title%3Ablancmange%29+AND+publicationYear%3A2026&page%5Bsize%5D=100&page%5Bnumber%5D=2&sort=-created",
+    "dca": "https://api.datacite.org/dois?query=%28descriptions.description%3A%22Takagi+function%22+OR+descriptions.description%3A%22Delange+function%22+OR+descriptions.description%3A%22blancmange+function%22%29+AND+publicationYear%3A%5B2024+TO+2026%5D&page%5Bsize%5D=100&page%5Bnumber%5D=1&sort=-created",
+    "dch": "https://api.datacite.org/dois?query=creators.name%3A%22He%2C+Zixuan%22+AND+%28descriptions.description%3ATakagi+OR+descriptions.description%3AKnuth+OR+descriptions.description%3ADelange%29&page%5Bsize%5D=100&page%5Bnumber%5D=1&sort=-created",
+    "dcr": "https://api.datacite.org/dois?query=%28descriptions.description%3A%2222%2F315%22+AND+%28descriptions.description%3Acountably+OR+descriptions.description%3ATakagi%29%29+OR+titles.title%3A%22countably+infinite+fibres%22+OR+titles.title%3A%22countably+infinite+fibers%22&page%5Bsize%5D=100&page%5Bnumber%5D=1&sort=-created",
+    "dcn": "https://api.datacite.org/dois?query=%28descriptions.description%3A%28Takagi+AND+%28fibres+OR+fibers+OR+countably+OR+cardinalities+OR+Knuth+OR+Allaart%29%29+OR+descriptions.description%3A%28Delange+AND+%28fibres+OR+fibers+OR+countably+OR+cardinalities+OR+Knuth+OR+Allaart%29%29%29+AND+publicationYear%3A%5B2010+TO+2026%5D&page%5Bsize%5D=100&sort=-created",
+    "dcx": "https://api.datacite.org/dois?query=%28relatedIdentifiers.relatedIdentifier%3A%2210.5281%2Fzenodo.24808515%22+OR+relatedIdentifiers.relatedIdentifier%3A%2210.5281%2Fzenodo.24808514%22+OR+descriptions.description%3A%2224808515%22+OR+descriptions.description%3A%2224808514%22+OR+descriptions.description%3A%222610.21265%22+OR+descriptions.description%3A%221102.1616%22+OR+descriptions.description%3A%221110.1691%22%29&page%5Bsize%5D=100&sort=-created",
+    "newcite_1": "https://api.openalex.org/works?per_page=100&page=1&select=id%2Ctitle%2Cpublication_year%2Cdoi%2Ccited_by_count%2Cabstract_inverted_index%2Creferenced_works%2Cauthorships%2Ctype&filter=cites%3AW7242637950%7CW7222555683%7CW7242389126",
+    "del_1": "https://api.openalex.org/works?per_page=100&page=1&select=id%2Ctitle%2Cpublication_year%2Cdoi%2Ccited_by_count%2Cabstract_inverted_index%2Creferenced_works%2Cauthorships%2Ctype&filter=title_and_abstract.search%3A%22Delange+function%22",
+    "coll_1": "https://api.openalex.org/works?per_page=100&page=1&select=id%2Ctitle%2Cpublication_year%2Cdoi%2Ccited_by_count%2Cabstract_inverted_index%2Creferenced_works%2Cauthorships%2Ctype&filter=title_and_abstract.search%3ATakagi+cardinalities",
+    "tent_1": "https://api.openalex.org/works?per_page=100&page=1&select=id%2Ctitle%2Cpublication_year%2Cdoi%2Ccited_by_count%2Cabstract_inverted_index%2Creferenced_works%2Cauthorships%2Ctype&filter=title_and_abstract.search%3A%22blancmange+function%22",
+    "hever": "https://zenodo.org/api/records/24808515/versions/latest",
+    "hework": "https://api.datacite.org/dois/10.5281/zenodo.24808515",
+    "z24794593": "https://zenodo.org/api/records/24794593",
+    "z24765767": "https://zenodo.org/api/records/24765767",
+    "z24862821": "https://zenodo.org/api/records/24862821",
+    "zst": "https://zenodo.org/api/records?q=%22Takagi+function%22&size=25",
+    "zsd": "https://zenodo.org/api/records?q=%22Delange+function%22&size=25",
+    "zsf": "https://zenodo.org/api/records?q=%22countably+infinite+fibres%22&size=25",
+    "hongbase": "https://api.openalex.org/works/W4404016347",
+    "hong_1": "https://api.openalex.org/works?per_page=100&page=1&select=id%2Ctitle%2Cpublication_year%2Cdoi%2Ccited_by_count%2Cabstract_inverted_index%2Creferenced_works%2Cauthorships%2Ctype&filter=author.id%3AA5078018725",
+    "hongc_1": "https://api.openalex.org/works?per_page=100&page=1&select=id%2Ctitle%2Cpublication_year%2Cdoi%2Ccited_by_count%2Cabstract_inverted_index%2Creferenced_works%2Cauthorships%2Ctype&filter=cites%3AW4404016347",
+    "hongdc": "https://api.datacite.org/dois?query=creators.name%3A%22Hong%2C+Nankun%22+OR+creators.name%3A%22Ru%2C+Junren%22+OR+creators.name%3A%22Hong%2C+Nan-Kun%22+OR+creators.name%3A%22Ru%2C+Jun-Ren%22&page%5Bsize%5D=100&sort=-created"
+  },
+  "OpenAlex题名摘要提示词正则": "level[- ]?set|fib(re|er)s?\\b|pre-?image|absciss|cardinalit|knuth|countab|ordinat(e|es)\\b|countabl|cantor.bendix|dyadic ration|non.dyadic|slices of|inverse image|multiplicity|multiplicities",
+  "原文": [
+    {
+      "文件": "S12 - He - Finite and countably infinite fibres of Delange functions.pdf",
+      "字节": 93759,
+      "页数": 8,
+      "sha256": "db87c5e2b1be193996153e86a3e3e162330fb65f071b4332b5ee99e80df25d46",
+      "DOI": "10.5281/zenodo.24808515",
+      "题名": "Finite and countably infinite fibres of Delange functions",
+      "版本": "1.0",
+      "Zenodo 标注日期": "2026-12-04",
+      "创建时间 UTC": "2026-12-04T02:14:23.610058+00:00",
+      "源文件": "https://zenodo.org/api/records/24808515/files/Finite%20and%20countably%20infinite%20fibres%20of%20Delange%20functions.pdf/content",
+      "源校验值已比对": "md5:7e11b369b75dc182230636704bca7282"
+    },
+    {
+      "文件": "S13 - Zhu - Delange functions - arXiv 2610.21265v3.pdf",
+      "字节": 4955585,
+      "页数": 125,
+      "sha256": "308ae18dc4caddd2987c863a0095ac2a0426d06a96f9110371b8b9877ab64dba",
+      "版本": "arXiv:2610.21265v3",
+      "题名": "Infinite Derivatives and Local Extrema of the Delange Function of Every Base",
+      "版本日期": "2026-11-17",
+      "源文件": "https://arxiv.org/pdf/2610.21265v3"
+    },
+    {
+      "文件": "S14 - He - Horizontal fibres attaining the Assouad slice bound.pdf",
+      "字节": 69097,
+      "页数": 6,
+      "sha256": "a11123479cea3a9412baa43e0dce2d6cabe6ad4c6107dc165f164e28ce0f0677",
+      "DOI": "10.5281/zenodo.24794593",
+      "题名": "Horizontal fibres attaining the Assouad slice bound for Takagi–Landsberg graphs",
+      "版本": "1.0",
+      "Zenodo 标注日期": "2026-12-03",
+      "创建时间 UTC": "2026-12-03T19:29:15.733912+00:00",
+      "源文件": "https://zenodo.org/api/records/24794593/files/Horizontal%20fibres%20attaining%20the%20Assouad%20slice%20bound%20for%20Takagi%E2%80%93Landsberg%20graphs.pdf/content",
+      "源校验值已比对": "md5:3c8c4cabe45eae18d7276c7865dc8612"
+    },
+    {
+      "文件": "S15 - He - A sharp Assouad bound for every ternary Delange fibre.pdf",
+      "字节": 71775,
+      "页数": 6,
+      "sha256": "db0af9b93c6f63bc6eaebd7868c1a46cd99e12ff6bec1eab558865b886b13996",
+      "DOI": "10.5281/zenodo.24765767",
+      "题名": "A sharp Assouad bound for every ternary Delange fibre",
+      "版本": "1.0",
+      "Zenodo 标注日期": "2026-12-03",
+      "创建时间 UTC": "2026-12-03T01:09:57.380194+00:00",
+      "源文件": "https://zenodo.org/api/records/24765767/files/A%20sharp%20Assouad%20bound%20for%20every%20ternary%20Delange%20fibre.pdf/content",
+      "源校验值已比对": "md5:569dceb432b5fc4a1fad377867a86713"
+    },
+    {
+      "文件": "S16 - Kraiem - Maximal Level-Set Dimension of the Delange Function.pdf",
+      "字节": 63134,
+      "页数": 1,
+      "sha256": "6beeead89d28986d3b97682a2ff91f421b0a00703332231696ba44b5b8f92367",
+      "DOI": "10.5281/zenodo.24862821",
+      "题名": "Maximal Level-Set Dimension of the Delange Function in Prime Bases p ≥ 5",
+      "版本": "V1.0",
+      "Zenodo 标注日期": "2026-12-05",
+      "创建时间 UTC": "2026-12-05T13:57:17.712002+00:00",
+      "源文件": "https://zenodo.org/api/records/24862821/files/Delange_Prime_Bases_AMS.pdf/content",
+      "源校验值已比对": "md5:1adde744eb192e5e1b40cd2f1be28668"
+    }
+  ]
+}
