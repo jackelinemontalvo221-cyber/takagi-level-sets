@@ -1,0 +1,6 @@
+kernel m=26, z=25319/12500, floor(10^12 K)=999985387242, q_c > 101829/100000
+kernel m=27, z=202649/100000, floor(10^12 K)=999983579663, q_c > 101898/100000
+verified dictionary 134451 vectors, 304702 pieces
+flat: z=2103/1000, H=33, 101082 finite columns, interface <= 999886540883289088/1000000000000000000, positive root
+active: z=2149/1000, lambda >= 20000001/10000000, 134016 live vertices, 267707 edges, 133775 positive entries, maximum completion length 272
+1.0724 < log2(2103/1000) <= q_c < log2(2149/1000) < 1.1037

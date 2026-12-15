@@ -12,7 +12,16 @@
 | 第二版复核 | [无穷路径、Assouad 维数及两种秩与最后导集点数的联合分类](英文稿无穷路径与水平集秩复核.md) |
 | 局部类计数与有理高度 | [英文研究稿](output/pdf/Takagi-local-classes/Takagi-local-classes.pdf) · [源码](output/pdf/Takagi-local-classes/main.tex) |
 | 正维数的计数、选择与阈值复杂度 | [英文研究稿](output/pdf/Takagi-positive-dimensions/Takagi-positive-dimensions.pdf) · [源码](output/pdf/Takagi-positive-dimensions/main.tex) |
-| 三种维数谱 | [中文完整推导与反例](高木函数局部与整体维数谱-中文证明.md) · [精确计数与验证程序](计算/局部维数谱/) |
+| 维数谱、占用测度、右端展开 | [34 页英文研究稿](output/pdf/Takagi-dimension-spectra/Takagi-dimension-spectra.pdf) · [源码](output/pdf/Takagi-dimension-spectra/main.tex) |
+| 基础谱公式和计算证明 | [中文基础推导](高木函数局部与整体维数谱-中文证明.md) · [精确计数](计算/局部维数谱/) · [局部谱临界参数](计算/局部维数谱/临界参数证明.md) |
+| 三进制 Delange 函数 | [闭球覆盖常数](三进制水平集的Assouad维数.md) · [手算证明](三进制末态的手算证书.md) · [有限验算](计算/verify_ternary.py) · [运行结果](计算/ternary-verification.txt) |
+
+**维数谱稿的阅读顺序**　用 $H$ 统计非负横坐标下自身局部类的维数，用 $F$ 统计含合格局部类的高度，用 $f$ 统计整条水平集达到阈值的高度。这里统计的是参数集合的 Hausdorff 维数。中文基础稿覆盖构造、谱公式和反例。英文稿第 6–13 节及 [progress.md](progress.md) 顶部给出后续证明。
+
+- 第 1–5 节给出 $0<t<1/2$ 时的严格不等式 $0<F(t)<H(t)<f(t)<1-t$。第 6–8 节证明实解析性、负曲率和不同的初始斜率。
+- 第 9–10 节给出可计算的误差界、四分之一处的整数证书及 $1.0724<-F'(0+)<1.1037$。
+- 第 11 节把抽样从高度移到横坐标。几乎每个 $x$ 所在的整条水平集有连续统多个不可数局部类，上盒维数为零，Assouad 维数为 $1/2$。表中还给出了同时指定上下维数的五种谱。
+- 第 12 节构造代表点集合 Hausdorff 维数为零、填充维数为 $1/24$ 的纤维。第 13 节从六个重合码出发，给出两个谱间隙在右端的三项展开。
 
 局部类计数稿的完全序列定理依赖非 Borel 英文稿第二版的树构造。其第 6 节的有理数构造、正维数稿和三种维数谱的证明可以独立阅读。英文稿各自含单文件 LaTeX 源码，可在其目录中用 pdfLaTeX 编译两次。以上均为待外部复核的研究稿。
 

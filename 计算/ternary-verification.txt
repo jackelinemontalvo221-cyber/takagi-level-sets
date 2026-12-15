@@ -1,0 +1,11 @@
+depth=0 active=15
+depth=1 tested=45 active=14
+depth=2 tested=42 active=14
+depth=3 tested=42 active=23
+depth=4 tested=69 active=37
+depth=5 tested=111 active=57
+depth=6 tested=171 active=71
+depth=7 tested=213 active=23
+depth=8 tested=69 active=0
+OK: active counts [15, 14, 14, 23, 37, 57, 71, 23, 0], 762 exact comparisons
+PASS: 10 singleton and 13 auxiliary rows, 69 forward identities and bounds.

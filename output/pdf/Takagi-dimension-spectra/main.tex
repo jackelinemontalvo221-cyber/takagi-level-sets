@@ -1,0 +1,2580 @@
+% Stand-alone source. Run pdfLaTeX twice. Author and affiliation left open.
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[english]{babel}
+\usepackage{amsmath,amsthm}
+\usepackage{newtxtext,newtxmath}
+\usepackage[final]{microtype}
+\usepackage[margin=29mm,top=28mm,bottom=28mm,headheight=15pt,headsep=15pt]{geometry}
+\usepackage{booktabs,array,enumitem,mathtools}
+\usepackage{xcolor,fancyhdr,needspace}
+\definecolor{link}{HTML}{0A5D72}
+\usepackage[colorlinks,linkcolor=link,citecolor=link,urlcolor=link,
+ pdftitle={Three dimension spectra of the Takagi function},
+ pdfsubject={Research draft in real analysis and fractal geometry},
+ pdfdisplaydoctitle=true,bookmarksnumbered=true]{hyperref}
+\usepackage{bookmark}
+\setlength{\parindent}{1.32em}
+\setlist{leftmargin=*,itemsep=2pt,topsep=4pt}
+\setlength{\emergencystretch}{1.25em}
+\linespread{1.035}
+\raggedbottom
+\clubpenalty=10000
+\widowpenalty=10000
+\displaywidowpenalty=10000
+\allowdisplaybreaks[1]
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\footnotesize\scshape Three dimension spectra of the Takagi function}
+\fancyhead[R]{\small\thepage}
+\renewcommand{\headrulewidth}{.3pt}
+\fancypagestyle{first}{\fancyhf{}\renewcommand{\headrulewidth}{0pt}\fancyfoot[C]{\small\thepage}}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{prop}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{cor}[theorem]{Corollary}
+\numberwithin{equation}{section}
+\DeclareMathOperator{\dist}{dist}
+\newcommand{\N}{\mathbb N}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\C}{\mathcal C}
+\newcommand{\cfr}{\mathfrak c}
+\newcommand{\dims}{\dim_{\mathrm H}}
+\newcommand{\PP}[1]{\boldsymbol{\Pi}^0_{#1}}
+\newcommand{\SSS}[1]{\boldsymbol{\Sigma}^0_{#1}}
+\newcommand{\w}[1]{\ensuremath{\mathtt{#1}}}
+\newcommand{\seg}[2]{#1\mathbin{\upharpoonright}#2}
+\newcommand{\K}{\mathcal K}
+
+
+\newcommand{\Om}{\Omega_L}
+\newcommand{\loc}{\mathrm{loc}}
+\newcommand{\prob}{\mathbb P}
+\newcommand{\bn}{\binom}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\HH}{\mathcal H}
+\newcommand{\bb}{\mathcal B}
+\begin{document}
+\thispagestyle{first}
+\begin{center}
+{\small\scshape Research draft\quad$\cdot$\quad 15 December 2026\par}
+\vspace{11pt}
+{\LARGE\bfseries Three dimension spectra of the Takagi function\par}
+\vspace{6pt}
+{\large Balanced words, coincident heights and effective bounds\par}
+\end{center}
+\begin{abstract}
+\noindent
+We compute the Hausdorff spectrum of canonical representatives of local
+level sets in closed form. For the two spectra on the height axis, one
+defined by a local class and the other by the entire level set, we give
+convergent finite counting formulas with certified errors. On the open
+range of thresholds the two height spectra lie strictly on opposite
+sides of the representative spectrum. Both height spectra are real
+analytic, with strictly negative second derivative in the interior
+and different initial slopes. We determine three terms of
+both gaps at the right endpoint. We also obtain joint spectra for
+lower and upper dimensions and for the occupation measure.
+For almost every abscissa the entire fibre has upper box dimension
+zero and Assouad dimension $1/2$. One coincidence between two
+twelve-bit words suffices for both strict inequalities. In particular,
+in every height interval a set of full dimension has continuum many
+classes at every dimension in a nondegenerate interval. We also give
+an integer certificate separating the two height spectra at threshold
+$1/4$, and an example distinguishing the Hausdorff and packing
+dimensions of the set of representatives in a single fibre.
+\end{abstract}
+
+\section{Three different questions}
+Let $\phi(x)=\dist(x,\Z)$ and
+\[
+ T(x)=\sum_{j=0}^\infty 2^{-j}\phi(2^j x),\qquad
+ L(y)=\{x\in[0,1]:T(x)=y\},\qquad Y=[0,2/3].
+\]
+The series is uniformly convergent. Pairing consecutive terms and
+using $\phi(x)+\phi(2x)/2\le1/2$ gives $T\le2/3$, with equality at
+$1/3$. Thus $Y$ is the range. All unqualified dimensions below are
+Hausdorff dimensions. Write $\cfr=2^{\aleph_0}$.
+
+Two points are in the same local level set when their binary walks
+have the same absolute value at every step \cite{LM,A}. We write
+$L_x^{\loc}$ for this class and $\Om$ for the set of representatives
+whose walks stay nonnegative. Section~\ref{sec:words} specifies the
+conventions. For $0\le t\le1/2$ set
+\begin{align*}
+ H(t)&=\dims\{x\in\Om:\dims L_x^{\loc}\ge t\},\\
+ F(t)&=\dims\{y\in Y:L(y)\text{ contains an uncountable local class
+                              of dimension at least }t\},\\
+ f(t)&=\dims\{y\in Y:\dims L(y)\ge t\}.
+\end{align*}
+The distinction between the first two lines is the projection to the
+height axis. The last line also allows different classes to contribute
+to the dimension together. Only the second definition has an extra
+requirement at zero.
+
+The functions $f$ and $H$ are respectively (1.4) and (1.7) of
+Lagarias and Maddock \cite{G}, where the latter is called $f_\tau^*$.
+They established full dimension for heights of positive-dimensional
+fibres. Problem 6.5 in Allaart and Kawamura \cite{AK} asks about
+heights with infinitely or uncountably many local classes. Residuality
+for the latter was proved in Allaart's correction \cite[Theorem 8]{A}.
+Problem 6.6 asks for $f$. Earlier results used here for comparison
+include the maximal dimension $1/2$ due to de Amo et al.\ \cite{dA},
+the fixed-length construction in \cite[Sections 6--7]{G},
+the dimension of an individual local class and a lower bound for
+its abscissa spectrum due to Liu and Li \cite{LL}, and the
+Catalan lower bounds in \cite[Theorem 7.47(b)]{Zhu}.
+This paper does not require any descriptive-set-theoretic coding.
+Section~\ref{sec:absc} gives the simultaneous spectra for lower
+and upper dimensions, including pointwise dimensions of the
+occupation measure. Section~\ref{sec:end} derives three terms
+of the two endpoint expansions from a finite classification
+of coincidences.
+
+\begin{theorem}\label{thm:full}
+In every nonempty relatively open subinterval of $Y$ the following
+heights have Hausdorff dimension one. There is a nondegenerate interval
+$J_y\subset(0,1/2)$ such that every $s\in J_y$ is the dimension of
+$\cfr$ different local classes in $L(y)$.
+\end{theorem}
+
+A binary word of length $2n$ is balanced if it has $n$ zeros and $n$
+ones. Its height code is the integer $4^nT(0.w)$ written in base four
+with $n$ digits. For a base-four word $v$ let $M_n(v)$ be the number
+of balanced words with code $v$. For each nonnegative such word
+count its returns to zero, excluding time zero, and let $B_n(v)$ be
+the largest $2^r$ over the resulting counts $r$. Empty groups have
+both weights zero. These are ordinary finite enumerations.
+
+\begin{theorem}\label{thm:spectra}
+With $0\log 0=0$ one has
+\[
+ H(t)=(2-2t)\log_4(2-2t)-(1-2t)\log_4(1-2t).
+\]
+For $(S,X)=(F,B)$ or $(f,M)$,
+\begin{equation}\label{eq:main}
+ S(t)=\lim_{n\to\infty}\frac{\log_4 N_{X,n}(t)}n
+     =\sup_{n\ge1}\frac{\log_4 N_{X,n}(t)}n,\quad
+ N_{X,n}(t)=\#\{v:X_n(v)\ge4^{nt}\}.
+\end{equation}
+The three functions are continuous, strictly concave and strictly
+decreasing from $1$ to $0$. In the interior each is real analytic
+with strictly negative second derivative. At every $0<t<1/2$,
+\begin{equation}\label{eq:strict}
+                         0<F(t)<H(t)<f(t)<1-t .
+\end{equation}
+For the two height spectra, Theorem~\ref{thm:effective} gives finite
+approximations of error $O_t((\log m)/m)$ using lengths at most $m$.
+In particular, a separate finite calculation gives
+\begin{equation}\label{eq:quarter}
+ 0.6845<F(1/4)<0.6849,\qquad
+ 0.6937<f(1/4)<0.6966 .
+\end{equation}
+\end{theorem}
+
+\begin{theorem}\label{thm:exact}
+The values of the spectra persist under the following restrictions.
+\begin{enumerate}[label=\textup{(\alph*)}]
+\item For $H$, require an uncountable class of dimension exactly $t$.
+\item For $F$, require $\cfr$ uncountable classes of dimension exactly
+$t$ and no class of larger dimension.
+\item For $f$, require $\dims L(y)=t$ and $\cfr$ uncountable classes.
+For $0<t<1/2$ one can additionally require every class to have
+dimension less than a common $s=s(t)<t$.
+\end{enumerate}
+The height statements hold in each nonempty relatively open interval
+of $Y$. The first holds in each nonempty relatively open subset of
+$\Om$. All the restricted sets are nonempty, including at the endpoints.
+\end{theorem}
+
+\section{Binary walks and height words}\label{sec:words}
+Use the terminating binary expansion at dyadic points in $[0,1)$.
+The endpoint $1$ may be grouped with $0$. For $x=0.b_1b_2\cdots$
+write
+\[
+ D_j=\sum_{i=1}^j(1-2b_i),\quad D_0=0,\qquad
+ R(j)=\#\{1\le i\le j:D_i=0\}.
+\]
+Thus $\Om$ is defined by $D_j\ge0$ for all $j$. For a finite word $w$
+of length $j$ put $x_w=0.w$ and $h(w)=2^jT(x_w)$. The slopes of the
+first $j$ terms on the binary cell give, for $0\le u\le1$,
+\begin{align}
+ T(x_w+2^{-j}u)&=T(x_w)+2^{-j}(T(u)+D_j(w)u),\label{eq:cell}\\
+ (h,d)&\xrightarrow{\ b\ }(2h+(d+1)b,\ d+1-2b).\label{eq:h}
+\end{align}
+The second identity follows at $u=b/2$. At balance, $h$ is an integer
+between $0$ and $(2/3)(4^n-1)$ for $j=2n$, by taking $u=1/3$.
+The code $\pi(w)$ is the $n$-digit expansion of $h$ in base four.
+Balanced codes concatenate. If $x$ starts with $w$ and $T(x)=y$,
+then $h(w)=\lfloor4^ny\rfloor$ because $0\le T(u)<1$.
+Infinite concatenation follows by continuity at the nested cells.
+
+A nonnegative walk splits at its returns into positive excursions,
+followed by an unfinished part if returns stop. Reflection
+$T(1-u)=T(u)$ and \eqref{eq:cell} allow the bits of each excursion
+to be complemented independently. Indeed the complementary balanced
+cell has the same endpoint height, and both have slope zero at the
+cut. The final unfinished part can also be reflected. Folding a walk
+to its absolute value gives the unique nonnegative representative
+when returns are infinite. Such a point never has binary ambiguity.
+If $\mathcal W_n(v)$ denotes the nonnegative balanced words with code
+$v$, then
+\begin{equation}\label{eq:weights}
+  M_n(v)=\sum_{w\in\mathcal W_n(v)}2^{R_w(2n)},\qquad
+  B_n(v)=\max_{w\in\mathcal W_n(v)}2^{R_w(2n)} .
+\end{equation}
+The empty word has weight one in both conventions.
+
+\begin{lemma}\label{lem:basic}
+The dimension of an individual class is $\liminf_{j\to\infty} R(j)/j$.
+In any fibre the points with finitely many returns form a countable
+set. At a prescribed length, positive excursions have distinct
+height codes.
+\end{lemma}
+\begin{proof}
+Finite returns give a finite class. Otherwise its number of length $j$
+prefixes is between $2^{R(j)}$ and $2^{R(j)+1}$. A subsequence gives
+the upper bound. Independent fair signs give each prefix mass at
+most $2^{-R(j)}$. Intervals of length $2^{-j}$ meet at most three
+closed grid cells, giving the matching lower bound by the mass
+distribution principle.
+
+For the two uniqueness arguments let $A=T(u)+du$ be the normalized
+remaining height at positive slope $d$. After bit $b$,
+\[
+ d'=d+1-2b,\qquad A'=2A-(d+1)b .
+\]
+Whenever $d\ge1$, $d'\ge0$, the positive part $(A-d)_+$ is at most
+$(A'-d')_+/2$. It follows that $0\le A\le d$ along a permanently
+positive tail, since the excess after $k$ steps is bounded by $2/3$.
+The same bound holds within a positive excursion evaluated with zero
+tail, by backwards induction from its end.
+
+Two positive paths of the same height in either situation have the same first bit zero.
+At their first discrepancy, choosing zero forces $A\le(d+1)/2$ and
+choosing one forces $A\ge(d+1)/2$. The second choice then leaves
+$A'=0$. For permanently positive tails this forces a dyadic point.
+For distinct excursions of the same length this step precedes the
+common final bit, so $d'>0$ and zero remaining height precludes the
+last return. This proves injectivity for the excursions. For the
+countability assertion fix the finite prefix through the last return,
+possibly empty, and the sign of the final segment. There is at most
+one non-dyadic continuation. The choices and the dyadic points are
+countable. See also \cite[proof of Theorem 7]{A}.
+\end{proof}
+
+We use the following elementary product estimate. At step $i$ allow
+$c_i$ distinct words of a fixed length $l_i$ in base $b$, independently
+of earlier choices. Set $p_j=\sum_{i\le j}l_i$. If
+$l_{j+1}/p_j\to0$, the dimension of the resulting set equals
+\begin{equation}\label{eq:product}
+                  \liminf_j\frac{\sum_{i\le j}\log_b c_i}{p_j}.
+\end{equation}
+At block ends the number of cylinders is the product of the $c_i$.
+For the independent uniform measure, an interval of length between
+$b^{-p_{j+1}}$ and $b^{-p_j}$ meets at most three cells at level
+$p_j$, giving mass at most $3/\prod_{i\le j}c_i$.
+This proves the formula and shows that every set of dimension strictly
+less than its value has outer measure zero for this product measure.
+
+\section{One coincident pair and the horizontal spectrum}
+Let $C_i=\bn{2i}i/(i+1)$. The set $V_k$ of positive excursion codes
+of length $k$ has $C_{k-1}$ members. Indeed deleting the outer zero
+and one gives a nonnegative balanced word of length $2k-2$. Reflection
+up to the first visit to $-1$ subtracts $\bn{2i}{i+1}$ from
+$\bn{2i}i$ at semilength $i$. Lemma~\ref{lem:basic} preserves the count.
+
+The following two words, checked by \eqref{eq:h}, have identical code.
+\begin{center}
+\begin{tabular}{clcl}
+\toprule
+ & Binary word & Return times & Base-four code\\
+\midrule
+$A$ & \w{001101001011} & $4,6,12$ & \w{202200}\\
+$A'$ & \w{010000011111} & $2,12$ & \w{202200}\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\begin{proof}[Proof of Theorem~\ref{thm:full}]
+Choose $m\ge1$. Repeat freely a code from $V_m$ followed by the fixed
+six-digit marker in the table. The height set has dimension
+$\log_4(C_{m-1})/(m+6)$ by \eqref{eq:product}, tending to one by
+Stirling's formula. For any fixed height the free excursions are
+determined. Choosing $A$ at frequency $p$ and $A'$ otherwise gives
+local dimension $(3+p)/(2m+12)$ by Lemma~\ref{lem:basic}.
+Such sequences exist for every $p\in[0,1]$ by taking increments of
+$\lfloor jp\rfloor$. Modifications on the square positions give
+continuum many choices with the same frequency and distinct absolute
+walks. Finally any height interval contains a whole balanced copy
+of $Y$. Take a point mapping into the interval, retain a sufficiently
+long prefix by continuity and complete it to balance. Prefixing the
+construction preserves distinct classes and dimensions in that copy.
+\end{proof}
+
+\begin{prop}\label{prop:H}
+The horizontal spectrum is the function $H$ in Theorem~\ref{thm:spectra},
+including its exact and localized versions.
+\end{prop}
+\begin{proof}
+The number of nonnegative balanced words with exactly $r$ excursions is
+\[
+                 b_{n,r}=\frac r{2n-r}\bn{2n-r}{n},
+                       \qquad 1\le r\le n .
+\]
+Omit the final down-step of each excursion. This yields a strictly
+positive path of length $2n-r$ ending at $r$. Its successive segments
+start at the last visits to $0,1,\ldots,r-1$, so the deletion is
+invertible. Delete the initial up-step and shift down. Reflection at
+the first negative value counts the resulting nonnegative paths by
+$\bn{2n-r-1}{n-1}-\bn{2n-r-1}n$, as asserted.
+Stirling's formula gives uniformly
+\[
+ \log_4 b_{n,r}= nH(r/(2n))+O(\log(n+1)).
+\]
+Here $H'(t)=-\log_2((2-2t)/(1-2t))$ in the interior, so $H$ decreases
+strictly and is strictly concave. For $t>0$, cover at arbitrarily late
+returns with $r\ge2n(t-\eps)$. The sum of diameter powers of any order
+greater than $H(t-\eps)$ converges over these levels.
+Let $\eps\downarrow0$. At $t=0$ use the ambient bound.
+
+For equality, at step $i$ allow all such words of semilength $i$
+with $r_i=\max(1,\lceil2it\rceil)$. The boundary ratios tend to $t$,
+and the next word is negligible relative to total length, so the
+ratios tend to $t$ at all times. Formula~\eqref{eq:product} gives
+dimension $H(t)$. Each path returns infinitely often. In a prescribed
+relative open set start with a sufficiently long nonnegative prefix
+of a point there and complete it to balance by down-steps.
+\end{proof}
+
+\section{The height spectra as limits}
+\subsection{Control near the maximal dimension}
+Splitting at the first return gives, with an empty maximum taken as zero,
+\begin{equation}\label{eq:rec}
+ M_n(v)=\sum_{v=pw,\ p\in V_k}2M_{n-k}(w),\qquad
+ B_n(v)=\max_{v=pw,\ p\in V_k}2B_{n-k}(w),
+\end{equation}
+where $1\le k\le n$. The two signs and uniqueness of a positive
+excursion of given code explain the factor two.
+
+\begin{lemma}\label{lem:max}
+If $b(v)$ is the number of digits of $v$ other than \w{2}, then
+\[
+                       M_n(v)\le2^n(9/10)^{b(v)} .
+\]
+\end{lemma}
+\begin{proof}
+A positive excursion evaluated with tail zero has height at most
+$1/2$. After its first zero the slope is one and the remaining
+height is at most one by the backwards estimate in
+Lemma~\ref{lem:basic}. Consequently a code starting in \w{2} has
+only zeros afterwards. For the short lengths, \eqref{eq:h} gives
+\[
+ V_1=\{\w{2}\},\quad V_2=\{\w{20}\},\quad
+ V_3=\{\w{120},\w{200}\},\quad
+ V_4=\{\w{1000},\w{1120},\w{1200},\w{1320},\w{2000}\}.
+\]
+Put $\theta=9/10$, $\lambda=2\theta$, $C=2/(\lambda^4(\lambda-1))$.
+Divide the left side of the bound by its right side to define $Q(v)$.
+We prove $Q\le1$, and $Q\le C$ when the first digit is zero.
+The empty word has quotient one. If the first digit is not \w{2},
+the inductive bound in \eqref{eq:rec} gives
+$Q(v)\le2\sum_{k\ge3}\lambda^{-k}<1$. For an initial zero the sum
+starts at five, giving $C$.
+
+If the first digit is \w{2} followed immediately by $a$ zeros, ending
+at a nonzero digit or the end of the word, the possible initial codes
+are $\w{2}\w{0}^j$, $0\le j\le a$. For $j<a$ the remaining word starts
+with zero. Therefore
+\[
+ Q(v)\le C\sum_{j=0}^{a-1}\lambda^{-j}+\lambda^{-a}\le1
+\]
+since $C\le1-\lambda^{-1}$. This closes the induction.
+\end{proof}
+
+\subsection{Concavity and upper covers}
+Write $S_X(t)$ for the supremum in \eqref{eq:main} before identifying
+it with a dimension. Concatenation gives
+\begin{equation}\label{eq:super}
+  X_{n+m}(vw)\ge X_n(v)X_m(w),\qquad
+  N_{X,n+m}(t)\ge N_{X,n}(t)N_{X,m}(t).
+\end{equation}
+There is always a qualifying word $\w{2}^n$. Repeating a good fixed
+length and filling the remainder with twos proves convergence to the
+supremum. Moreover $S_X(0)=1$ by the counts $|V_n|=C_{n-1}$ and
+$S_X(1/2)=0$ by Lemma~\ref{lem:max}. Since
+\[
+ \sum_v B_n(v)\le\sum_v M_n(v)=\bn{2n}n\le4^n,
+\]
+we have $S_X(t)\le1-t$. To prove concavity mix blocks good for two
+thresholds $t_1<t_2$. For arbitrary fixed lengths $n_1,n_2$, take
+repetitions of the two types in a prescribed order so the fraction
+of length in type two tends to the desired coefficient from above.
+The product in \eqref{eq:super} ensures the mixed threshold, and the
+number of distinct codes is the product of the counts. Taking both
+lengths near the respective suprema gives concavity for all real
+coefficients. The chord from zero and the upper bound $1-t$ imply
+strict decrease. Continuity follows in the interior, and at zero
+by the lower chord joining the endpoints.
+
+For $t=1/2-\delta$, qualifying words have at most
+$\eta n$ exceptional digits, $\eta=\delta\log 4/\log(1/\theta)$.
+When $\eta<1/2$ there are at most
+$(n+1)2^{n(h_2(\eta)+\eta\log_2 3)}$ such words, where
+$h_2(p)=-p\log_2p-(1-p)\log_2(1-p)$. This proves left continuity at
+$1/2$. In particular both candidates are continuous on the closed
+interval.
+
+Fix $y$ and let $v_n$ be its length-$n$ code prefix. At level $2n$ the
+returning points of $L(y)$ lie in at most $M_n(v_n)$ cells of length
+$4^{-n}$. Points with infinitely many returns lie in the upper limit
+of these covers. By Lemmas~\ref{lem:basic} and \ref{lem:max} this
+implies $\dims L(y)\le1/2$. If $\dims L(y)\ge t>0$, then for every
+$0<a<t$ one must have $M_n(v_n)\ge4^{an}$ infinitely often.
+Otherwise for each $s>a$ the cost of the covers from a sufficiently
+late level on is bounded by a tail of $\sum_n4^{(a-s)n}$, and the
+finite-return part is countable. For a class of dimension at least
+$t$ the same necessity holds with $B_n$, by its lower return ratio
+at the return times. Now cover the heights by the corresponding
+level-$n$ cells for infinitely many $n$. The number at each level
+is at most $4^{n S_X(a)}$. This gives dimension at most $S_X(a)$.
+Let $a\uparrow t$ and use continuity.
+
+\subsection{Lower bounds with the exact threshold}
+For every $i=1,2,\ldots$ choose freely a qualifying code of length
+$i$ at threshold $t$ and append the fixed marker \w{202200}.
+The sum of the free lengths through stage $j$ is $p_j=j(j+1)/2$.
+The uniform height measure has dimension bound $S_X(t)$ by
+\eqref{eq:product}, since
+\[
+ \frac{\sum_{i\le j}\log_4 N_{X,i}(t)}{p_j+6j}\longrightarrow S_X(t)
+\]
+by convergence of the normalized summands and weighted averaging.
+
+For $X=B$, choose a maximizing representative for each free word and
+at each marker choose either $A$ or $A'$. By the end of stage $j$
+there are at least $2tp_j$ returns. Intervening lengths are negligible
+relative to $p_j$. Thus each of the $\cfr$ resulting classes has
+dimension at least $t$ and is uncountable, including at $t=0$.
+For $X=M$, allow all signed words for each chosen free code and take
+one fixed representative on the markers. At this fixed height
+\eqref{eq:product} in base two gives dimension at least $t$, since
+the product of the multiplicities is at least $4^{tp_j}$. Independently,
+each free block has a nonnegative representative, and varying the
+markers now yields $\cfr$ uncountable classes. This proves
+\eqref{eq:main} and the endpoint values. It also proves positivity
+in the interior by the endpoint chord.
+
+To require equality, first precompose the horizontal construction
+with a balanced prefix placing its height copy in a desired interval.
+The measure and all lower bounds persist. For $t<1/2$, remove the
+union over rational $a$ with $t<a<1/2$ of heights exceeding or
+attaining the threshold $a$ for the spectrum in question.
+Strict decrease and \eqref{eq:product} give outer measure zero to
+this countable union. The remainder has the full dimension of the
+construction. This order of operations accounts even for additional
+preimages outside the chosen prefix. At $t=1/2$ the upper bound on
+every fibre suffices. The strict gap refinement in
+Theorem~\ref{thm:exact}(c) follows at the end of the next section.
+
+\section{How a coincidence separates the spectra}
+\subsection{Moments and supporting lines}
+For $X=B,M$ and $q\ge0$, put
+\[
+ Z_{X,n}(q)=\sum_{v:X_n(v)>0}X_n(v)^q,\quad Z_{X,0}(q)=1,\quad
+ P_X(q)=\lim_n n^{-1}\log_4 Z_{X,n}(q).
+\]
+The limit exists by \eqref{eq:super}. We claim
+\begin{align}
+ P_X(q)&=\max_{0\le s\le1/2}(S_X(s)+qs),\label{eq:dual}\\
+ S_X(t)&=\min_{q\ge1}\big(P_X(q)-qt\big)\quad (0<t<1/2).\label{eq:leg}
+\end{align}
+The lower bound in \eqref{eq:dual} follows by restricting to a
+threshold. For the upper bound let $A$ be the right side. At all
+$1\le v\le2^n$ the number of weights at least $v$ is at most
+$4^{nA}v^{-q}$. Integrating the counting function against
+$qv^{q-1}$ from $1$ to $2^n$, and including the initial unit
+contributions, yields
+\begin{equation}\label{eq:layer}
+                  Z_{X,n}(q)\le (1+qn\log 2)4^{nA}.
+\end{equation}
+For $q=0$ just count the positive terms. This proves \eqref{eq:dual}.
+For a supporting line of $S_X$ at an interior $t$, let $-q$ be its
+slope. The point $(0,1)$ and $S_X(t)\le1-t$ give $q\ge1$.
+Thus \eqref{eq:dual} at this $q$ gives \eqref{eq:leg}.
+
+\subsection{Strictness of the linear bound}
+Fix $0<t<1/2$. For a single height code the total weight of words
+with at most $\eps n$ returns is bounded by
+\[
+ \sum_{1\le r\le\eps n} 2^r\bn{n-1}{r-1}
+       \le(n+1)2^{n(h_2(\eps)+\eps)},\qquad 0<\eps<1/2 .
+\]
+Indeed specifying the successive lengths specifies the code on each
+excursion, hence the nonnegative excursion itself. Choose $\eps$ so
+that the exponent in base two is strictly smaller than $2t$.
+For large $n$ any group with $M_n(v)\ge4^{nt}$ must receive at least
+$4^{nt}/2$ from the words with more returns. Across all codes the
+available weight of these words is
+\[
+ \sum_{r>\eps n} 2^r b_{n,r}
+       \le 4^{n(H(\eps/2)+\eps/2)+O(\log(n+1))}.
+\]
+This uses Proposition~\ref{prop:H} and strict decrease of $H(s)+s$
+for $s>0$. Since $H(\eps/2)+\eps/2<1$, dividing by the required
+contribution gives $f(t)<1-t$.
+
+\subsection{First passage over a prescribed length}
+Write $z=2^q$, $q>1$, and
+\[
+ V(u)=\sum_{\ell\ge1}C_{\ell-1}u^\ell
+             =\frac{1-\sqrt{1-4u}}2,\qquad 0\le u\le1/4 .
+\]
+The formula follows from the first-return decomposition of nonnegative
+balanced words, giving $V=u+V^2$. Fix $m\ge1$ and define
+\begin{equation}\label{eq:kernel}
+ K_{X,m}(u)=z\sum_{k=0}^{m-1}Z_{X,k}(q)u^k
+                  \sum_{\ell\ge m-k} C_{\ell-1}u^\ell .
+\end{equation}
+For $n\ge m$ consider the first excursion ending at or after
+semilength $m$. If it starts at $k$ and has semilength $\ell$, the
+total length of the first two pieces is $k+\ell$.
+Writing $Z_n=Z_{X,n}(q)$ gives
+\begin{equation}\label{eq:renew}
+ Z_n\ \begin{cases}\le &\text{if } X=B,\\ \ge &\text{if } X=M\end{cases}
+ \quad z\!\!\sum_{\substack{k<m,\ \ell\ge m-k\\ k+\ell\le n}}
+                      Z_k C_{\ell-1} Z_{n-k-\ell}.
+\end{equation}
+For $B$ each word chooses one maximizing decomposition, bounded by the
+product of the maxima. Counting all decompositions can only increase
+the sum. For $M$ each signed word has exactly one cut. Contributions
+to any one code add before taking the $q$th power, and this gives at
+least the sum of their $q$th powers. At the middle piece use
+Lemma~\ref{lem:basic}. Thus different overlapping decompositions have
+opposite effects in the two inequalities.
+
+If $K_{B,m}(u)<1$, multiplying by $u^n$ and summing to a finite cutoff
+bounds partial sums by the sum of the first $m$ terms divided by
+$1-K_{B,m}(u)$. Hence $P_B(q)\le-\log_4 u$.
+If $K_{M,m}(u)>1$, convergence of $\sum Z_nu^n$ would contradict
+\eqref{eq:renew} after summation, since the initial sum is positive.
+For $u$ in the open interval continuity allows decreasing $u$ a
+little, so $P_M(q)>-\log_4u$.
+
+At $u_0=(z-1)/z^2$ we have $zV(u_0)=1$. If one replaces $Z_k$ in
+\eqref{eq:kernel} by $\widetilde Z_k=\sum_r b_{k,r}z^r$ with
+$\widetilde Z_0=1$, the value is exactly one. Indeed assign each
+positive excursion of semilength $\ell$ probability $zu_0^\ell$.
+Independent draws first reach length at least $m$ in at most $m$
+steps. Summing the probabilities of the stopped lists gives this
+identity. At each $k$,
+\[
+       Z_{B,k}(q)\le\widetilde Z_k\le Z_{M,k}(q).
+\]
+Both comparisons are strict at $k=6$ by the marker pair and $q>1$.
+Use $m=7$ so this term occurs with positive coefficient.
+By continuity the first kernel stays below one for some $u>u_0$.
+The second is already strictly above one at $u_0$. Therefore
+\[
+                     P_B(q)<-\log_4u_0<P_M(q) .
+\]
+
+For fixed $t$ the minimum of $-\log_4u_0-qt$ over $q>1$ is $H(t)$:
+differentiate or substitute $z=(2-2t)/(1-2t)$ at the unique minimum.
+Using that $q$ in the first comparison gives $F(t)<H(t)$.
+For $f$ use a supporting $q$ from \eqref{eq:leg}. It is strictly
+greater than one since $f(t)<1-t$. Hence $f(t)>H(t)$. This proves
+\eqref{eq:strict}. Finally choose $s<t$ so close to $t$ that
+$F(s)<f(t)$. In the exact construction for $f$ delete also the
+heights admitting a local class of dimension at least $s$. They have
+outer measure zero for that measure. This proves the remaining
+assertion of Theorem~\ref{thm:exact}.
+
+\section{Strict concavity and continuous derivatives}\label{sec:smooth}
+We prove that both height spectra are strictly concave and continuously
+differentiable in the interior. Although their endpoint values agree,
+their initial slopes differ. All results in this section are independent
+of the numerical calculations.
+
+For $q\ge1$ let $\rho_X(q)=4^{P_X(q)}$. We call the interval where
+$\rho_X(q)>4$ the growth interval. The first-passage comparison gives
+$P_M(q)>1$ for every $q>1$, while $P_M(1)=1$. For $B$ define
+\[
+                        q_c=\max\{q\ge1:P_B(q)=1\}.
+\]
+Here $1<q_c<2$. Indeed at $q=1$, $u=1/4$, the comparison with the
+stopped sum of probabilities still gives $K_{B,7}(u)<1$ by the
+coincidence at length six. The strict inequality persists for $q$ a
+little above one at the same $u$. Now use \eqref{eq:renew} and
+$P_B(q)\ge1$ from the positive excursion count. At the other end
+$Z_{B,2}(2)=20>16$. Continuity and monotonicity follow from
+\eqref{eq:dual}.
+
+\begin{theorem}\label{thm:smooth}
+On the growth interval $P_X$ is continuously differentiable and
+strictly convex. Its derivative increases from $0$ to $1/2$. Both
+$F$ and $f$ are strictly concave, with continuous derivatives on
+$(0,1/2)$, and
+\[
+         F'(0+)=-q_c<-1=f'(0+),\qquad
+         F'(1/2-)=f'(1/2-)=-\infty .
+\]
+\end{theorem}
+
+\subsection{A uniform estimate in the growth interval}
+Suppress $X$ and write $Z_n=Z_{X,n}(q)$, $\rho=\rho_X(q)$.
+\begin{lemma}\label{lem:uniform}
+On each compact subinterval of the growth interval there is a fixed
+$c>0$ such that
+\[
+                    c\rho^n\le Z_n\le\rho^n\qquad(n\ge0).
+\]
+\end{lemma}
+\begin{proof}
+The upper bound follows by supermultiplicativity. Put
+$a_n=(Z_n/\rho^n)^{1/q}$, so $a_n^{1/n}\to1$. At the cut after
+$n$ pairs in a word of semilength $n+m$, a return may occur or
+an excursion crosses the cut, using $i$ pairs to its left and $j$
+to its right. Apply the triangle inequality in $\ell^q$ over all
+height words, bounding a maximum by a sum for $B$. For fixed $i,j$
+the three pieces have independent height coordinates, and the
+crossing excursion has $C_{i+j-1}$ codes, each with weight two.
+Hence
+\begin{equation}\label{eq:cross}
+ a_{n+m}\le a_na_m+
+   2\sum_{i=1}^n\sum_{j=1}^m
+     \left(\frac{C_{i+j-1}}{\rho^{i+j}}\right)^{1/q}
+                            a_{n-i}a_{m-j}.
+\end{equation}
+The kernel decays geometrically in $i+j$, uniformly on the given
+parameter interval. Also $a_{n-i}\le(\rho^{1/q}/2)^i a_n$, by
+appending $i$ twos. For a fixed $n\ge1$ write the right side as
+$\sum_{j=0}^m b_j a_{m-j}$ with the resulting coefficients independent
+of $m$. If $a_n$ were sufficiently small, $\sum_{j\ge0}b_j<1$.
+Indeed first make the tail with $i+j>K$ less than $1/3$ using
+$a_k\le1$, then make the finitely many remaining terms, including
+$b_0$, sum to less than $1/3$ by the bound in terms of $a_n$.
+All choices are uniform.
+
+Exponential decay would then allow $x>1$ with
+$x^n\sum_j b_j x^j<1$. Multiply \eqref{eq:cross} by $x^{n+m}$
+and sum up to any cutoff. The partial sum of $\sum a_k x^k$
+is bounded by its first $n$ terms divided by
+$1-x^n\sum_j b_j x^j$, contradicting $a_k^{1/k}\to1$.
+This gives the uniform lower bound on $a_n$, hence on $Z_n/\rho^n$.
+\end{proof}
+
+\subsection{No corner in the growth interval}
+Put probability $\mu_{n,q}(v)=X_n(v)^q/Z_n$ on the positive groups,
+and $Y_n=n^{-1}\log_4X_n(v)$. Suppose the left and right derivatives
+of $P_X$ at an interior growth parameter $q$ are $A<B$.
+The variables $Y_n$ take values in $[0,1/2]$. Every subsequence of
+their laws admits a weakly convergent subsequence. For any limiting
+law $\mu$ and fixed $\lambda>0$, use
+\[
+ \mathbb E_{n,q}4^{\pm\lambda Y_n}
+                    =Z_{X,n}(q\pm\lambda/n)/Z_{X,n}(q).
+\]
+Lemma~\ref{lem:uniform} applied in a neighbourhood of $q$ and the
+one-sided difference quotients give
+\[
+  c4^{\lambda B}\le\int 4^{\lambda x}\,d\mu\le c^{-1}4^{\lambda B},
+  \qquad
+  c4^{-\lambda A}\le\int 4^{-\lambda x}\,d\mu\le c^{-1}4^{-\lambda A}.
+\]
+Letting $\lambda$ grow, the upper bounds give support in $[A,B]$.
+After dividing by the corresponding exponential the lower bounds
+give atoms of mass at least $c$ at both endpoints by dominated
+convergence. In particular every fixed open neighbourhood of either
+endpoint has probability at least $c/2$ for all sufficiently large
+$n$. Failure would contradict this conclusion on a subsequential
+weak limit.
+
+Fix $0<p<1$ and split $n=i+j$ at $i=\lfloor pn\rfloor$.
+Choose the two words independently with laws $\mu_{i,q},\mu_{j,q}$.
+The probability that the concatenated weight exceeds
+$4^{\eps n}$ times the product is at most
+\[
+            4^{-q\eps n}\frac{Z_n}{Z_i Z_j}\le c^{-2}4^{-q\eps n}.
+\]
+For all other pairs its normalized logarithm lies between the
+weighted average and that average plus $\eps$. By
+\eqref{eq:super}, any collection of pairs has image mass under
+$\mu_{n,q}$ at least $c^2$ times its product mass, since the cut
+is fixed. Restrict the first variable near $A$ and the second near
+$B$, then exclude the negligible exceptional pairs. Every fixed closed
+neighbourhood of $pA+(1-p)B$ has limiting upper probability at least
+$c^4/4$ along \emph{every} subsequence, by choosing the radii and
+$\eps$ sufficiently small. The closed-set inequality for weak
+convergence therefore gives this mass to the neighbourhood in any
+one weak limit. Shrinking the neighbourhood yields an atom at every
+such convex combination, a contradiction. Thus $P_X$ is differentiable
+and, by convexity, continuously differentiable there.
+
+\subsection{No affine interval of the pressure}
+Write $R_q=2^q/\rho<1$ since $Z_{X,2}(q)\ge4^q+2^q$.
+We need a uniform bound for one or two prescribed disjoint windows
+of $m$ base-four digits, all fixed to \w{2}. Under $\mu_{n,q}$ the
+probability of one such window is at least $c^2R_q^m$ by concatenation
+with arbitrary left and right words and Lemma~\ref{lem:uniform}.
+For $k=1,2$ windows we claim the upper bound $C_q R_q^{km}$.
+
+Split the word into at most five consecutive pieces, either free or
+fixed to twos, and use the first and last return records from
+Theorem~\ref{thm:effective}. For fixed records consider the $\ell^q$
+norm over the allowed height words. A balanced core of length $s$
+has norm at most $\rho^{s/q}$ if free, and $2^s$ if fixed.
+Each intervening excursion using $u$ free and $v$ fixed digits has
+at most $4^u$ codes, each of weight two. Relative to the bound
+$\rho^{u/q}2^v$ for these digits, its norm costs a factor at most
+$2\theta^{u+v}$ with $\theta=\max((4/\rho)^{1/q},1/2)<1$.
+The norms multiply across pieces for a given record, since they
+depend on disjoint sets of digits. A piece leaving $h$ digits outside
+its core has at most $h+2$ records, including the possible blank.
+The triangle inequality now bounds the total norm by
+\[
+       2^4\left(\sum_{h\ge0}(h+2)\theta^h\right)^5
+                       \rho^{(n-km)/q}2^{km}.
+\]
+Taking the $q$th power and dividing by $Z_n$ proves the claim.
+
+If $P_X$ is affine on an interval of growth, choose three equally
+spaced points $a<b<d$ in it. Then $R_a<R_b$. Indeed an optimizing
+threshold $t_b$ in \eqref{eq:dual} is strictly less than $1/2$
+since $P_X(b)>b/2$ and $S_X(1/2)=0$. Hence
+$P_X(b)-P_X(a)\le(b-a)t_b<(b-a)/2$.
+Take $N=\lceil R_b^{-m}\rceil$ and $n=Nm$. Let $W$ count all-two
+windows among the $N$ disjoint length-$m$ windows. At $b$, the first
+moment is bounded below away from zero and the second is bounded
+above, uniformly in $m$. Cauchy--Schwarz gives
+$\mu_{n,b}(W>0)\ge(\mathbb E W)^2/\mathbb E W^2>c_b>0$.
+At $a$ the union bound gives $\mu_{n,a}(W>0)\le C_a N R_a^m\to0$.
+But for every event $E$, Cauchy--Schwarz at the midpoint and the
+affine relation give
+\[
+ \mu_{n,b}(E)\le\frac{(Z_{X,n}(a)Z_{X,n}(d))^{1/2}}{Z_{X,n}(b)}
+       \sqrt{\mu_{n,a}(E)\mu_{n,d}(E)}
+       \le C\sqrt{\mu_{n,a}(E)} ,
+\]
+a contradiction. Thus the pressure is strictly convex in the growth
+interval.
+
+\subsection{The critical right derivative}
+For $M$ the right derivative of $P_M$ at one is zero.
+Indeed $s=0$ uniquely maximizes $f(s)+s$ by \eqref{eq:strict}.
+By compactness the maximizing thresholds for $q\downarrow1$ tend
+to zero, and the right difference quotients are bounded by them.
+For $B$ one needs an extra argument. We use insertions at many
+well-separated return positions.
+
+Put $z_c=2^{q_c}$ and $r_n(v)=\log_2 B_n(v)$ on positive groups.
+Since $P_B(q_c)=1$, supermultiplicativity gives
+\[
+           \sum_v z_c^{r_n(v)}4^{-n}\le1
+\]
+at each length, with absent groups omitted. We prove that for fixed
+$0<\delta<1$ there is $\kappa_\delta>0$ such that for all large $n$,
+\begin{equation}\label{eq:critical}
+ \sum_{r_n(v)\ge\delta n}z_c^{r_n(v)}4^{-n}
+                        \le 4^{-\kappa_\delta n}.
+\end{equation}
+
+\paragraph{Many positions with returns on both sides.}
+Fix a large length $L$ and let $r=\lceil K_\delta\log L\rceil$,
+where $K_\delta$ is sufficiently large, $16/\delta\le r<L$.
+For each word in \eqref{eq:critical} choose a single maximizing
+nonnegative path. Measure time in pairs. Call a return position $i$
+good when for every $r\le h\le L$ each of the intervals
+$[i-h+1,i]$ and $[i+1,i+h]$ contained in $[1,n]$ has at least
+$\delta h/8$ returns. At least $\delta n/2$ positions are good.
+Indeed cover each bad return by a failing interval, adjoining $i$
+for a failing right interval. These integer intervals have return
+density at most $\delta/4$. An inclusion-minimal subcover has
+multiplicity at most two. If three intervals share a point, the
+two reaching furthest left and right cover the third, or one
+already covers both others. Hence at most $\delta n/2$ return
+positions are bad.
+
+Partition into consecutive bins of length $L$, ignoring the final
+incomplete bin. Discard the first and last full bins. For $n\ge24L/\delta$
+at least $3\delta n/8$ good positions remain. Bins with fewer than
+$\delta L/8$ good positions account for at most $\delta n/8$.
+Among the remaining bins take a single residue class of bin indices
+modulo three containing at least $\delta n/(12L)$ bins. Make a single such choice for each input and group the
+original words by their chosen set of bins. There are at most
+$2^{n/L}$ groups.
+
+\paragraph{Many choices of an inserted excursion.}
+For $L\le\ell\le2L$ use those codes in $V_\ell$ whose first and
+last $h$ digits, for every $r\le h\le L$, contain no contiguous
+balanced code with at least $\delta h/16$ returns in some realization.
+For a given subinterval of length $j$ in such an $h$-window, there
+are at most $4^j2^{-\delta h/16}$ offending codes there since
+$\sum_v M_j(v)\le4^j$. Thus at most
+\[
+             2\cdot4^\ell\sum_{h\ge r}(h+1)^2 2^{-\delta h/16}
+\]
+words are excluded. Choose $K_\delta$ so the sum is $o(L^{-3/2})$.
+Stirling's formula for $C_{\ell-1}$ leaves at least
+$c_0 4^\ell L^{-3/2}$ permissible excursion codes at each length.
+
+In each selected bin insert one such excursion immediately after
+any good return in the bin. The output is realized by the old path
+with those excursions inserted. Therefore its normalized critical
+weight is at least that of the input times the product of
+$z_c 4^{-\ell}$ over the insertions. Summing over the choice of
+position, length and inserted code gains at least
+$c_\delta\sqrt L$ per bin, for some $c_\delta>0$ independent of
+$n,L$.
+
+\paragraph{How many descriptions can give one output?}
+Fix a bin group with $b$ selected bins, and read them from left to
+right. Condition on the exact earlier positions and lengths. Two
+possible next insertion positions differ by $h<L$. If $h\ge r$,
+the intervening string is an inserted prefix in the earlier
+description, but an original left window of a good return in the
+later description. Between the first and last return of the latter
+window lies a balanced subword with at least
+$\delta h/8-1\ge\delta h/16$ returns. This contradicts the condition
+on the inserted code. For a fixed position, two proposed lengths
+differ by $h\le L$. If $h\ge r$, the excess string is an inserted
+suffix in the longer description and an original right window
+in the shorter description. The same contradiction applies.
+The spacing of the selected bins keeps other insertions out of
+both comparisons. Thus there are at most $r^2$ choices at each step.
+All positions and lengths together determine the original word and
+the inserted strings by deletion. The initial representative was
+fixed, so the multiplicity is at most $r^{2b}$.
+
+Output lengths are at most $3n$, and the sum of their normalized
+critical weights is at most $3n+1$ over all lengths. For $L$ large
+enough that $r^2<c_\delta\sqrt L$, summing over groups now bounds
+the left side of \eqref{eq:critical} by
+\[
+             (3n+1)\,2^{n/L}
+              \left(\frac{r^2}{c_\delta\sqrt L}\right)^{\delta n/(12L)} .
+\]
+Choose and fix $L$ so large that
+$2(r^2/(c_\delta\sqrt L))^{\delta/12}<1$. This gives exponential
+decay. Finally split $Z_{B,n}(q_c+\eps)$ at $\delta n$ returns.
+Since $r_n\le n$, we obtain
+\[
+ P_B(q_c+\eps)\le
+      \max\{1+\eps\delta/2,\ 1-\kappa_\delta+\eps/2\}.
+\]
+First let $\eps\downarrow0$ and then $\delta\downarrow0$.
+This proves $P_B'(q_c+)=0$.
+
+\begin{proof}[Conclusion of Theorem~\ref{thm:smooth}]
+The derivative at infinity tends to $1/2$ since
+$q/2\le P_X(q)\le1+q/2$ by \eqref{eq:dual}. Strict convexity and
+continuous differentiability on the growth interval, together with
+the critical right derivative, show that for $0<t<1/2$ the unique
+minimizer in \eqref{eq:leg} is $q_X(t)$ with $P_X'(q_X(t))=t$.
+It is continuous and strictly increasing. Comparing the minima at two
+different thresholds bounds their secant slope between the negatives
+of the two minimizing parameters. Thus $S_X'(t)=-q_X(t)$.
+Taking limits at both ends yields the endpoint derivatives stated
+above. Strict decrease of the derivative gives strict concavity.
+\end{proof}
+
+\section{Analyticity and curvature on the growth interval}\label{sec:analytic}
+
+We now strengthen the preceding regularity theorem. The argument
+applies to both addition and maximum of the weights. We gave a proof
+of continuous differentiability first so that conclusion can be
+checked independently of operator perturbation theory.
+
+\begin{theorem}\label{thm:analytic}
+On the growth interval $P_X(q)$ is real analytic with $P_X''(q)>0$.
+Consequently $F$ and $f$ are real analytic with strictly negative
+second derivatives on $(0,1/2)$.
+\end{theorem}
+
+\subsection{A state space for a partially read excursion}
+Let $\mathcal A=\{0,1,2,3\}$ and let $\mathcal A^*$ be the finite
+words, including $\varnothing$. Use the cone of nonnegative bounded
+functions on $\mathcal A^*$ with the supremum norm. Its unit sphere
+is denoted by $\mathcal S$. Let $\mathbf1$ be the constant one and
+$e$ the indicator of $\varnothing$. Put $V=\bigcup_{k\ge1}V_k$.
+In this section $\oplus$ denotes sum for $M$ and maximum for $B$.
+Define
+\[
+             (T_a x)(w)=x(aw)\oplus
+                  2\mathbf1_{\{aw\in V\}}\,x(\varnothing),
+                  \qquad a\in\mathcal A .
+\]
+Write $T_v$ for the maps applied in reading order, so $T_{uv}=T_v T_u$.
+The coordinate $w$ gives the weight for finishing the pending
+excursion with exactly $w$ still to be read. The empty coordinate
+records a return. Expanding according to the first completed segment
+gives
+\[
+ (T_v e)(\varnothing)=X_{|v|}(v),\qquad
+ (T_v x)(\varnothing)=
+            \bigoplus_{v=uw} x(u) X_{|w|}(w).
+\]
+These identities follow by induction using the first-return rule.
+For $x\in\mathcal S$, direct iteration gives
+\begin{equation}\label{eq:pending}
+ \|T_v x\|\le 1+2\sum_{i=0}^{|v|-1}(T_{v|i}x)(\varnothing),
+\end{equation}
+where $v|i$ is its length-$i$ prefix.
+
+Write $b(v)=\|T_v\mathbf1\|$ in this section only. Each $T_v$ is
+order preserving, homogeneous for nonnegative scalars, and
+subadditive. Its Lipschitz constant on the cone is at most $b(v)$
+because each input is bounded by the other plus their distance
+times $\mathbf1$. Hence $b$ is submultiplicative. For $x\ne0$ put
+$\widehat x=x/\|x\|$. Define
+\[
+ d(v)=\sup_{x\ne y\in\mathcal S}
+   \frac{\|T_v x\|\|T_v y\|\,
+       \|\widehat{T_v x}-\widehat{T_v y}\|}{\|x-y\|},
+\]
+taking the numerator as zero if an image vanishes. Homogeneity
+shows that $d$ is submultiplicative by inserting the normalized
+intermediate images in a composition. Normalizing two nonzero
+vectors changes their distance by a factor at most two divided by
+the larger norm. Thus $d(v)\le2b(v)^2$.
+
+Throughout this section fix $q$ in the growth interval and write
+$\rho=4^{P_X(q)}>4$. By \eqref{eq:pending},
+\[
+ b(v)\le1+2\sum_{0\le i\le j<|v|}X_{j-i}(v_{i+1}\cdots v_j).
+\]
+Each summand using $n-r$ digits has $\ell^q$ norm over length-$n$
+words bounded by $4^{r/q}\rho^{(n-r)/q}$. Summing over the at most
+$r+1$ placements and all $r$ yields
+\begin{equation}\label{eq:bn}
+                   \sum_{|v|=n} b(v)^q\le C\rho^n .
+\end{equation}
+
+Let $p$ be the indicator of the words consisting entirely of zeros,
+including the empty word. The members of $V$ beginning with \w{2}
+are exactly $\w{2}\w{0}^k$ for $k\ge0$. Necessity was proved in
+Lemma~\ref{lem:max}. For sufficiency the positive word
+$\w{0}(\w{01})^k\w{1}$ has endpoint integer $2\cdot4^k$.
+Therefore
+\begin{equation}\label{eq:repeat}
+    (T_{\w{2}^m}x)(w)=x(\w{2}^m w)\oplus p(w)c_m(x),\qquad
+    c_m(x)=\bigoplus_{i=0}^{m-1}2^{m-i}x(\w{2}^i).
+\end{equation}
+In particular $T_2p=2p$, $b(\w{2}^m)\le2^{m+1}$ and
+$d(\w{2}^m)\le C2^m$. To check the last estimate write
+$f=T_{\w{2}^m}x$, $g=T_{\w{2}^m}y$. The numerator defining $d$ is
+at most $\sup_{i,j}|f(i)g(j)-g(i)f(j)|$, by comparing the suprema
+over $j$ at a fixed $i$. Expand both products in \eqref{eq:repeat}.
+The term $p(i)p(j)c_m(x)c_m(y)$ is common to both. The two mixed
+terms have differences bounded by $2^{m+2}\|x-y\|$ each, since the
+supremum and the Lipschitz constant of $c_m$ are at most $2^{m+1}$.
+The remaining term costs at most $2\|x-y\|$. These bounds apply
+also to maxima by the distance inequality for maxima of lists.
+
+\subsection{Decay of the projective coefficient}
+Fix $0<\gamma<\min(1,q-1,q/2)$ and put
+$D(v)=b(v)^{q-2\gamma}d(v)^\gamma$.
+\begin{lemma}\label{lem:gap}
+There are constants $C<\infty$ and $0<\theta<1$ with
+\[
+                 \sum_{|v|=n}D(v)\le C\theta^n\rho^n .
+\]
+\end{lemma}
+\begin{proof}
+The sums are submultiplicative. If one of them is less than $\rho^n$
+the result follows by taking multiples and bounding the remaining
+length. Suppose instead every sum is at least $\rho^n$.
+Take probability distributions on words of length $n$ proportional
+to $D(v)$ and to $X_n(v)^q$, respectively. Extend words by a fixed
+tail, average each distribution over the first $n$ shifts and take
+a common weakly convergent subsequence on the compact one-sided shift
+space. Write $\nu,\mu$ for the resulting shift-invariant probabilities,
+respectively. Invariance follows by telescoping the averages.
+
+For a family $A$ of length-$m$ words, also denoting its cylinder by
+$A$, both limits $\lambda=\nu,\mu$ satisfy
+\begin{equation}\label{eq:cyl}
+ \lambda(A)\le C\rho^{-m}\sum_{v\in A} b(v)^q,\qquad
+ \mu(A)\ge c^2\rho^{-m}\sum_{v\in A} X_m(v)^q .
+\end{equation}
+For the upper bound use $D(v)\le 2^\gamma b(v)^q$ or
+$X_n(v)^q\le b(v)^q$, submultiplicativity of $b$ at both ends
+and \eqref{eq:bn}. Use the assumed normalization for $D$ and
+Lemma~\ref{lem:uniform} for $X$. The lower bound follows by
+concatenating arbitrary left and right balanced codes using
+\eqref{eq:super} and Lemma~\ref{lem:uniform}. For fixed $m$ the
+clipped windows at the end have vanishing average weight.
+
+For nonnegative integers $a,b$ let
+\[
+ W_{a,b}(A)=\rho^{-m-a-b}
+        \sum_{v\in\mathcal A^a A\mathcal A^b}X_{m+a+b}(v)^q,\qquad
+ W_K(A)=W_{K,K}(A).
+\]
+For $a,b\le K$, concatenation gives
+$W_K(A)\ge c^2 W_{a,b}(A)$. By shift invariance the left side of
+the first bound in \eqref{eq:cyl} is unchanged if $A$ is replaced
+by $\mathcal A^K A\mathcal A^K$. Apply the estimate for $b(v)$
+preceding \eqref{eq:bn} to this enlarged family, using Minkowski.
+Terms omitting $r\le K$ letters at the two ends contain all of $A$.
+After normalization each costs at most
+$(4/\rho)^{r/q} W_{a,b}(A)^{1/q}$ for the corresponding remaining
+padding $a,b$. For $r>K$ omit the restriction on $A$. Including the
+initial constant term in the tail gives
+\[
+ \lambda(A)^{1/q}\le C W_K(A)^{1/q}
+                 + C\sum_{r>K}(r+1)(4/\rho)^{r/q}.
+\]
+All constants are independent of $A,m,K$. Thus
+$\lambda(A)\le C'\liminf_K W_K(A)$, whereas
+$\mu(A)\ge c^2\sup_K W_K(A)$ by the second bound in \eqref{eq:cyl}.
+In particular $\nu\le C''\mu$ on cylinders and hence on Borel sets.
+
+We verify ergodicity of $\mu$. For two cylinder families $A,A'$
+of lengths $m,m'$ separated by a gap $h$, put $K=\lfloor h/2\rfloor$.
+Use $K$ extra free digits on the outside of the combined event and
+shift invariance. Apply the lower bound in \eqref{eq:cyl}, then
+concatenate the two padded families with a middle word of length
+$h-2K$. This gives
+\[
+ \mu(A\cap\sigma^{-(m+h)}A')\ge c^3 W_K(A) W_K(A'),
+\]
+where $\sigma$ is the left shift. The lower limit is at least
+$c'\mu(A)\mu(A')$ for a constant $c'>0$. If an invariant event and
+its complement both had positive measure, approximation of each in
+measure by finite cylinder families would contradict this bound, since
+the approximation errors are uniform under shifts.
+Hence $\mu$ is ergodic. To see directly that $\nu=\mu$, set $u=d\nu/d\mu$,
+which is bounded. Invariance gives
+$\int u(u\circ\sigma)\,d\mu=\int u^2\,d\mu$ and
+$\|u\circ\sigma\|_2=\|u\|_2$. Thus $u=u\circ\sigma$ almost
+everywhere. Ergodicity and normalization give $u=1$.
+
+Finally $\mu([\w{2}^m])\ge c^2(2^q/\rho)^m$. For $\nu$ we may
+use submultiplicativity of $D$ itself in the first cylinder estimate,
+since its length sums are bounded above by \eqref{eq:bn} times
+$2^\gamma$. Hence $\nu([\w{2}^m])\le C\rho^{-m}D(\w{2}^m)
+\le C'(2^{q-\gamma}/\rho)^m$ by \eqref{eq:repeat}. This contradicts
+$\nu=\mu$ for large $m$.
+\end{proof}
+
+
+\subsection{A simple isolated eigenvalue}
+Let $\mathcal L$ be the complex Banach space of bounded Lipschitz
+functions on $\mathcal S$, with norm $\|g\|_\infty+[g]_{\rm Lip}$.
+For $\operatorname{Re}z>1$ define
+\[
+   \mathscr L_z g(x)=\sum_{a\in\mathcal A}
+                    \|T_a x\|^z\,g(\widehat{T_a x}).
+\]
+Terms with zero image are always defined to be zero. This operator
+depends holomorphically on $z$. In detail, on a compact disk in the
+half-plane, the functions $t^z$ on $[0,3]$ have uniformly bounded
+derivatives in $t$ and vanish at zero. For the direction term use
+$\|\widehat f-\widehat g\|\le2\|f-g\|/\max(\|f\|,\|g\|)$ and the
+smaller scalar weight. These bounds give a uniform Lipschitz
+operator bound. Applying the scalar Cauchy estimates on the boundary
+of the disk both to each value and to every normalized difference of
+values gives a power series converging in operator norm in its interior.
+Homogeneity telescopes the weights in powers of $\mathscr L_z$.
+
+For real $q$ as above approximate $\mathscr L_q^n$ by the finite-rank
+operator
+\[
+             K_n g(x)=\sum_{|v|=n}\|T_v x\|^q\,
+                                      g(\widehat{T_v\mathbf1}).
+\]
+We claim
+\begin{equation}\label{eq:rankop}
+    \|K_n\|\le C_q\rho^n,\qquad
+    \|\mathscr L_q^n-K_n\|\le C_q\theta^n\rho^n .
+\end{equation}
+The first follows from \eqref{eq:bn} by the Lipschitz bound on $T_v$.
+For the second fix $v$ and abbreviate $B=b(v),\,d=d(v)$,
+$a=\|T_v x\|\ge b=\|T_v y\|$. For the term in the difference of the
+operators, its Lipschitz quotient is bounded by $[g]_{\rm Lip}$ times
+\[
+ qBa^{q-1}\min\{1,d/(aB)\}
+       + b^q\min\{2B/a,d/(ab)\}.
+\]
+The first term compares the scalar weights using the difference
+from the reference direction at $\mathbf1$. The second compares
+the directions at $x,y$. If $b=0$ omit the second term, and if
+$a=0$ the difference is zero. Interpolate the minima by
+$\min(u,v)\le u^{1-\gamma}v^\gamma$. Since $\gamma<q-1$, both
+terms are at most a constant times $B^{q-2\gamma}d^\gamma$.
+The estimate for the supremum follows as the error vanishes at
+$\mathbf1$. Lemma~\ref{lem:gap} proves \eqref{eq:rankop}.
+
+Write $U=\rho^{-1}\mathscr L_q$. It is power bounded, and the
+averages $N^{-1}\sum_{n<N}U^n\mathbf1$ have a convergent subsequence
+in $\mathcal L$. To see this directly, the orbit is bounded and for
+each large $m$ its tail from time $m$ lies within $O(\theta^m)$ of
+a bounded set in the range of $K_m$, by applying \eqref{eq:rankop}
+to $U^m U^{n-m}\mathbf1$. Thus the orbit is totally bounded, and
+so is its convex hull by finite nets. Any limit of these averages
+is a nonnegative fixed function $h$ with $h(e)\ge c$, since
+$(U^n\mathbf1)(e)\ge Z_{X,n}(q)/\rho^n\ge c$.
+
+The eigenvalue one is isolated and has finite algebraic multiplicity.
+Indeed for some $m$, $U^m=J+R$ with $J$ of finite rank and
+$\|R\|<1$. For $|\xi|>\|R\|$ factor $\xi I-U^m$ using
+$I-J(\xi I-R)^{-1}$ and $\xi I-R$. The first factor is invertible
+exactly when its restriction to the finite-dimensional range of $J$
+is invertible. The restricted determinant is holomorphic and tends
+to one at infinity. The inverse thus has only isolated poles with
+finite-rank principal parts. Factoring $\zeta^m I-U^m$ gives the same
+conclusion near one for the resolvent of $U$. Power boundedness
+excludes any nontrivial Jordan chain at one.
+
+We prove geometric simplicity without assuming compactness of
+$\mathcal S$. For $Uk=k$, extend $k$ to the cone by
+$k(x)=\|x\|^q k(\widehat x)$, $k(0)=0$. If $k$ is nonnegative,
+$k^{1/q}$ is order preserving and subadditive. Indeed
+$\rho^{-n}K_n k$ converges uniformly on the sphere to $k$.
+After homogeneous extension and a $q$th root the approximants have
+both properties by monotonicity, subadditivity of $T_v$, and
+Minkowski. If $k$ is nonnegative and nonzero then $k(\mathbf1)>0$ and $k(e)>0$.
+Otherwise $k(e)=0$ would imply $k(T_a e)=0$ for every $a$ by the
+eigen-equation. As $T_a\mathbf1\le\mathbf1+T_a e$, this would give
+$\rho k(\mathbf1)\le4k(\mathbf1)$, a contradiction.
+For any $x\in\mathcal S$ and any word $u$ with $x(u)>0$,
+$T_u x\ge x(u)e$, hence $k(x)\ge \rho^{-|u|}x(u)^q k(e)>0$.
+
+For $Uk=k\ge0$, $k\ne0$, and any $Ug=g$ we have
+\begin{equation}\label{eq:order}
+              |g(x)|\le C_q\|g\|_\infty\, k(x)/k(e)
+                           \qquad(x\in\mathcal S).
+\end{equation}
+Indeed $\sum_{|u|=i}(T_u x)(\varnothing)^q\le\rho^i k(x)/k(e)$
+by the eigen-equation and monotonicity. From \eqref{eq:pending}
+and Minkowski,
+\[
+ \left(\rho^{-n}\sum_{|v|=n}\|T_v x\|^q\right)^{1/q}
+  \le (4/\rho)^{n/q}
+     +2\left(\frac{k(x)}{k(e)}\right)^{1/q}
+                         \sum_{j=1}^n(4/\rho)^{j/q}.
+\]
+Apply this to $|U^n g(x)|$ and let $n\to\infty$.
+For real fixed $g$, set $\alpha=\sup_x g(x)/h(x)$, finite by
+\eqref{eq:order}. If $k=\alpha h-g$ were nonzero, the same bound
+with $g$ there replaced by $h$ would give $h\le C k$.
+This contradicts the definition of $\alpha$. Thus $g$ is proportional
+to $h$. Taking real and imaginary parts proves simplicity over the
+complex numbers.
+
+Analytic perturbation of a simple isolated eigenvalue
+\cite[p.~177]{Klo} now applies to $\mathscr L_z$. Equivalently, integrate the
+resolvent on a small circle enclosing just $\rho$ to obtain the
+analytic rank-one projection. For real $q'$ near $q$ the continuous
+quantity $\rho_X(q')$ is an eigenvalue by the same construction,
+so it is this branch. Normalize $h_{q'}(e)=1$. A nonnegative
+eigenfunction exists at each such $q'$, and simplicity makes the
+normalization agree with the analytic eigenfunction. This proves
+real analyticity of $P_X=\log_4\rho_X$.
+
+\subsection{Strict positivity of the second derivative}
+Strict convexity alone does not exclude vanishing curvature at
+individual parameters. Write $p_0(q)=\log\rho_X(q)$ with natural
+logarithm. For nearby real $t$ the homogeneous extension of $h_t$
+uses degree $t$. For $x\in\mathcal S$ define the four probabilities
+\[
+             P_a(t,x)=\frac{h_t(T_a x)}{\rho_X(t)h_t(x)} .
+\]
+They sum to one. At the direction $p$ of \eqref{eq:repeat} we have
+$P_2(t,p)=2^t/\rho_X(t)$. Its derivative at $q$ is strictly positive:
+$P_X'(q)<1/2$ by Theorem~\ref{thm:smooth}. Hence on a fixed
+neighbourhood $O$ of $p$ and for all sufficiently small $s>0$,
+\[
+          P_2(q+s,x)-P_2(q-s,x)\ge c_1s .
+\]
+This follows from continuity of the parameter derivative near
+$(q,p)$, where the denominators and $\|T_2 x\|$ are bounded away
+from zero.
+
+Set
+\[
+ D_s(x)=\sqrt{h_{q+s}(x)h_{q-s}(x)},\qquad
+ \Delta_s=\tfrac12(p_0(q+s)+p_0(q-s))-p_0(q).
+\]
+Here $U$ also acts by its finite sum on all bounded functions.
+Its powers are uniformly bounded in supremum norm by \eqref{eq:bn}.
+The elementary identity for two probability vectors gives
+\begin{align*}
+ e^{\Delta_s}D_s(x)-UD_s(x)
+   &=\frac{e^{\Delta_s}D_s(x)}2\sum_a
+       \big(\sqrt{P_a(q+s,x)}-\sqrt{P_a(q-s,x)}\big)^2\\
+   &\ge c_2s^2\mathbf1_O(x).
+\end{align*}
+Shrink $O$ if needed so $D_s$ has a uniform positive lower bound
+there. We used $|\sqrt u-\sqrt v|\ge|u-v|/2$ on $[0,1]$.
+
+There is a fixed $m$ with
+$(U^{n+m}\mathbf1_O)(e)\ge c_3>0$ for every $n$. In fact, for
+$g(x)=x(\varnothing)^q$, $(U^ng)(e)=Z_{X,n}(q)/\rho^n\ge c$.
+The contribution where $x(\varnothing)<\epsilon$ is at most
+$C\epsilon^q$ by the uniform supremum bound. Choose $\epsilon$
+small first. On the remaining set the direction of $T_{\w{2}^m}x$
+is uniformly close to $p$ for large $m$, by \eqref{eq:repeat}
+and $c_m(x)\ge2^m\epsilon$. Thus $U^m\mathbf1_O$ is bounded below
+there by $\rho^{-m}(2^m\epsilon)^q$. This proves the claim.
+
+Apply $U^{n+m}$ to the difference inequality, evaluate at $e$ and
+sum for $0\le n<N$. Telescoping, convexity of $p_0$ and uniform
+boundedness give
+\[
+        Nc_2c_3s^2\le (e^{\Delta_s}-1)CN+C .
+\]
+First let $N\to\infty$, then $s\downarrow0$. Since
+$\Delta_s=p_0''(q)s^2/2+o(s^2)$, we obtain $P_X''(q)>0$.
+By the analytic inverse function theorem $q_X(t)$ is real analytic
+and
+\[
+                S_X''(t)=-1/P_X''(q_X(t))<0 .
+\]
+This completes the proof of Theorem~\ref{thm:analytic}.
+
+\subsection{Consequences for finite word statistics}
+There is no other spectral value of $U$ on the unit circle.
+To see this, suppose $Ug=\lambda g$ with $|\lambda|=1$ and $g\ne0$.
+Then $U|g|\ge |g|$, so $U^n|g|$ increases to a pointwise limit $k$.
+The limit is Lipschitz by power boundedness on $\mathcal L$ and
+fixed by $U$ since the sum has only four terms. In particular $k(p)>0$.
+Now $U^n(k-|g|)$ tends to zero at $e$. If $k(p)>|g(p)|$, the
+neighbourhood estimate for $U^{n+m}\mathbf1_O$ just proved would
+contradict this convergence. Thus $|g(p)|=k(p)>0$ and equality
+holds in the triangle inequality at $p$. The term for digit two is
+a positive multiple of $g(p)$, so $\lambda=1$. The finite-rank
+resolvent argument shows that every spectral value of modulus one
+must be an eigenvalue, and that the remaining spectrum lies in a
+strictly smaller disk.
+
+It follows that near every real $q$ in the growth interval,
+\begin{equation}\label{eq:sharp}
+ Z_{X,n}(z)=c_X(z)\rho_X(z)^n+O\big((\theta_1\rho_X(q))^n\big)
+\end{equation}
+for complex $z$ in a sufficiently small neighbourhood, with
+$\theta_1<1$, analytic $c_X$ and $c_X(q)>0$.
+Indeed take $g_z(x)=x(\varnothing)^z$ with value zero at zero
+coordinate. This is a holomorphic family in $\mathcal L$ by the same
+estimates used for the operator. Then
+$Z_{X,n}(z)=(\mathscr L_z^n g_z)(e)$ by homogeneity.
+Separate the simple pole by a fixed contour and integrate the
+remaining resolvent on a circle of radius $\theta_1\rho_X(q)$
+strictly outside the rest of the spectrum. Both contours persist
+under small perturbations, by the resolvent identity. The projection
+gives the analytic prefactor, positive at $q$ by
+Lemma~\ref{lem:uniform}.
+
+As one application, under the finite word law $\mu_{n,q}$
+the random variables
+\[
+ \frac{\log X_n(v)-n p_0'(q)}{\sqrt{n p_0''(q)}}
+\]
+converge in distribution to the standard normal law. Use natural
+logarithms here. For a fixed real $s$ the characteristic function
+is the ratio $Z_{X,n}(q+is/\sqrt{n p_0''(q)})/Z_{X,n}(q)$ times
+the centering factor. Taylor expansion of the local analytic logarithm
+of $\rho_X$ through second order in \eqref{eq:sharp} gives
+$\exp(-s^2/2)$ in the limit, and the assertion follows by the
+continuity theorem for characteristic functions.
+
+\section{The critical parameter is computable}\label{sec:critical}
+We add an effective way of locating the initial slope of the local
+spectrum. It also gives the precise polynomial order of the local
+partition sum below the transition. The notation $r_n(v)$ continues
+to refer to the maximal excursion count.
+
+\begin{prop}\label{prop:subcritical}
+For $0\le q<q_c$ one has
+$Z_{B,n}(q)\asymp_q 4^n n^{-3/2}$ for $n\ge1$.
+The parameter $q_c$ admits certified approximations from both sides.
+At the transition
+$\sum_{k=0}^{N-1}4^{-k}Z_{B,k}(q_c)\ge c\sqrt N$
+for some $c>0$.
+\end{prop}
+\begin{proof}
+Use $A_0(q)=1$ and for $r\ge1$ put
+\[
+ A_r(q)=\sum_{n\ge1}4^{-n}
+                   \sum_{v:r_n(v)=r}2^{qr}.
+\]
+Choose one maximizing path per code. Counting even those
+decompositions which are not selected gives
+$A_r(q_c)\le (z_c V(1/4))^r=(z_c/2)^r$.
+We claim $\Lambda=\limsup_r A_r(q_c)^{1/r}=1$.
+
+Suppose $\Lambda>1$ and choose $1<D<\Lambda$. If every excursion
+of the selected path has semilength at most $D^r$, its code length
+is at most $rD^r$. The critical normalized mass over these lengths
+is at most $rD^r$. Otherwise mark the first excursion longer than
+$D^r$. The parts on both sides are maximizing for their codes, since
+replacing either part by a better one would improve the original
+path. Their total contribution, with the marked excursion, is bounded by
+\[
+ z_c\left(\sum_{\ell>D^r}4^{-\ell}C_{\ell-1}\right)
+              \sum_{i=0}^{r-1} A_i(q_c)A_{r-1-i}(q_c).
+\]
+The first sum is $O(D^{-r/2})$ by Stirling's formula. For each
+$R>\Lambda$, the convolution is at most $C_R rR^{r-1}$.
+Taking upper exponential rates and then $R\downarrow\Lambda$ gives
+$\Lambda\le\max(D,\Lambda/\sqrt D)$, a contradiction.
+If $\Lambda<1$, some $q>q_c$ still satisfies
+$2^{q-q_c}\Lambda<1$, so $\sum_r A_r(q)<\infty$.
+This is impossible since $P_B(q)>1$.
+
+Consequently $A_r(q)=2^{(q-q_c)r}A_r(q_c)$ decays exponentially
+when $q<q_c$. At fixed $n,r$, mark a longest excursion, of
+semilength at least $n/r$. Its length is determined by the two
+exterior lengths. Thus for some $\eta<1$ and a constant depending
+on $q$,
+\[
+ 4^{-n} Z_{B,n}(q)
+ \le C_q n^{-3/2}\sum_{r=1}^{n}r^{3/2}
+             \sum_{i=0}^{r-1} A_i(q) A_{r-1-i}(q)
+ \le C_q' n^{-3/2}\sum_{r\ge1}r^{5/2}\eta^{r-1}.
+\]
+The single-excursion codes supply the opposite bound.
+
+To certify the lower side take $1<q<q_c$. Then $s_k=4^{-k}Z_{B,k}(q)$ is summable.
+The kernel $K_{B,m}(1/4)$ is $2^q$ times the convolution of
+$s_k$ with the bounded sequence
+$\tau_j=\sum_{\ell\ge j}4^{-\ell}C_{\ell-1}$ tending to zero.
+Hence the kernel tends to zero as $m\to\infty$.
+A strict test $K_{B,m}(1/4)<1$ certifies $q<q_c$, by continuity
+and \eqref{eq:renew}. Conversely every $q>q_c$ is certified by
+$Z_{B,n}(q)>4^n$ at some finite $n$, and this test implies $q>q_c$.
+Use $z=2^q$ rational between two and four. Both strict tests are
+then rational since $V(1/4)=1/2$. Enumerating the parameters and
+lengths together supplies arbitrarily close enclosures, without
+waiting for a decision at equality.
+
+At $q=q_c$ all the kernels must be at least one.
+Summing for $m=1,\ldots,N$ and using
+$\sum_{j\le N}\tau_j\le C\sqrt N$ gives
+$N\le C z_c\sqrt N\sum_{k<N}4^{-k}Z_{B,k}(q_c)$,
+proving the final assertion.
+\end{proof}
+
+
+\section{A finite error bound}\label{sec:error}
+For $X=B,M$ let $G_{X,m}$ be the upper boundary of the convex hull of
+$(0,1),(1/2,0)$ and all points
+\begin{equation}\label{eq:hull}
+  \left(\frac{\log_4 j}{k},
+         \frac{\log_4\#\{v:X_k(v)\ge j\}}{k}\right),
+ \qquad 1\le k\le m,\quad j\in\{X_k(v):X_k(v)>0\}.
+\end{equation}
+This is a finite operation. The following proof deliberately uses a
+common bound for the two spectra.
+\begin{theorem}\label{thm:effective}
+For integers $m\ge1$ put $L_m=(m+1)^2+1$ and $C_t=1/(1/2-t)$. For every $0<t<1/2$,
+\[
+ 0\le S_X(t)-G_{X,m}(t)\le
+ \frac{C_t\log_4(2L_m)+\log_4 L_m+\log_4(1+C_t m\log 2)}{m}.
+\]
+\end{theorem}
+\begin{proof}
+Concavity and \eqref{eq:main} give the lower bound. Take a supporting
+line of $G_{X,m}$ at $t$, written $A-qs$. The two endpoints and
+$G_{X,m}\le S_X\le1-s$ at argument $s$ give $1\le q\le C_t$ and
+$A\ge1$. At every $k\le m$, \eqref{eq:hull} implies
+$\#\{v:X_k(v)\ge j\}\le4^{kA}j^{-q}$, also for real $j\ge1$ by
+rounding to the next available weight. Thus
+$Z_{X,k}(q)\le (1+qk\log 2)4^{kA}$ by the argument of \eqref{eq:layer}.
+
+Split a length-$hm$ height code into consecutive words $v_1,\ldots,v_h$
+of length $m$. In the matching horizontal path, in each block record
+the first and last return, including both boundary times and counting
+time zero for this operation. If there are no returns, record a blank.
+There are at most $L_m$ records per block. The portion from first
+to last return is balanced, possibly empty. Between consecutive
+nonempty records the uncovered portion, if of positive length, is
+one excursion: a return in it would contradict either a recorded
+extreme or a blank block. There are at most $h-1$ such gaps since
+the entire path starts and ends at zero. Its height code fixes each
+gap excursion up to sign, by Lemma~\ref{lem:basic}.
+
+For a length-$m$ word $v$ put $J(v)=\max X_k(w)$ over all contiguous
+subwords $w$ of $v$ of length $k$, including the empty word.
+Bounding all balanced portions and the signs in the gaps gives
+\[
+ X_{hm}(v_1\cdots v_h)\le (2L_m)^h \prod_{i=1}^h J(v_i).
+\]
+For $M$ we sum over records, and for $B$ the same bound allows the
+maximum over records. There are at most $L_m$ subintervals and a
+fixed length-$k$ piece leaves $4^{m-k}$ choices for the rest.
+Bounding the $q$th power of the maximum by the sum of the $q$th
+powers over subintervals and using $A\ge1$, we get
+\[
+       \sum_{|v|=m}J(v)^q
+        \le L_m(1+qm\log 2)4^{mA}.
+\]
+Take $q$th powers in the product bound, sum over words and take
+base-four logarithms divided by $hm$. Let $h$ tend to infinity and use
+$S_X(t)\le P_X(q)-qt$ and $A-qt=G_{X,m}(t)$.
+\end{proof}
+
+For fixed computable interior $t$, the bound tends effectively to
+zero. The abscissae in \eqref{eq:hull} can be ordered by comparing
+integer powers. The boundary value can also be evaluated as the
+maximum over all pairwise chords spanning $t$. Near a meeting vertex
+one can enclose values by continuity using the local slope bound
+$C_s$ on an interior neighbourhood. This avoids needing a decision
+on equality of two approximations to a logarithm. The endpoint
+values are explicit. The theorem is a convergence guarantee, not an
+estimate of the work needed at high precision.
+
+\section{An integer certificate at one quarter}\label{sec:cert}
+The much tighter bounds in \eqref{eq:quarter} use a different
+calculation. We give the reduction to finite inequalities so the checks
+can be reproduced without relying on numerical eigenvalues.
+The accompanying program \texttt{quarter.py} implements this section.
+It needs no precomputed histogram. All lengths in this section count
+\emph{binary} digits.
+
+\subsection{Reading a height bit}
+Use states $(d,k)$ with integers $d\ge0$ and $0\le k\le d$.
+Start at $(0,0)$. For a vertical bit $z$ allow horizontal bit $b$
+when
+\begin{equation}\label{eq:step}
+       e=d+1-2b,\qquad j=2k+z-(d+1)b,\qquad 0\le j\le e .
+\end{equation}
+Move to $(e,j)$, multiplying the weight by two at $e=0$.
+The integer $k$ is the vertical prefix integer minus $h$ for the
+horizontal prefix. Formula~\eqref{eq:h} proves the rule. At acceptance
+the state must be $(0,0)$. The range test discards no successful path:
+work backwards from that state using $2k=(d+1)b+j-z$.
+For $d\ge1$ both choices give $0\le k\le d$ by integrality. At $d=0$
+only $b=0$ is possible and $j\le1$, which gives $k=0$.
+
+For fixed input digits keep a vector of positive integer weights on
+the surviving states. Combine contributions at a state by maximum
+for $B$ and addition for $M$. The terminal output is the entry at
+$(0,0)$, taken to be zero if absent. From the initial unit vector
+this gives $X_n$ on inputs of length $2n$, with zero on odd lengths.
+For a vector $v$ let $W_v(p)$ be the sum of $q$th powers of its
+terminal outputs over all vertical words of length $p$.
+
+Store all singleton unit vectors with $d<34$. In addition store all
+vectors reached from the root in at most 20 input bits, normalizing
+nonzero vectors by their greatest common divisor. For each successor,
+sort its entries by $(d,k)$ and repeatedly take the longest initial
+segment that is a positive integer multiple $a$ of a stored vector.
+Allow also singleton vectors at $d=34$. This partitions the successor
+into pieces $av'$ of disjoint support. An empty successor has no pieces.
+For a fixed future word the output from the successor is the sum of
+the piece outputs for $M$ and their maximum for $B$, by the distributive
+laws of addition and maximum with positive scaling.
+
+\subsection{Upper bounds including unbounded slopes}
+Take $q=25/16$. Assign strictly positive costs $C_v$ to the stored
+vectors. For singleton states with $d\ge34$ assign
+\[
+                  C_{d,k}=1/100\ (k<d),\qquad C_{d,d}=4(2/3)^d .
+\]
+For $z=0,1$ let $\mathcal P_z(v)$ list the successor pieces $(a,v')$.
+The respective inequalities to check are
+\begin{align}
+ \sum_z\sum_{\mathcal P_z(v)}(aC_{v'})^q
+             &\le\lambda C_v^q &&(B),\label{eq:Bu}\\
+ \sum_z\left(\sum_{\mathcal P_z(v)}aC_{v'}\right)^q
+             &\le\lambda C_v^q &&(M).\label{eq:Mu}
+\end{align}
+At high slopes use singleton pieces. A diagonal state has only the
+successor $(d-1,d-1)$ on zero. An interior state has at most two
+ordinary successors, one per input bit, except for a possible extra
+diagonal successor $(d+1,d+1)$ when $2k+z=d+1$. This exceptional
+equality occurs for at most one bit. The interface and tail tests are
+\[
+ \max_{k<33} C_{33,k}\le c,\quad C_{33,33}\le4(2/3)^{33},\quad
+ (3/2)^q\le\lambda,\quad
+ (c+4(2/3)^{34})^q+c^q\le\lambda c^q,\qquad c=1/100 .
+\]
+These imply both inequalities for every remaining slope.
+
+We claim $W_v(p)^{1/q}\le C_* C_v\lambda^{p/q}$ for all $p$.
+Choose $C_*$ at time zero, possible since all high singleton states
+have zero terminal output. For $B$ use the bound of a maximum of
+$q$th powers by their sum. For $M$ apply Minkowski's inequality to
+the future words after each fixed first bit. Equations
+\eqref{eq:Bu}--\eqref{eq:Mu} give the induction. At the root,
+$P_X(q)\le\log_2\lambda$, so $S_X(1/4)\le\log_2\lambda-25/64$.
+
+\subsection{Lower bounds for all supporting slopes}
+Remove pieces going to slope 34. For $B$ choose at most one remaining
+piece for each vector and input bit, with this choice fixed throughout
+the proof. For $M$ use all remaining pieces. Retain just the vertices
+having some directed path to a vector with nonzero terminal output.
+The root is retained. For $q\ge1$ give each edge weight $a^q$ and sum
+parallel edges into a matrix $A(q)$. Put
+\[
+ \Lambda(q)=\limsup_{p\to\infty}
+       \big((A(q)^p\mathbf1)_{\rm root}\big)^{1/p},\qquad
+ G(q)=\log_2\Lambda(q)-q/4 .
+\]
+At each step $W(p+1)\ge A(q)W(p)$ on the retained graph.
+For $B$ keep the selected term. For $M$ use $(\sum x_i)^q\ge\sum x_i^q$.
+Every retained vector has $W_v(j)\ge1$ for some $0\le j\le40$, as
+checked by reverse reachability. Consequently
+\begin{equation}\label{eq:finish}
+ (A(q)^p\mathbf1)_{\rm root}
+        \le \sum_{j=0}^{40} W_{\rm root}(p+j).
+\end{equation}
+The sum allows different completion lengths, including the parity
+constraint. Since $W_{\rm root}(2n)=Z_{X,n}(q)$ and odd lengths give
+zero, it follows that $\log_2\Lambda(q)\le P_X(q)$. Each row sum
+at the root after $p$ steps is a sum of exponentials of linear
+functions of $q$, so H\"older's inequality and the upper limit give
+convexity of $G$. The positive lower bounds below also ensure paths
+of arbitrary lengths. Hence \eqref{eq:leg} gives
+$S_X(1/4)\ge\inf_{q\ge1}G(q)$.
+
+For three consecutive integers $p$ the program constructs positive
+integer columns $h$, one per sample, and checks
+\[
+            (L_p/H_0)h\le A(p/200)h\le(R_p/H_0)h,\qquad H_0=10^{11}.
+\]
+Iteration and comparison of $h$ with the all-ones vector bound
+$\Lambda(p/200)$ between the same two scalars. The table gives one
+run. In each row $R_p=L_p+1$. The upper-bound column uses the
+untruncated estimates of the preceding subsection.
+\begin{center}
+\small
+\begin{tabular}{lrrcrr}
+\toprule
+Spectrum & Stored & Retained & $H_0\lambda$ & $p$ & $L_p$\\
+\midrule
+$F$&21608&21565&210747654124&310&210238434335\\
+   &&&&311&210420055305\\
+   &&&&312&210602797986\\
+\midrule
+$f$&27735&27692&212457731567&312&211954538829\\
+   &&&&313&212137929909\\
+   &&&&314&212322381449\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+To see how the three samples suffice, denote the enclosing intervals
+for $2^{800G(p/200)}$ in increasing sample order by $[a_0,a_1]$,
+$[b_0,b_1]$ and $[c_0,c_1]$. Their endpoints are the 800th powers
+of the two scalar bounds divided by $2^p$. One verifies
+$\min(a_0,c_0)>b_1$. Convexity bounds $G$ outside the sample interval
+from below by its nearer endpoint value. In each half of the interval,
+extend the secant of the other half. Equal spacing gives
+\[
+       2^{800G(q)}\ge J:=b_0^2/\max(a_1,c_1)\qquad(q\ge1).
+\]
+For $(T_-,T_+)=(6845,6849)$ and $(6937,6966)$ respectively the exact
+tests are $J^{25}>2^{2T_-}$ and
+$\lambda^{40000}<2^{4T_++15625}$. Together these prove
+\eqref{eq:quarter}.
+
+For reproducibility, floating-point iterations only propose vectors
+or select available edges. In the upper test all costs are in common
+integer units, and $x^{25/16}$ is enclosed using the integer
+sixteenth root of $x^{25}$. For the lower test the integer 200th
+root of $a^p10^{5600}$ encloses $10^{28}a^{p/200}$ to one unit.
+Every root is checked by powering back. All comparisons after the
+proposals are integer or rational comparisons, including the tail
+conditions and both secant tests. The associated verification record
+and source are part of this draft.
+
+\subsection{A numerical enclosure for the critical parameter}
+A separate calculation in \texttt{critical.py} gives
+\[
+ 1.0724<\log_2(2103/1000)\le q_c<\log_2(2149/1000)<1.1037.
+\]
+Here are the certificate details. In the $B$ construction every
+multiplier is $2^j$, so the edge weights are exactly $z^j$ at
+$z=2^q$. A different dictionary is used. Starting with singletons
+through slope $259$ and normalized vectors through depth $14$,
+the program adds selected successors with all slopes below $32$.
+It verifies the resulting $134451$ vectors and $304702$ pieces
+directly by \eqref{eq:step}, omitting only steps to slope $260$
+in this finite check. Search choices need no optimality property.
+
+At $z=2103/1000$ use every piece, bounding the maximum by a sum.
+Restore all high slopes, always splitting into singletons at slopes
+at least $33$. Write $A$ for the resulting infinite matrix, so
+$W(p+1)\le A W(p)$. The program certifies a nonnegative left
+vector $h$ with $h_{\rm root}>0$ and $h^T A\le2 h^T$.
+Take $h_{d,k}=1$ at slopes $d\ge33$. Each such column has only
+two incoming singleton edges, both of multiplier one, from
+\[
+         (d-1,\lfloor k/2\rfloor),\qquad
+         (d+1,\lfloor(k+d+2)/2\rfloor).
+\]
+This follows by inverting \eqref{eq:step}, with the bit fixed by
+parity. No nonsingleton vector reaches these columns. The finite
+test checks all $101082$ remaining columns including the incoming
+unit contribution at slope $32$, and $h_{32,k}\le1$. Since $W(0)$
+has finite support, nonnegative summation yields
+$h^T W(p)\le2^p h^T W(0)$. Thus $P_B(q)=1$.
+
+At $z=2149/1000$ choose at most one piece per bit and discard high
+slopes as in the finite lower bound. The retained $134016$ vertices
+admit completions of lengths at most $272$. The certificate gives
+$h\ge0$, $h_{\rm root}>0$ and $Ah\ge(2+10^{-7})h$ for this selected
+matrix. Apply \eqref{eq:finish} with $272$ in place of $40$ and use
+$\mathbf1\ge h/\|h\|_\infty$. The growth rate per bit is strictly
+larger than two. Both linear inequalities are checked in integers
+after clearing denominators, as are the two outer logarithmic
+bounds by taking powers of order $10000$.
+
+\section{Abscissas, occupation measure and simultaneous spectra}\label{sec:absc}
+Here we allow arbitrary abscissas, including all orientations of
+excursions. This distinguishes the dimension of a typical fibre from
+the largest local covering rate inside that fibre. It also gives a
+way to measure how the occupation measure varies from point to point.
+
+Let $\nu=T_*\mathrm{Leb}_{[0,1]}$. Write $\underline d_\nu(y)$ and
+$\overline d_\nu(y)$ for the lower and upper limits of
+$\log\nu(B(y,r))/\log r$ as $r\downarrow0$.
+Use $\underline{\dim}_{\rm B}$ and $\overline{\dim}_{\rm B}$ for
+lower and upper box dimension, and $\dim_{\rm P}$ for packing
+dimension. Box dimensions use the lower and upper exponential
+covering rates on a fixed grid, equivalently the lower and upper
+limits of $\log N_r/\log(1/r)$ for the minimum number $N_r$ of
+length-$r$ intervals covering the set. We use the countable-cover
+characterization of packing dimension \cite[(3.1)]{Fal}, the
+infimum over countable covers of the supremum of upper box dimensions.
+
+\begin{theorem}\label{thm:abs}
+For every $0\le t\le1/2$ and any of Hausdorff, packing, lower box
+or upper box dimension $\mathcal D$,
+\[
+ \dims\{x:\mathcal D L(T(x))\ge t\}
+        =\dims\{x:\mathcal D L(T(x))=t\}=f(t)+t .
+\]
+For Lebesgue almost every $x$, $L(T(x))$ has upper box dimension zero,
+Assouad dimension $1/2$ and continuum many uncountable local classes.
+The measure $\nu$ has pointwise dimension one almost everywhere
+with respect to itself.
+\end{theorem}
+
+In particular this proves the assertion of
+\cite[Conjecture 1.3]{G} and answers \cite[Section 15, Question 2]{Lag}
+affirmatively. For \cite[Section 8, Question 1]{LM}, the expected
+number of classes in the fibre sampled by a uniform abscissa is
+infinite. Here counts take the value $+\infty$ for infinite
+families and one may use completed Lebesgue measure.
+Almost sure uncountability of the fibre was known. Singularity of
+$\nu$ was also known \cite[Theorem 1.1 and Corollary 1.2]{AS}.
+The following more detailed statement includes the first assertion
+of Theorem~\ref{thm:abs}.
+
+For $0\le a\le b\le1/2$ say that a set $K$ realizes $(a,b)$ if
+\[
+ \dims K=\underline{\dim}_{\rm B}K=a,\qquad
+ \dim_{\rm P}K=\overline{\dim}_{\rm B}K=b.
+\]
+\begin{theorem}\label{thm:joint}
+In each row of the table the specified set of parameters has
+Hausdorff dimension $S(b)$ and packing dimension $S(a)$.
+\begin{center}
+\small
+\begin{tabular}{p{.69\linewidth}l}
+\toprule
+Condition on the parameter & $S(t)$\\
+\midrule
+$x\in\Om$, its local class realizes $(a,b)$ & $H(t)$\\
+$x\in[0,1]$, its local class realizes $(a,b)$ & $H(t)+t$\\
+$y\in Y$, some uncountable local class realizes $(a,b)$ & $F(t)$\\
+$y\in Y$, $L(y)$ realizes $(a,b)$ & $f(t)$\\
+$x\in[0,1]$, $L(T(x))$ realizes $(a,b)$ & $f(t)+t$\\
+\bottomrule
+\end{tabular}
+\end{center}
+In the first two rows one may require uncountability.
+In the third one may require continuum many realizing classes and
+all classes to have lower and upper box dimensions at most $a,b$
+respectively. In each of the last two rows the same dimensions hold
+if the fibre condition is replaced by, or combined with,
+\[
+             \underline d_\nu(y)=1-b,\qquad
+             \overline d_\nu(y)=1-a ,
+\]
+where $y=T(x)$ in the last row. One may moreover require continuum
+many uncountable classes and Assouad dimension $1/2$ of the fibre.
+The formulas hold in every nonempty relatively open interval of
+the parameter domain.
+\end{theorem}
+
+\subsection{Unfinished paths and a uniform covering bound}
+For a length-$n$ base-four word $v$ let $I_v$ be its half-open
+height cell and $C(v)$ the number of length-$2n$ binary prefixes
+of abscissas mapping into that cell. Use all ones at the abscissa
+one. We have
+\begin{equation}\label{eq:unfinished}
+             C(v)\le 2\sum_{k=0}^{n}(2n-2k+1)M_k(v|k)
+                   \le C_0\,2^n .
+\end{equation}
+Indeed fix the last return at or before time $2n$, say at $2k$,
+allowing time zero. The balanced prefix gives the factor $M_k$.
+Reflect the unfinished part to positive slope at cost at most two.
+A reflected tail need not be the canonical binary expansion.
+The identity \eqref{eq:cell} holds on the closed cell, including
+tail value one. The same bound holds when both expansions of each
+dyadic abscissa are counted, since the argument counts finite
+words and uses only the closed-cell identity.
+
+For the unfinished segment use the bit state $(d,h_*)$, with $d$
+the current slope and $h_*=\lfloor2^j y\rfloor-h(w)$ at a prefix
+$w$ of length $j$, after reflection if needed. A real continuation
+requires $0\le h_*\le d$ by \eqref{eq:cell}. On the next vertical
+bit $z$ the possible children are
+\[
+              (d+1,2h_*+z),\qquad(d-1,2h_*+z-d-1).
+\]
+At a split $2h_*+z=d+1$, so one child is diagonal. At a positive
+diagonal state $(d,d)$ at most one feasible child avoids a return,
+and any such child is again diagonal. Indeed for $d\ge2$ only the
+down-step with $z=0$ can survive, and for $d=1$ only the up-step
+with $z=0$ can survive without returning. Thus at every split one
+branch has at most one continuation of the required length.
+Induction bounds the number of unfinished prefixes by one plus
+their length. Summing and using $M_k\le2^k$ proves
+\eqref{eq:unfinished}.
+
+In fact there is an absolute $C$ such that every fibre satisfies
+\begin{equation}\label{eq:assouad}
+       N_r(L(y)\cap B(x,R))\le C(R/r)^{1/2}
+                       \qquad(0<r<R\le1).
+\end{equation}
+To prove this consider any fixed horizontal prefix. At slope zero
+we can start again at the root, obtaining $O(2^{m/2})$ extensions
+of length $m$ by \eqref{eq:unfinished}, rounding $m$ up to even.
+For negative slope reflect the whole abscissa, taking the complementary
+expansion, and use the closed-cell convention. At positive slope
+there are at most $m+1$ extensions with no return. A first return
+at additional step $j$ has at most $j$ prefixes before its final
+forced step, followed by at most $C2^{(m-j)/2}$ extensions. The
+sum over $j$ is $O(2^{m/2})$ uniformly in the initial state.
+The ball meets a bounded number of binary cells of length comparable
+to $R$, and one extends to cells of length between $r/2$ and $r$.
+This proves the estimate. The Assouad dimension is the infimum of
+the exponents for which such a uniform estimate holds on the set.
+Thus every fibre has Assouad dimension at most $1/2$.
+
+\subsection{Moments and pointwise dimensions}
+The $\ell^q$ norm over $v$ of $M_k(v|k)$ is
+$(4^{n-k}Z_{M,k}(q))^{1/q}\le4^{nP_M(q)/q}$ for $q\ge1$.
+Let $C^*(v)$ be the sum of $C$ over the given cell and its two
+neighbours, with zero outside the grid. Hence
+\[
+       \sum_v C^*(v)^q\le [6(2n+1)(n+1)]^q\,4^{nP_M(q)} .
+\]
+By the balanced cell identity,
+$4^{-n}M_n(v)\le\nu(I_v)\le4^{-n}C(v)$.
+Indeed the interiors of the balanced horizontal cells of code $v$
+map entirely into $I_v$. Consequently
+\begin{equation}\label{eq:nuq}
+ -\lim_n \frac1n\log_4\sum_{\nu(I_v)>0}\nu(I_v)^q
+       =\begin{cases}q-P_M(q)&q\ge1,\\ q-1&q\le1.\end{cases}
+\end{equation}
+For the second line, every positive cell meets $Y$ in length at
+least $(2/3)4^{-n}$ since the endpoint $2/3$ repeats the digit two.
+Take a preimage of the midpoint of this intersection. By
+\eqref{eq:cell} a horizontal cell of binary length
+$j=2n+\lceil\log_2(n+1)\rceil+6$ containing it has image diameter
+at most $(j+1)2^{-j}<4^{-n}/3$. Thus every such height cell has
+mass at least $c4^{-n}/(n+1)$. There are $\asymp4^n$ of them.
+This gives the lower bound for the sum for $0\le q\le1$ and the
+upper bound for $q<0$. Jensen's inequality gives the other bounds.
+
+Write $v_n=v_n(y)$ for the cell containing $y$ and $N_n^*(y)$ for
+the number of length-$2n$ binary prefixes in $L(y)$. We have
+\[
+ \nu(B(y,4^{-n}))\le4^{-n} C^*(v_n),\qquad
+ \nu(B(y,(2n+1)4^{-n}))\ge 4^{-n}N_n^*(y).
+\]
+The second inequality counts entire horizontal cells meeting the
+fibre, using \eqref{eq:cell}. Monotonicity interpolates between
+successive radii in either sequence, whose logarithms are
+asymptotic to $-n\log4$. The prefix counts give the same exponents
+as covering numbers since intervals meet boundedly many grid cells.
+In particular both pointwise dimensions are in $[1/2,1]$, and
+\begin{equation}\label{eq:localmeasure}
+ \begin{split}
+ \overline{\dim}_{\rm B}L(y)
+ &\le 1-\underline d_\nu(y)
+ \le\limsup_n n^{-1}\log_4 C^*(v_n),\\
+ \underline{\dim}_{\rm B}L(y)
+ &\le 1-\overline d_\nu(y)
+ \le\liminf_n n^{-1}\log_4 C^*(v_n).
+ \end{split}
+\end{equation}
+
+\subsection{Two kinds of exceptional sets}
+Fix $0<d<1/2$. For each row in Theorem~\ref{thm:joint} we construct
+families of level-$n$ cells numbering at most
+$4^{nS(d)+O_d(\log(n+1))}$.
+In the last two rows use the height cells with
+$C^*(v)\ge4^{nd}$ and their horizontal preimages, covered by all
+the possible length-$2n$ horizontal prefixes. The moment estimate
+with the supporting parameter $q$ of $f$ at $d$ gives the desired
+bounds. In detail, the count of height cells is at most
+$4^{-ndq}\sum_v C^*(v)^q$, and the number of horizontal prefixes is
+at most $4^{-nd(q-1)}\sum_v C^*(v)^q$. The respective exponents
+are $f(d)$ and $f(d)+d$ by \eqref{eq:leg}.
+
+For an individual local class its lower and upper box dimensions
+are the lower and upper limits of $R(j)/j$ by the prefix counts in
+Lemma~\ref{lem:basic}. Its packing dimension equals the upper limit.
+Indeed each level-$j$ prefix has mass at most $2^{-R(j)}$ for the
+uniform sign measure, so every subset of positive outer mass has
+at least the same upper box dimension. Apply the countable-cover
+characterization. The formulas also hold for finite classes.
+It suffices to take even $j$ in the limits.
+
+For the third row use height words with
+$\max_{0\le k\le n} B_k(v|k)\ge4^{nd}$. The sum of the $q$th powers
+of these maxima over all words is bounded by
+$(n+1)4^{nP_B(q)}$, by summing over $k$ and leaving the last digits
+free. Optimization as above gives $F(d)$. Whenever a class has
+$R(2n)\ge2nd$, its last return up to that time supplies a qualifying
+prefix. For the first two rows take the horizontal prefixes with
+$R(2n)\ge2nd$, folding only for the first row. For their last
+return at $2k$, write $r=R(2k)$. At most $4^{n-k} b_{k,r}$ prefixes
+occur in the first row for this choice and at most
+$4^{n-k}2^r b_{k,r}$ in the second. For either corresponding $S$,
+\[
+            n-k+k S(r/(2k))\le n S(r/(2n))\le n S(d)
+\]
+by concavity and decrease. Proposition~\ref{prop:H} and summation
+over $k,r$ give the bounds.
+
+Each $S$ in the table is continuous and strictly decreasing.
+For the sums with $t$, this follows from the interior derivatives
+strictly below $-1$ for $H$ and $f$.
+The set covered infinitely often has Hausdorff dimension at most
+$S(d)$ by summing diameter powers. The set covered at every
+sufficiently large level has packing dimension at most $S(d)$,
+by a countable union over starting levels, using upper box dimension
+on each member of the union. Take $d\uparrow b$ in the first case
+and $d\uparrow a$ in the second. A zero threshold uses the ambient
+bound. The defining conditions imply the corresponding coverage,
+by \eqref{eq:localmeasure} for the last two rows. This proves all the
+upper bounds. For example an upper box dimension strictly larger
+than $b$ uses an infinitely-often cover for some rational $d>b$.
+A lower box dimension strictly larger than $a$ uses an eventual
+cover for some rational $d>a$.
+
+\subsection{A single construction for all pairs}
+For an independent uniform product as in \eqref{eq:product}, its
+support has Hausdorff and lower box dimensions given by the lower
+limit there, and packing and upper box dimensions given by the upper
+limit. The block-end counts and the negligible length of the next
+block give the box dimensions. Each subset of positive outer
+product mass meets at least a fixed positive proportion of the
+block-end cells, up to a fixed factor for endpoints. This gives the
+packing assertion by the countable-cover characterization and proves
+that sets of smaller packing dimension have zero outer mass.
+The corresponding fact for Hausdorff dimension was proved after
+\eqref{eq:product}.
+
+Take thresholds $t_i$ alternating between $a$ and $b$ on successive
+long stages, with the $j$th stage ending at $i=2^{2^j}$, $j\ge1$.
+Start at $i=1$. At each $i$ append to the free block of semilength
+$i$ the marker of Section~3 and then $\lfloor\sqrt i\rfloor$
+copies of \w{01} in horizontal coordinates, of height digit \w{2}.
+The total inserted length is negligible compared with $\sum_{i\le n}i$.
+Each stage dominates all previous ones at its end. Thus if each
+free block contributes $i\,S(t_i)+o(i)$ to the base-four logarithm
+of the number of choices, the lower and upper limits of the
+normalized sum are $S(b)$ and $S(a)$. At intermediate stages the
+ratios are weighted averages up to an error tending to zero.
+Each new block has length negligible compared with all preceding
+lengths, so the product formulas apply.
+
+In the first two rows take every nonnegative balanced word with
+$r_i=\max(1,\lceil 2i t_i\rceil)$ returns. Also allow all signs for
+the second row. Use a fixed marker $A$. The counts are
+$b_{i,r_i}$ and $2^{r_i}b_{i,r_i}$. The return ratios have lower
+and upper limits $a,b$ at all times, proving both assertions.
+
+In the third row use the qualifying $B$ codes at $t_i$. For each
+chosen code take a maximizing representative. Every sequence of
+marker choices $A,A'$ gives a class with lower and upper return
+ratios at least $a,b$ respectively. Different choices give different
+classes. Remove the heights for which any class has upper box
+dimension greater than $b$ or lower box dimension greater than $a$.
+The first exceptional set lies in a countable union of sets of
+Hausdorff dimensions strictly less than $F(b)$ by the preceding
+subsection. The second lies in a countable union of sets of packing
+dimensions strictly less than $F(a)$. An impossible excess at $1/2$
+is omitted. Both sets have outer measure zero for the height
+product. The remaining heights have the asserted dimensions.
+
+In the fourth row use the qualifying $M$ codes. In the fifth above
+each code take exactly $\lceil 4^{it_i}\rceil$ different signed words
+realizing it and use the fixed horizontal marker $A$. This gives
+the required exponents for the two products, and the horizontal
+product projects to the uniform height product since the number
+of choices above each code is constant at that step.
+For each fixed height the selected horizontal words form a product
+with Hausdorff dimension $a$ and packing dimension $b$. They belong
+to the entire fibre. In addition, varying the marker representatives
+above the same height gives continuum many uncountable classes.
+Remove the heights with $1-\underline d_\nu>b$ or
+$1-\overline d_\nu>a$. These exceptional sets again have outer
+measure zero for the height product by the infinitely-often and
+eventual estimates, respectively. Their preimages have zero outer
+mass for the horizontal product, by pulling back Borel null covers.
+Now \eqref{eq:localmeasure}, the fixed-height product and the
+inequalities $\dims\le\underline{\dim}_{\rm B}$ and
+$\dim_{\rm P}\le\overline{\dim}_{\rm B}$ give all the equalities.
+
+The inserted runs of \w{01} give Assouad dimension $1/2$.
+Indeed a run of $m$ such excursions inside a parent of length $R$
+gives $2^m$ signed subcells of length $R4^{-m}$ meeting one class.
+Intervals of that length meet at most three grid cells, giving the
+reverse bound to \eqref{eq:assouad} as $m\to\infty$.
+For localization prepend a fixed balanced word before deleting any
+exceptional set. One can place the corresponding cell inside any
+prescribed horizontal open interval by completing a long prefix,
+and inside any height interval as in Theorem~\ref{thm:full}.
+Use nonnegative completions in $\Om$ as in Proposition~\ref{prop:H}.
+Fixed prefixes preserve all the product estimates. This completes
+the proof of Theorem~\ref{thm:joint}.
+
+\subsection{Lebesgue typical abscissas}
+For $t>0$ the upper box threshold has the infinitely-often upper
+bound $f(t)+t$ on the abscissa axis. Taking $a=b=t$ supplies the
+matching equality sets, including at zero. Since $f(t)+t<1$ for
+$0<t\le1/2$, a countable union gives upper box dimension zero for
+the fibre through almost every abscissa. The identical cover excludes
+$1-\underline d_\nu(T(x))>0$ almost surely. Thus $\nu$ is exact
+dimensional of dimension one.
+
+Take fair independent binary digits. The first return at time
+$2k$ has probability $2C_{k-1}4^{-k}$, summing to one.
+Conditioning on each finite return prefix shows independence of the
+subsequent bits. There are infinitely many returns almost surely
+and the absolute excursions are independent and identically
+distributed. In disjoint groups of three, the chance of spelling
+$A=\w{001101001011}$ is fixed and positive, so almost surely this
+happens infinitely often. In the folded walk replace any subset
+of those occurrences by $A'$. The height is unchanged. The new
+walks return infinitely often and have distinct absolute walks,
+giving continuum many uncountable classes. Similarly, for each $m$
+the original walk almost surely has runs of $m$ consecutive
+excursions of length two in binary digits. Taking the countable
+intersection and varying their signs proves Assouad dimension $1/2$
+even for the local class of the sampled point. This proves
+Theorem~\ref{thm:abs}.
+
+
+\section{A single fibre can require packing dimension}
+For $K_y=\Om\cap L(y)$ and $E\subset K_y$ write $U(E)$ for the union
+of the corresponding local classes. Removing or adding the countable
+finite-return part will not affect any positive dimension below.
+
+\begin{prop}\label{prop:packing}
+If all classes represented in $E$ have dimension at most $s$, then
+\[
+                  \dims U(E)\le s+\dim_{\rm P}E .
+\]
+In every nonempty relatively open interval of heights there is a
+compact set of dimension $1/24$ on which
+\[
+ \dims L(y)=\tfrac14,\qquad
+ \max_{x\in K_y}\dims L_x^{\loc}=\tfrac5{24},\qquad
+ \dim_{\rm P}K_y=\tfrac1{24},\quad \dims K_y=0 .
+\]
+Thus the bound is sharp and replacing packing by Hausdorff dimension
+would fail.
+\end{prop}
+\begin{proof}
+Use the characterization of packing dimension by countable covers
+with upper box dimension \cite[(3.1)]{Fal}. Write $d=\dim_{\rm P}E$.
+For $\eps>0$ cover $E$ by countably many subsets of upper box
+dimension at most $d+\eps$. In each subset at all large $n$ there
+are at most $2^{n(d+2\eps)}$ length-$n$ prefixes. At those prefixes
+having $R(n)\le(s+\eps)n$ allow all orientations of the excursions
+and the possible unfinished part. This gives at most
+$2^{1+n(d+s+3\eps)}$ signed prefixes. Every desired point is covered
+infinitely often, by Lemma~\ref{lem:basic}. Sum the diameter powers,
+take the countable union and send $\eps$ to zero.
+
+For sharpness use the three base-four pieces
+\[
+           D=\w{22200200000},\qquad E_0=\w{2},\qquad Q=\w{20}.
+\]
+We show that any nonnegative path returning infinitely often over a
+concatenation of these pieces must return at all piece boundaries.
+Here is a finite backwards check. At even times use the state $(d,k)$
+of \eqref{eq:step}, now with $d,k$ both even. The second coordinate
+is even after each digit by \eqref{eq:h} and the even vertical digit.
+Inverting one base-four step from $(e,h)$ at digit $c$ gives, in
+order of horizontal pairs \w{00}, \w{01}, \w{10}, \w{11},
+\[
+ \left(e-2,\tfrac{h-c}{4}\right),\
+ \left(e,\tfrac{h-c+e+2}{4}\right),\
+ \left(e,\tfrac{h-c+2e+2}{4}\right),\
+ \left(e+2,\tfrac{h-c+3e+8}{4}\right).
+\]
+Keep only even states with $0\le k\le d$ and require $d\ge1$ for
+\w{10}. Starting with weight one at $(0,0)$, read any nonempty
+prefix backwards, multiplying by $z$ when the destination $e$ is zero
+and adding at common predecessors. The following table gives all
+intermediate support sizes, with the final support in each row
+exactly $\{(0,0)\}$. Here $D_j^*$ denotes the first $j$ digits of $D$.
+\begin{center}
+\small
+\begin{tabular}{lll@{\qquad}lll}
+\toprule
+Prefix & Sizes & Weight & Prefix & Sizes & Weight\\
+\midrule
+$E_0$ & 1 & $z$ & $D_6^*$ & 112221 & $z^4$\\
+$Q$   & 11 & $z$ & $D_7^*$ & 1112221 & $z^4$\\
+$D_2^*$ & 11 & $z^2$ & $D_8^*$ & 12223321 & $z^4$\\
+$D_3^*$ & 111 & $z^3$ & $D_9^*$ & 123223321 & $z^4$\\
+$D_4^*$ & 1111 & $z^3$ & $D_{10}^*$ & 1234445321 & $z^4$\\
+$D_5^*$ & 12221 & $z^3$ & $D$ & 12346766321 & $2z^4$\\
+\bottomrule
+\end{tabular}
+\end{center}
+For $D$ the two nonnegative words are
+\[
+ \w{0101001011001010101011}\qquad\w{0101010000000011111111}.
+\]
+Each has code integer $2754560$ and four returns. For $E_0,Q$ they
+are respectively \w{01} and \w{0011}. Given any return inside a piece
+or at its end, the row for the corresponding prefix forces a return
+at its beginning. Repeating backwards proves the assertion for every
+earlier piece, and arbitrarily late returns prove it at all boundaries.
+The converse follows from \eqref{eq:cell}.
+
+At stage $i\ge1$ use $2^{i^2}$ blocks of half-length 12.
+For odd $i$ choose independently $DE_0$ or $E_0D$ at each block.
+For even $i$ choose independently $Q^6$ or $E_0^{12}$.
+The height set is compact of dimension $1/24$ by \eqref{eq:product}.
+For any such height, each odd-stage block gives two representatives,
+each with five returns, and $64$ signed words. An even-stage block
+gives a single representative with six or twelve returns and
+$64$ or $4096$ signed words. At each stage end the latest stage
+dominates all previous lengths. Hence all infinite-return classes
+have dimension $5/24$, and the whole fibre has dimension $6/24$ by
+\eqref{eq:product} and countability of the remainder.
+At even stage ends the representatives have zero lower exponential
+growth rate, so their Hausdorff dimension is zero. At all scales
+their upper box dimension after discarding the countable part is at
+most $1/24$, since there are at most two choices per block.
+The proved packing inequality gives the opposite bound.
+
+Finally prefix a balanced word of length $2h$ to localize the example.
+For any representative over the new height, at time $2h$ the state
+coordinate $k$ equals the difference of two endpoint integers of
+length $2h$. Both are even, by \eqref{eq:h} at the last step.
+The backwards argument still applies, so every infinite-return path
+returns at the prefix boundary. There are only finitely many possible
+prefixes. This proves that all four dimensions are unchanged.
+\end{proof}
+
+\section{Separation near the largest dimension}\label{sec:end}
+The two gaps in \eqref{eq:strict} close at different rates. Their
+leading terms come from the two decompositions of the same marker.
+In this section $\log$ without a subscript denotes the natural logarithm.
+\begin{theorem}\label{thm:end}
+As $t\uparrow1/2$, writing $\delta=1-2t$ and
+$\alpha=\log_2(16/3)$, one has
+\begin{align*}
+ (\log 4)(H(t)-F(t))&=\delta^4-5\delta^5+12\delta^6+O(\delta^7),\\
+ (\log 4)(f(t)-H(t))&=\delta^\alpha-\delta^3
+                 -(\alpha+2)\delta^{\alpha+1}+o(\delta^{\alpha+1}).
+\end{align*}
+\end{theorem}
+
+\subsection{The largest coincidences}
+Call a base-four word ambiguous if it has two different decompositions
+into positive excursion codes. Write $m(v)=2^{-|v|}M_{|v|}(v)$ and
+$m(\varnothing)=1$. A list of positive excursions of lengths
+$\ell_1,\ldots,\ell_k$ contributes $\prod_i2^{1-\ell_i}$ to $m$.
+Lengths in this section count pairs of bits. A common cut is an
+internal position between digits at which all decompositions return.
+
+\begin{lemma}\label{lem:big}
+The following table gives all ambiguous words with no common cut
+and $m(v)>11/128$. The decompositions shown are exhaustive.
+\begin{center}
+\small
+\begin{tabular}{cccc}
+\toprule
+Word & First list & Second list & $m$\\
+\midrule
+\w{202200}  & \w{2|02200}  & \w{20|2|200}  & $3/16$\\
+\w{2020200} & \w{2|020200} & \w{20|20|200} & $3/32$\\
+\w{2021200} & \w{2|021200} & \w{20|2|1200} & $3/32$\\
+\w{2021320} & \w{2|021320} & \w{20|2|1320} & $3/32$\\
+\w{2022000} & \w{2|022000} & \w{20|2|2000} & $3/32$\\
+\w{2002200} & \w{20|02200} & \w{200|2|200} & $3/32$\\
+\bottomrule
+\end{tabular}
+\end{center}
+All ambiguous words with $m(v)>11/128$ have a decomposition
+using only excursions of length at most six, and so do all their
+other decompositions.
+\end{lemma}
+\begin{proof}
+Every excursion of length at least two ends with digit zero.
+Its last two binary steps are \w{11} from slope two, sending the
+height integer $h$ to $4h+8$. Trailing twos and leading twos not
+immediately followed by a zero are forced singletons, by
+Lemma~\ref{lem:max}. Removing them preserves $m$ and ambiguity.
+A word ending in \w{1} or \w{3} is impossible.
+
+We establish a more precise assertion by induction on the length.
+For nonempty words ending in zero one has $m\le1/2$,
+and $m\le1/4$ except for $\w{2}^k\w{0}$, $k\ge1$, of weight $1/2$
+with a unique decomposition. After stripping the forced twos,
+the only ambiguous words with $m>11/128$ are the six in the table
+and
+\[
+       \w{202200}\,\w{2}^k\w{0}\quad(k\ge1),\qquad
+       \w{20}\,\w{2}^i\w{202200}\quad(i\ge0).
+\]
+Both additional families have weight $3/32$ and a common cut
+separating the marker from the rest.
+
+We give details of the short checks used below. To generate $V_\ell$
+take $\w{0}u\w{1}$ with $u$ nonnegative balanced of $2\ell-2$ bits,
+and apply \eqref{eq:h}. Equivalently generate the interior words
+from the empty word by $\w{0}u_1\w{1}u_2$ with the two semilengths
+summing to $\ell-2$. For $\ell=1,\ldots,7$ the counts are
+$1,1,2,5,14,42,132$. Test decompositions by \eqref{eq:rec}, deleting
+each possible first excursion. This gives the six rows displayed.
+Up to length six the only excursions beginning with \w{120}
+are $\w{120}\w{0}^i$. Those beginning with \w{0} but not \w{03}
+are
+\[
+   \w{02200},\quad\w{012000},\quad\w{020200},\quad
+   \w{021200},\quad\w{021320},\quad\w{022000}.
+\]
+At length five the other two with initial zero are \w{03200}
+and \w{03320}. None of length at most six begins with \w{00}.
+
+For convenience, a suffix \w{2}, \w{20}, \w{120}, \w{22200} or
+\w{202200} preceded by an even digit or the start forces a return
+at its beginning. Use the inverse steps of Section~12, now retaining
+$k$ with the parity of the preceding vertical digit by \eqref{eq:h},
+even at the start. Here are the successive sets in reverse order,
+writing $dh$ for the pair $(d,h)$ only in this display:
+\[
+\begin{array}{c|llllll}
+\w{2}&00\\
+\w{20}&22&00\\
+\w{120}&22&21&00\\
+\w{22200}&22&22,44&00,42&00,20&00\\
+\w{202200}&22&22,44&00,42&00,20&00,22&00
+\end{array}
+\]
+In particular $m(\w{0}^j\w{2}^k\w{0})=0$ for $j,k\ge1$,
+since removal of the forced final \w{20} leaves only initial zeros
+and trailing twos.
+
+For a word of length $n$ ending in zero the contribution from
+first excursions of length at least $s\le n$ is at most
+\[
+         \tfrac12\sum_{\ell=s}^{n-1}2^{1-\ell}+2^{1-n}
+                      =2^{1-s}
+\]
+by the inductive bound on each nonempty suffix. If $n<s$ it is zero.
+For initial \w{0} and \w{00} use $s=5,7$ to obtain $1/16,1/64$.
+For initial \w{1} use $s=3$ to obtain $1/4$. To refine the last
+bound, a suffix after a first candidate of length three or four
+equal to $\w{2}^k\w{0}$ gives unique decoding by the forced cut
+at the final \w{20}. In these cases the digit before the suffix
+is zero. Words of at most four digits are unambiguous by the short
+lists. For longer words starting with \w{1}, excluding the unique
+suffix cases just treated, consider three cases.
+\begin{enumerate}[label=(\roman*)]
+\item Without prefix \w{120}, the contribution from a length-four
+prefix is at most $1/128$ if the next digit is zero, and at most
+$1/32$ otherwise. Add at most $1/16$ in the former case or $1/32$
+in the latter, since length five cannot end in a nonzero digit.
+\item With prefix \w{120} followed by a nonzero digit there are no
+length-four through length-six terms. The total is at most
+$1/16+1/64$.
+\item With prefix \w{1200}, a fifth digit zero gives at most
+$1/256+1/128+1/16$, using the initial \w{00} bound for the suffix
+after \w{120}. A nonzero fifth digit gives at most
+$1/64+1/32+1/32$.
+\end{enumerate}
+All these bounds are below $11/128$.
+
+We can now assume the word is $\w{2}\w{0}^a w$, where $a\ge1$ and
+$w$ is empty or begins with a nonzero digit and ends with zero.
+Each $\w{2}\w{0}^j$ occurs by the word $\w{0}(\w{01})^j\w{1}$. Hence
+\[
+ m(\w{2}\w{0}^a w)=2^{-a}m(w)+\sum_{j=1}^a2^{j-a}m(\w{0}^j w).
+\]
+If $w$ is empty or $\w{2}^k\w{0}$, $k\ge1$, all summands in the
+sum vanish, giving a unique decomposition. Otherwise $m(w)\le1/4$,
+so the whole weight is at most
+\[
+       2^{-a-2}+2^{1-a}/16+(2-2^{2-a})/64.
+\]
+This is at most $1/4$ for all $a$ and below $11/128$ for $a\ge3$.
+
+If $m(w)>1/8$, induction gives two possibilities.
+An ambiguous $w$ must be $\w{2}^i\w{202200}$. The reverse table
+forces the cut before the marker, so $m(\w{0}^j w)=0$ for $j\ge1$.
+Only $a=1$ gives a weight above $11/128$, with the stated common cut.
+An unambiguous $w$ must have weight $1/4$, so it is of one of the forms
+\[
+       \w{2}^k\w{00}\ (k\ge1),\qquad
+       \w{2}^i\w{120},\qquad
+       \w{2}^i\w{20}\w{2}^l\w{20}\quad(i,l\ge0).
+\]
+The last two forms give $m(\w{0}^j w)=0$ for $j=1,2$ by removing
+forced suffixes. In the first form with $k\ge3$ remove \w{22200}.
+For $k=1,2$ the short lists give zero for these same terms
+except when $(j,k)=(1,2)$. That exception gives \w{202200} and
+\w{2002200} for $a=1,2$ respectively.
+
+Suppose then $m(w)\le1/8$. For $a=2$ the bound improves to
+$1/32+1/32+1/64$, so only $a=1$ remains. We need to bound
+$m(w)/2+m(\w{0}w)$. If $w$ starts with \w{3} its own weight is zero.
+Otherwise the only possible length-five prefix of $\w{0}w$ in $V$
+is \w{02200}.
+\begin{itemize}
+\item If $m(w)\le3/32$ and that prefix is absent, use $3/64+1/32$.
+If $w=\w{2200}u$, then $u$ is nonempty. For initial zero in $u$
+the bound is $3/64+1/256+1/32$. For initial nonzero it is
+$3/64+1/64+1/64$, since the length-six term is impossible and
+$m(u)\le1/4$ unless $u=\w{2}^k\w{0}$. That exception forces
+$m(w)=1/8$ by the reverse table.
+\item Otherwise induction and the powers of two for unique
+decompositions give $m(w)=1/8$, with a unique list. If
+$w=\w{2200}u$, its list has total $\sum(\ell_i-1)=3$. Removing the
+forced first \w{2}, the next excursion is \w{200} or \w{2000},
+since leaving a suffix starting in zero costs at least four.
+Thus $u=\w{0}$ or $\w{2}^k\w{0}$, giving \w{2022000} or the other
+common-cut family. In the latter case the final \w{20} forces the cut.
+\item In the remaining case $\w{0}w$ has no length-five excursion
+prefix. With no length-six prefix use $1/16+1/64$.
+If a length-six prefix has a nonempty suffix of weight at most
+$1/4$, use $1/16+1/128+1/64=11/128$. If that suffix is
+$\w{2}^k\w{0}$, the forced final \w{20} gives
+$m(\w{0}w)=1/64$. For length exactly six the displayed short
+list gives the three remaining possibilities
+$\w{020200},\w{021200},\w{021320}$ for $\w{0}w$.
+The word \w{022000} was handled above with prefix \w{02200}.
+The code \w{012000} has $m(w)=1/16$.
+\end{itemize}
+This closes the induction. The two common-cut families have
+precisely the marker choices with uniquely decoded surrounding
+words, proving also the length assertion.
+\end{proof}
+
+\begin{cor}\label{cor:counts}
+Among length-$n$ words with $M_n>B_n$ the two largest values of
+$m$ are $3/16$ and $3/32$ for $n\ge7$. Their counts are respectively
+$n-5$ and $(n-6)(n-2)$.
+\end{cor}
+\begin{proof}
+Pad the six table entries at either end by twos. This gives $n-5$
+and $5(n-6)$ words, respectively. The two extra common-cut families
+each have one stripped word at every length $8,\ldots,n$.
+Their paddings together add $(n-7)(n-6)$ words to the second count.
+Stripping is unique and the two families are disjoint, since the
+former ends in \w{20} and the latter ends in \w{00} before padding.
+\end{proof}
+
+\subsection{Pressure of the largest local class}
+Set $x=2^{-q}$ and introduce a length variable $s$. The list of
+all single excursions has normalized generating function
+\[
+ W(s)=\sum_{\ell\ge1}C_{\ell-1}x^{\ell-1}s^\ell
+                =V(xs)/x,\qquad W(s_0)=1,\quad s_0=1-x .
+\]
+The corresponding pressure without coincidences is
+$P_*(q)=q/2-\log_4 s_0$. For $X=B,M$ the radius of
+$\sum_n 2^{-nq}Z_{X,n}(q)s^n$ is
+$R_X=4^{q/2-P_X(q)}$. We only consider large real $q$.
+On a fixed neighbourhood of $s=1$, $W'(s)=1+O(x)$ uniformly.
+We use the elementary fact that lists of independent pieces with
+nonnegative weight series $J(s)$ have generating function
+$\sum_{r\ge0} J(s)^r$, whose positive convergence boundary is
+$J(s)=1$ whenever it occurs inside the convergence interval of $J$.
+
+For a lower bound on $B$ counts restrict to length at most seven.
+Delete every single excursion code starting with zero for which
+removing its initial zero leaves a decodable word. Denote the
+deleted set by $D$. The short recursion in the preceding proof gives
+the following data.
+\begin{center}
+\small
+\begin{tabular}{ccc}
+\toprule
+Length & Deleted & Remaining with initial \w{0} but not \w{03}\\
+\midrule
+5 & 1 & none\\
+6 & 5 & none\\
+7 & 18 & \w{0112200}, \w{0210200}, \w{0232000}\\
+\bottomrule
+\end{tabular}
+\end{center}
+For reproducibility the full check is to form $V_1,\ldots,V_7$ as
+above, put $D_0(\varnothing)=1$, and for a nonempty $v$ set
+$D_0(v)=\max_{v=pw,\ p\in V}D_0(w)$, with empty maximum zero.
+Test $D_0(w)$ for each $\w{0}w$ in the lists. In particular
+$\w{0032000}$ is deleted because $\w{032000}\in V_6$.
+Comparing proper
+prefixes in the same seven lists gives only extensions by zeros.
+In particular no remaining code begins with \w{00}. At a first
+discrepancy between two lists, the longer next code would consume
+one or more zeros of the next code in the shorter reading. It
+cannot consume two, and consuming one leaves either an initial
+\w{3} or the undecodable six-digit remainder of a displayed exception.
+For the latter check one must also exclude a code extending beyond
+that remainder. For \w{112200} no allowed prefix or length-seven
+extension is in the lists. For \w{210200} and \w{232000} one must
+first take a singleton \w{2}, leaving \w{10200} or \w{32000}.
+Neither has a code prefix or any extension in the lists.
+Thus these restricted lists decode uniquely. Their piece series is
+\[
+           W(s)-x^4s^5-5x^5s^6-18x^6s^7+O(x^7).
+\]
+
+For an upper bound use maximizing lists, breaking ties in favour of
+lexicographically larger sequences of excursion lengths. They avoid
+each adjacent pair $c,e$ for which $e\in D$ and
+$(|c|-1)+(|e|-1)\le6$. Indeed $c$ is then one of
+$\w{2},\w{20},\w{120},\w{200}$, and $c\w{0}$ is still a single
+excursion. Decode the remainder of $e$ after removing the first zero.
+This does not decrease the number of excursions and gives a longer
+first piece. The forbidden pairs have total series
+\[
+                  x^4s^6+6x^5s^7+25x^6s^8 .
+\]
+Here $1,6,25$ result from multiplying the counts $1,5,18$ by the
+initial counts $1,1,2$ and collecting equal powers. To see the
+convergence boundary let $U$ be the series of the four possible
+first members and $J$ the displayed forbidden-pair series. Group
+each run of first members with the next nonmember. Since no second
+member is a first member, the groups have series
+$(W-U-J)/(1-U)$, followed by a possible terminal run with series
+$1/(1-U)$. Thus the boundary is at $W-J=1$ provided $U<1$ there.
+In fact $U=s+xs^2+2x^2s^3$, so $1-U(s_0)=5x^3+O(x^4)$,
+and the root is $s_0+O(x^4)$.
+
+Both piece equations have the form
+$W(s)=1+x^4-2x^6+O(x^7)$ at their roots, by replacing $s$ by
+$s_0+O(x^4)$ in the subtracted terms. Since
+$W'(s_0)=1/(1-2x)$ with bounded second derivative nearby, the
+resulting upper and lower bounds give
+\[
+        R_B=s_0+x^4-2x^5-2x^6+O(x^7).
+\]
+Consequently
+\begin{equation}\label{eq:localend}
+       (\log4)(P_*(q)-P_B(q))=x^4-x^5-3x^6+O(x^7).
+\end{equation}
+
+\subsection{Pressure of the entire fibre}
+Put $E=(3/16)^q=x^\alpha$. We prove
+\begin{equation}\label{eq:wholeend}
+       (\log4)(P_M(q)-P_*(q))=E-x^3-2xE+o(xE).
+\end{equation}
+For a lower bound expand $m(v)$ by the first excursion. Taking
+the $q$th power gives at least the sum of the powers of the terms.
+For $v=\w{202200}w$ the additional gain is at least
+$\big(E-x^3-x^4\big)m(w)^q$. The two decompositions of the marker
+use distinct first excursions. For the five longer words in
+Lemma~\ref{lem:big} the same calculation gives
+$\big(xE-x^4-x^5\big)m(w)^q$ for each corresponding suffix $w$.
+Both credits are valid simultaneously. The only overlapping
+prefixes are \w{202200} and \w{2022000}. Their respective lists
+starting with \w{2} are disjoint because their second excursions
+differ, and those starting with \w{20} have different third
+excursions. The function $(a+b)^q-a^q-b^q$ is nondecreasing and
+superadditive in the pair $(a,b)$ for $q\ge2$, since its two
+partial derivatives are coordinatewise nondecreasing. Thus summing
+and iterating gives a coefficientwise lower bound by the list series
+with pieces
+\[
+              W(s)+(E-x^3-x^4)s^6+5(xE-x^4-x^5)s^7 .
+\]
+Its root at one is $s_0-E+x^3+3xE+o(xE)$ by Taylor expansion
+at $s_0$, giving an upper bound on $R_M$.
+
+For the reverse bound first restrict the lengths to
+$K=\lceil8q\rceil$, writing $m_K$ for the corresponding normalized
+weight. If there is no restricted decomposition set $m_K=0$. Split each
+nonempty word admitting a restricted decomposition at every internal position
+which is a cut in all its restricted decompositions. This gives
+pieces with no such internal cut. All decompositions of the
+individual pieces can be combined, so $m_K$ factors exactly into
+their weights. Ignoring restrictions between successive pieces can
+only increase the count.
+
+For a piece having only one decomposition, this decomposition must
+be a single excursion, already counted in $W$. For an ambiguous piece of weight $m_K>11/128$, the
+full weight is at least as large, hence by Lemma~\ref{lem:big}
+all full decompositions already satisfy the restriction. Consequently
+the word must be in the table. The total series for these pieces
+is $Es^6+5xEs^7$. All other ambiguous pieces contribute $o(xE)$ in
+total for $0\le s\le1$. Indeed each stretch of $K$ consecutive twos
+would force a cut after the first one. An excursion crossing this cut
+would have to end in zero, while its length bound forces it to end
+inside the run. Thus for $b$ digits different from two there are at
+most $K^{b+1}3^b$ possible pieces, by specifying the intervening runs.
+Their total contribution is at most
+\[
+       \sum_{b\ge1}K^{b+1}3^b
+                      \min(11/128,(9/10)^b)^q=o(xE).
+\]
+For $b<23$ use the first entry of the minimum. For $b\ge23$ the
+geometric series starts with a polynomial times $(9/10)^{23q}$,
+and $(9/10)^{23}<3/32$.
+
+It remains to pay for excursions longer than $K$. For a fixed word
+of length $n$, group its decompositions by the list $I$ of intervals
+occupied by long excursions. Write $a_I$ for the sum of normalized
+weights in this group, and $w_I=\prod_{\ell\in I}2^{-\ell/2}$,
+where each interval supplies its length with multiplicity. Then
+\[
+ m(v)^q\le (1+D_K)^{n(q-1)}
+                    \sum_I a_I^q w_I^{1-q},\qquad
+ D_K=\sum_{\ell>K}2^{-\ell/2}.
+\]
+This is H\"older's inequality, since dropping disjointness and
+allowing any length at each possible starting position gives
+$\sum_I w_I\le(1+D_K)^n$. At fixed positions $a_I$ is a product
+of the weights $m_K$ on the gaps and the individual long-excursion
+weights, by uniqueness at prescribed length. When summing over
+the words, tag long excursions separately from pieces in the gaps.
+A tagged list recovers both $v$ and $I$, including empty gaps.
+The extra single-piece series is bounded on
+$[0,1]$ by
+\[
+       \sum_{\ell>K} C_{\ell-1}2^{q(1-\ell)+\ell(q-1)/2}
+                          =o(xE).
+\]
+This estimate follows from $C_{\ell-1}\le4^{\ell-1}$ and the choice
+of $K$. The factor per digit $(1+D_K)^{q-1}=1+O(qx^4)=1+o(xE)$.
+
+Let $J$ denote the series for all the tagged pieces, including
+single short excursions, ambiguous pieces and long excursions
+with the additional factor above. Thus, excluding the overall
+per-digit factor,
+\[
+           J(s)=W(s)+Es^6+5xEs^7+o(xE) \quad (0\le s\le1).
+\]
+In the list bound we may forbid the three consecutive single
+short excursions $\w{20}\mid\w{2}\mid\w{200}$. They would be
+in the same gap between long excursions, and the alternative
+$\w{2}\mid\w{02200}$ would contradict the common cuts in that gap.
+The forbidden list has weight $\tau=x^3s^6$ and has no nontrivial
+overlap with itself. For the weight $a_j$ of allowed lists of
+$j$ tagged pieces at fixed $s>0$, one has
+\[
+ a_j=J a_{j-1}-\tau a_{j-3}\le(J-\tau/J^2)a_{j-1}\qquad(j\ge3).
+\]
+Indeed the invalid extensions end in that list with an arbitrary
+allowed prefix, and $a_{j-1}\le J^2 a_{j-3}$. For any fixed
+$\eps>0$ take $s=s_0-E+x^3+(3-\eps)xE$. Expanding $W$ at $s_0$
+gives $J=1+x^3-\eps xE+o(xE)$, hence
+$J-\tau/J^2=1-\eps xE+o(xE)<1$. The list series converges.
+Thus $R_M\ge s/(1+D_K)^{q-1}$. Letting $\eps\downarrow0$ gives
+$R_M=s_0-E+x^3+3xE+o(xE)$, proving \eqref{eq:wholeend}.
+
+\subsection{Passage to the spectra}
+The supporting parameters for both $S_X$ tend to infinity as
+$t\uparrow1/2$ by Theorem~\ref{thm:smooth}. For $P_*$ the minimizing
+parameter $q_*$ gives $x_*=2^{-q_*}=\delta/(1+\delta)$.
+We claim $2^{-q_X(t)}\sim\delta$ for both other minimizers.
+In fact \eqref{eq:localend} and \eqref{eq:wholeend} give
+\[
+      (\log4)(P_X(q)-qt)=x(1+o(1))-\delta\log x
+                    \quad(q\to\infty).
+\]
+Comparing the minimum with the value at $x_*$, and writing
+$u=2^{-q_X(t)}/\delta$, gives
+$u(1+o(1))-\log u\le1+o(1)$. Thus $u$ stays in a compact subinterval
+of $(0,\infty)$ and tends to one by the unique minimum of
+$u-\log u$. To retain the smaller terms, multiply all objectives by $\log4$.
+The unperturbed objective as a function of $x$ is
+$-\log(1-x)-\delta\log x$. On $[\delta/2,2\delta]$ it has second
+derivative at least $1/(4\delta)$. The displayed polynomial terms
+of the perturbations in \eqref{eq:localend} and \eqref{eq:wholeend}
+have Lipschitz constants $L=O(\delta^3)$ and
+$L=O(\delta^{\alpha-1})$, respectively, on that interval.
+Evaluating at $x_*$ instead of taking the minimum costs at most
+$2\delta L^2$ plus twice the uniform remainder, by minimizing
+$h^2/(8\delta)-L|h|$ in the displacement $h$. These costs are
+$O(\delta^7)$ and $o(\delta^{\alpha+1})$, since $\alpha>2$.
+Substitution of $x_*=\delta/(1+\delta)$ gives the two expansions
+in Theorem~\ref{thm:end}.
+
+\section{Remaining questions}
+The formulas for $F$ and $f$ separate two effects of coincident height
+codes but do not give elementary expressions for either curve.
+Theorem~\ref{thm:analytic} treats the open interval. Theorem~\ref{thm:end}
+gives three terms of each gap at the right endpoint. The
+behaviour beyond the linear terms at the left endpoint is open
+in this analysis. The threshold formulas count varying heights. In a
+single fibre the counts of possible prefixes at different levels do
+not by themselves justify an infinite concatenation. Proposition
+\ref{prop:packing} uses the backwards check precisely to establish
+compatibility in that example.
+
+\paragraph{Verification files.}
+The directory containing \texttt{quarter.py} includes a description
+of the certificate, a separate generator \texttt{Spectrum.cs} for
+finite histograms and the independent checker \texttt{audit\_counts.py}.
+The general statements and error estimate are independent of these
+programs. Only the decimal enclosures \eqref{eq:quarter} use the
+vector inequalities checked by the first program. The separate
+critical enclosure uses \texttt{critical.py}. The finite lists,
+inverse states and all 26 comparisons with Corollary~\ref{cor:counts}
+are reproduced by \texttt{endpoint.py}.
+
+\begin{thebibliography}{99}\small
+\bibitem{A} P.~C. Allaart,
+\href{https://doi.org/10.1007/s00605-014-0638-y}{Correction and strengthening
+of \emph{How large are the level sets of the Takagi function?}},
+Monatsh. Math. \textbf{175} (2014), 313--318.
+\href{https://arxiv.org/abs/1306.0167}{arXiv:1306.0167}.
+\bibitem{AK} P.~C. Allaart and K. Kawamura,
+\href{https://arxiv.org/abs/1110.1691}{The Takagi function: a survey},
+Real Anal. Exchange \textbf{37} (2011/12), 1--54.
+\bibitem{dA} E. de Amo, I. Bhouri, M. D\'iaz Carrillo and J.
+Fern\'andez-S\'anchez,
+\href{https://doi.org/10.1016/j.na.2011.05.001}{The Hausdorff dimension
+of the level sets of Takagi's function}, Nonlinear Anal. \textbf{74}
+(2011), 5081--5087.
+\bibitem{Fal} K.~J. Falconer,
+\href{https://arxiv.org/abs/1711.05316}{A capacity approach to box
+and packing dimensions of projections and other images},
+arXiv:1711.05316.
+\bibitem{LM} J.~C. Lagarias and Z. Maddock,
+\href{https://arxiv.org/abs/1009.0855}{Level sets of the Takagi function:
+local level sets}, Monatsh. Math. \textbf{166} (2012), 201--238.
+\bibitem{G} J.~C. Lagarias and Z. Maddock,
+\href{https://iumj.org/article/5495/}{Level sets of the Takagi function:
+generic level sets}, Indiana Univ. Math. J. \textbf{60} (2011), 1857--1884.
+\bibitem{Zhu} C. Zhu,
+\href{https://arxiv.org/abs/2610.21265v3}{Infinite derivatives and local
+extrema of the Delange function of every base}, arXiv:2610.21265v3 (2026).
+\bibitem{Klo} B.~R. Kloeckner,
+\href{https://jot.theta.ro/jot/archive/2019-081-001/2019-081-001-008.html}{Effective
+perturbation theory for simple isolated eigenvalues of linear operators},
+J. Operator Theory \textbf{81} (2019), 175--194.
+\bibitem{AS} P.~C. Allaart,
+\href{https://arxiv.org/abs/1312.2119}{On the level sets of the
+Takagi--van der Waerden functions}, J. Math. Anal. Appl.
+\textbf{419} (2014), 1168--1180.
+\bibitem{Lag} J.~C. Lagarias,
+\href{https://arxiv.org/abs/1112.4205}{The Takagi function and its properties},
+RIMS K\^oky\^uroku Bessatsu \textbf{B34} (2012), 153--189.
+\bibitem{LL} C. Liu and H. Li,
+\href{https://doi.org/10.1007/s00605-015-0743-6}{Hausdorff dimension of local
+level sets of Takagi's function}, Monatsh. Math. \textbf{177}
+(2015), 101--117.
+\end{thebibliography}
+\end{document}
