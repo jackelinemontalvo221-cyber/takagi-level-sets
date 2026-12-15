@@ -4,6 +4,18 @@
 
 对高度 $y$，记 $L(y)=\{x\in[0,1]\mid T(x)=y\}$。研究从 Knuth 关于有理高度的问题出发，涉及原像个数、可数无穷水平集的高度集合、回零秩与 Borel 可测性。
 
+## 2026 年 12 月 15 日的研究稿
+
+| 主题 | 材料 |
+| --- | --- |
+| 近期论文 | [检索报告与相关性判断](文献/复查-2026-12-15/报告.md) · [查询记录](文献/复查-2026-12-15/查询清单.tsv) |
+| 第二版复核 | [无穷路径、Assouad 维数及两种秩与最后导集点数的联合分类](英文稿无穷路径与水平集秩复核.md) |
+| 局部类计数与有理高度 | [英文研究稿](output/pdf/Takagi-local-classes/Takagi-local-classes.pdf) · [源码](output/pdf/Takagi-local-classes/main.tex) |
+| 正维数的计数、选择与阈值复杂度 | [英文研究稿](output/pdf/Takagi-positive-dimensions/Takagi-positive-dimensions.pdf) · [源码](output/pdf/Takagi-positive-dimensions/main.tex) |
+| 三种维数谱 | [中文完整推导与反例](高木函数局部与整体维数谱-中文证明.md) · [精确计数与验证程序](计算/局部维数谱/) |
+
+局部类计数稿的完全序列定理依赖非 Borel 英文稿第二版的树构造。其第 6 节的有理数构造、正维数稿和三种维数谱的证明可以独立阅读。英文稿各自含单文件 LaTeX 源码，可在其目录中用 pdfLaTeX 编译两次。以上均为待外部复核的研究稿。
+
 ## 阅读入口
 
 | 主题 | 材料 |

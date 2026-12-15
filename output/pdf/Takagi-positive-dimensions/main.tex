@@ -1,0 +1,702 @@
+% Stand-alone source. Run pdfLaTeX twice. Author and affiliation left open.
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[english]{babel}
+\usepackage{amsmath,amsthm}
+\usepackage{newtxtext,newtxmath}
+\usepackage[final]{microtype}
+\usepackage[margin=29mm,top=28mm,bottom=28mm,headheight=15pt,headsep=15pt]{geometry}
+\usepackage{booktabs,array,enumitem,mathtools}
+\usepackage{xcolor,fancyhdr,needspace}
+\definecolor{link}{HTML}{0A5D72}
+\usepackage[colorlinks,linkcolor=link,citecolor=link,urlcolor=link,
+ pdftitle={Positive dimensions in Takagi level sets},
+ pdfsubject={Research draft in real analysis and descriptive set theory},
+ pdfdisplaydoctitle=true,bookmarksnumbered=true]{hyperref}
+\usepackage{bookmark}
+\setlength{\parindent}{1.32em}
+\setlist{leftmargin=*,itemsep=2pt,topsep=4pt}
+\setlength{\emergencystretch}{1.25em}
+\linespread{1.035}
+\raggedbottom
+\clubpenalty=10000
+\widowpenalty=10000
+\displaywidowpenalty=10000
+\allowdisplaybreaks[1]
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\footnotesize\scshape Positive dimensions in Takagi level sets}
+\fancyhead[R]{\small\thepage}
+\renewcommand{\headrulewidth}{.3pt}
+\fancypagestyle{first}{\fancyhf{}\renewcommand{\headrulewidth}{0pt}\fancyfoot[C]{\small\thepage}}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{prop}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{cor}[theorem]{Corollary}
+\numberwithin{equation}{section}
+\DeclareMathOperator{\dist}{dist}
+\newcommand{\N}{\mathbb N}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\C}{\mathcal C}
+\newcommand{\cfr}{\mathfrak c}
+\newcommand{\dims}{\dim_{\mathrm H}}
+\newcommand{\PP}[1]{\boldsymbol{\Pi}^0_{#1}}
+\newcommand{\SSS}[1]{\boldsymbol{\Sigma}^0_{#1}}
+\newcommand{\w}[1]{\ensuremath{\mathtt{#1}}}
+\newcommand{\seg}[2]{#1\mathbin{\upharpoonright}#2}
+\newcommand{\K}{\mathcal K}
+\begin{document}
+\thispagestyle{first}
+\begin{center}
+{\small\scshape Research draft\quad$\cdot$\quad 15 December 2026\par}
+\vspace{10pt}
+{\LARGE\bfseries Positive dimensions in Takagi level sets\par}
+\vspace{5pt}
+{\large Counting, Borel selection and sharp threshold complexity\par}
+\end{center}
+\begin{abstract}
+\noindent
+At a fixed height of the Takagi function, the Hausdorff dimensions of the
+local level sets form a compact set. Every positive accumulation value
+occurs continuum many times. For any closed interval of positive dimensions,
+including a singleton, the number of local level sets in the interval is a
+Borel function of the height and the two endpoints. We give a Borel
+enumeration in the countable case and a Borel family of Cantor embeddings
+in the uncountable case. The main tool is a finite iteration on compact
+families of walks, with a bound obtained by counting simultaneous returns.
+A separate coding realizes arbitrary lower limits as both the maximum
+local dimension and the dimension of the whole fibre. This proves sharp
+third-level Borel bounds for the two dimension thresholds.
+\end{abstract}
+
+\section{What can be counted measurably?}
+Write $\phi(x)=\operatorname{dist}(x,\Z)$ and let
+\[
+ T(x)=\sum_{j=0}^\infty 2^{-j}\phi(2^j x),\qquad
+ L(y)=T^{-1}(y)\subset[0,1],\qquad Y=[0,2/3].
+\]
+The series converges uniformly. Pairing adjacent terms bounds $T$ by
+$2/3$, attained at $1/3$, so $Y$ is the range. A local level set is
+an equivalence class for equality of the absolute values of the binary
+walk at every step \cite{LM,A}. The conventions and basic formulas are
+given below. Let $d(K)=\dims K$ for a local level set $K$. Put
+\[
+ \mathcal D(y)=\{d(K):K\subset L(y)\},\quad
+ m(y)=\sup\mathcal D(y),\qquad \Delta(y)=\dims L(y).
+\]
+Throughout, $K$ in such expressions ranges over local level sets.
+Our counting function is
+\[
+ \nu(y,l,u)=\#\{K\subset L(y):l\le d(K)\le u\},\qquad 0<l\le u\le 1/2 .
+\]
+We use the discrete answer space $\N\cup\{\aleph_0,\cfr\}$, where
+$\N=\{0,1,\ldots\}$ and $\cfr=2^{\aleph_0}$.
+
+\begin{theorem}\label{thm:main}
+The following conclusions hold for the classical Takagi function.
+\begin{enumerate}[label=\textup{(\roman*)}]
+\item $\mathcal D(y)$ is compact. Every positive accumulation point of
+this set is realized by $\cfr$ distinct classes. The positive values
+realized by $\cfr$ classes form a relatively closed subset of $(0,1/2]$.
+\item $\nu$ is jointly Borel. The event $\nu=\cfr$ belongs to
+$\PP{\omega}$, and the inverse image of any collection of countable
+answers belongs to $\SSS{\omega}$.
+\item On the countable part there is a Borel list of canonical
+representatives of all the classes, allowing repetitions and a blank symbol.
+On the continuum part a Cantor family of representatives can be selected
+jointly Borel in the parameters, with continuous injective dependence on
+the Cantor coordinate.
+\item For either $h=m$ or $h=\Delta$, both $\{h\ge t\}$ and $\{h=t\}$
+are $\PP{3}$-complete for $0<t\le1/2$. The set $\{h>t\}$ is
+$\SSS{2}$-complete for $0\le t<1/2$.
+\end{enumerate}
+\end{theorem}
+
+A Borel test for positive dimensions does not decide whether a fibre
+contains an uncountable local level set of dimension zero. In particular,
+no complexity assertion from the companion tree construction is used in
+this paper. For background on binary walks and the distinction between
+the dimension of a fibre and that of one class, see \cite{LM,G,AK}.
+We use the Borel hierarchy of \cite{Kec}. Completeness refers to
+continuous reductions from zero-dimensional Polish spaces. At the first
+limit level, $\SSS{\omega}$ consists of countable unions of sets of finite
+Borel rank, and $\PP{\omega}$ is its dual. The limit-level bounds in
+part (ii) are upper bounds.
+
+\section{Paths and returns}
+For $P=(b_i)_{i\ge1}\in\C=\{0,1\}^{\{1,2,\ldots\}}$ write
+\[
+ x(P)=\sum_{i\ge1}2^{-i}b_i,\quad
+ D_n(P)=\sum_{i=1}^n(1-2b_i),\quad R_P(n)=\#\{1\le i\le n:D_i(P)=0\}.
+\]
+We take $D_0=0$. Write $r_P(n)=R_P(n)/n$ for $n>0$ and
+$d(P)=\liminf_n r_P(n)$. A return is an index $i>0$ with $D_i=0$.
+Only even indices can be returns. A word $w$ of length $n$ ending at zero
+is balanced. A nonempty balanced word with all intermediate sums
+strictly positive is a positive excursion. We work on the compact space
+$\Omega$ of nonnegative walks and its closed fibre
+$\Omega_y=\{P\in\Omega:T(x(P))=y\}$. The cylinder of $w$ is $[w]$.
+For dyadic points of $[0,1)$ we use the terminating expansion.
+The endpoint $1$ can be grouped with $0$. No positive-dimensional class
+contains a dyadic point.
+
+\begin{lemma}\label{lem:walk}
+Every class of positive dimension corresponds to a unique path in
+$\Omega_y$ and its dimension equals $d(P)$. In any fibre the set of points
+with finitely many returns is countable. If $P,Q\in\Omega_y$ return at
+the same time $n$, replacing the tail of $P$ after $n$ by that of $Q$
+gives another path in $\Omega_y$.
+\end{lemma}
+\begin{proof}
+For $x_w=0.w$ in base two, direct summation of the first $n$ tents gives
+\begin{equation}\label{eq:aff}
+ T(x_w+2^{-n}v)=T(x_w)+2^{-n}(T(v)+D_n(w)v),\qquad 0\le v\le1 .
+\end{equation}
+The integer $h(w)=2^nT(x_w)$ starts at zero and obeys
+$h(wb)=2h(w)+(D_n(w)+1)b$. At a return $h(w)=\lfloor 2^ny\rfloor$
+since $T(v)<1$. This proves the replacement rule. Infinitely many
+replacements at strictly increasing times give a path in the same
+closed fibre, by convergence of prefixes.
+
+The absolute walk determines its nonnegative representative. An
+excursion between successive returns, including the first one, can
+independently be complemented. Indeed $T(1-v)=T(v)$ and the balanced
+cell formula applies at each end. For a balanced word the complementary
+cell has the same endpoint value by reflection and \eqref{eq:aff}.
+An entire final tail can also be reflected. In the infinite-return
+case there is no binary ambiguity. The number of length $n$ prefixes in
+a class then lies between $2^{R_P(n)}$ and $2^{R_P(n)+1}$.
+Covers along the lower limit give the upper dimension bound. With fair
+independent signs each cylinder has mass at most $2^{-R_P(n)}$.
+An interval of length $2^{-n}$ meets at most three closed dyadic cells
+of that length, so the mass bound gives dimension at least $d(P)$.
+If there are finitely many returns there are only finitely many
+orientation choices.
+
+For countability in a fibre, fix the prefix through the last return,
+possibly empty. Reflect the remaining tail to have strictly positive
+partial sums. At a positive slope $d$, let $A=T(v)+dv$ denote the
+remaining normalized height. Reading horizontal bit $b$ gives
+\begin{equation}\label{eq:rec}
+ d'=d+1-2b,\qquad A'=2A-(d+1)b .
+\end{equation}
+On a path staying positive, we have $0\le A\le d$. Indeed, the excess $(A-d)_+$ is
+at most $(A'-d')_+/2$, and the latter excess before division is bounded
+by $2/3$. Thus $(A-d)_+\le 2^{-k}(2/3)$ for every $k\ge1$. Two different such tails first disagree at a positive slope.
+The zero choice forces $A\le(d+1)/2$, the one choice forces the reverse
+inequality. At equality the one choice has $A'=0$ and $d'>0$, so its
+tail is dyadic. Thus at most one non-dyadic positive tail occurs.
+There are countably many prefixes and dyadic exceptions.
+\end{proof}
+
+We will use one more elementary fact. For any prescribed positive
+excursion length the integer $h(w)$ determines $w$ uniquely. Indeed the
+same excess bound applies backwards from the terminal height zero.
+The first difference of two such words must precede the common last bit.
+The one choice would leave positive slope and zero remaining height,
+incompatible with the final return.
+
+\section{Positive limits and a switching argument}
+Two paths are tail equivalent if their bits agree from some index on.
+Every such class is countable. For two infinite-return paths in the same
+tail class the walks themselves eventually agree. Otherwise their eventual
+nonzero constant difference would keep one walk away from zero.
+Consequently $d$ is constant on these tail classes.
+For $\eta>0$ join two distinct paths when
+\begin{equation}\label{eq:near}
+ D_n(P)=D_n(Q)=0,\qquad |R_P(n)-R_Q(n)|\le \eta n
+ \quad\text{for infinitely many }n .
+\end{equation}
+
+\begin{lemma}\label{lem:width}
+In any family with $d(P)\ge a>0$, an independent set for
+\eqref{eq:near} has size at most
+$M(a,\eta)=\lceil(1+1/\eta)/a\rceil$.
+\end{lemma}
+\begin{proof}
+Take any finite independent subfamily of size $k$. Beyond a common
+cutoff, at any time $n$ all returning members have their $r_P(n)$
+pairwise more than $\eta$ apart. Thus at most $1+1/\eta$ return.
+Sum over $n$ up to $m$, divide by $m$ and take lower limits.
+This gives $ka\le 1+1/\eta$ and bounds every finite subfamily.
+\end{proof}
+
+\begin{lemma}[Positive limits]\label{lem:lim}
+Suppose $P_i\in\Omega_y$ are pairwise tail inequivalent and
+$d(P_i)\to t>0$. Then $\cfr$ paths in $\Omega_y$ have $d=t$.
+If all $P_i$ share a prefix $w$ and satisfy
+\begin{equation}\label{eq:barriers}
+ r_P(n)\ge c_j\quad(n\ge N_j),\qquad j=1,\ldots,h,\qquad c_j<t,
+\end{equation}
+the new paths may be required to satisfy the same conditions.
+\end{lemma}
+\begin{proof}
+Discard finitely many terms so $d(P_i)\ge t/2$. In any infinite
+subsequence and for any fixed $\eta$, some member has infinitely many
+neighbours there. Otherwise deleting each chosen member and its finitely
+many neighbours in turn would give an infinite independent set.
+Use this observation successively with $\eta_j\downarrow0$, retaining
+infinitely many neighbours of the most recent choice and discarding
+all earlier indices. We obtain $Q_j$ of dimensions tending to $t$
+so consecutive paths are joined with tolerance $\eta_j$.
+
+Follow $Q_1$ and at step $j$ switch from $Q_j$ to $Q_{j+1}$ at a time
+from \eqref{eq:near}. There are two possible times $p_j<q_j$. Take
+$p_j$ so late that $q_{j-1}/p_j\le\eta_j$ (start with $q_0=0$),
+$p_j>|w|$, and
+$r_{Q_{j+1}}(n)\ge d(Q_{j+1})-\eta_j$ for $n\ge p_j$.
+Choose $q_j$ after a disagreement of the two paths later than $p_j$.
+Before the next switch retain $Q_{j+1}$ through at least one time
+$n>q_j$ with $r_{Q_{j+1}}(n)\le d(Q_{j+1})+\eta_j$.
+These requirements are all finite at each step.
+
+Until the next switch the return count differs from that of $Q_{j+1}$
+by at most $q_{j-1}+\eta_j n_j\le2\eta_j n_j$, where $n_j$ is the
+chosen switch time. This follows by adding the old prefix error through
+the previous switch and the new error at $n_j$.
+The lower bounds and the retained low times give lower limit $t$.
+For the optional barriers, start with all dimensions close enough
+to $t$ and all tolerances small enough that
+$d(Q_{j+1})-3\eta_j>\max_i c_i$. Before the first switch the original
+path satisfies the conditions. Each binary choice leaves a different
+bit before any later switch, yielding a Cantor family.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:main}(i)]
+A sequence of distinct dimension values tending to a positive limit
+provides pairwise tail inequivalent representatives. A sequence of
+values of continuum multiplicity also admits such representatives even
+when values repeat. Apply Lemma~\ref{lem:lim} in both cases.
+
+For $y<2/3$ there is always a class of dimension zero. While $y>1/2$
+replace it by $4y-2$ and reserve the balanced prefix \w{01}.
+The distance to $2/3$ quadruples, so after finitely many steps the
+remaining target $z$ lies in $[0,1/2]$. Start with bit zero and
+$(d,A)=(1,2z)$. For $0\le A\le d$, $d\ge1$, choose zero if
+$2A\le d+1$ and one otherwise. In the latter case $d\ge2$.
+Equation~\eqref{eq:rec} keeps $0\le A'\le d'$ and $d'\ge1$.
+The remainder grows at most linearly, so its contribution after
+rescaling tends to zero. This gives the target with finitely many
+returns. At $y=2/3$, equality in every pair of tents requires the
+fractional parts of $4^jx$ to lie in $[1/4,3/4]$ for all $j\ge0$.
+Neither endpoint can occur because the next fractional part would be
+zero. Thus each binary pair is \w{01} or \w{10}, and every such sequence
+works. There is just one class, of dimension $1/2$.
+\end{proof}
+
+\section{A finite test on compact sets}
+We allow optional restrictions in this section and the next.
+Fix a common finite prefix $w$, possibly empty, and a finite list of
+barriers \eqref{eq:barriers} with rational $c_j<l$. Denote their
+closed solution set by $B$. The unrestricted case has $B=\C$.
+For positive rational $a,b$ and integer $N\ge1$ put
+\[
+ K_N=K_N(y,a,B)=\{P\in \Omega_y\cap B:r_P(n)\ge a\text{ for every }n\ge N\}.
+\]
+For a compact set $C\subset\C$, possibly empty, retain $P\in C$
+in $D_b C$ when the following holds for every $m\ge1$.
+\begin{quote}
+There are two distinct $Q,Q'\in C\cap[\seg Pm]$. Each has some
+time $n\ge m$ with return ratio at most $b$. The times may differ.
+\end{quote}
+Here $\seg Pm$ denotes the prefix of length $m$. For a fixed $m$ the
+test is constant on every cylinder of length $m$, so $D_b C$ is compact.
+We write $D_b^0C=C$ and iterate this operation.
+
+\begin{prop}\label{prop:test}
+Fix $0<a<b$, $0<\eta<a/4$ with $a-2\eta>c_j$ for all $j$.
+Set $M=M(a,\eta)$ from Lemma~\ref{lem:width}.
+\begin{enumerate}[label=\textup{(\alph*)}]
+\item If uncountably many paths in $\Omega_y\cap B$ have
+$a<d(P)<b$, then for some $N$, $D_b^M K_N\ne\varnothing$.
+\item If $D_b^M K_N\ne\varnothing$ for some $N$, then there are
+$\cfr$ paths in $\Omega_y\cap B$ with
+$a-2\eta\le d(P)\le b+2\eta$.
+\end{enumerate}
+\end{prop}
+\begin{proof}
+For (a), choose $N$ for which $K_N$ contains uncountably many of
+these paths, each with arbitrarily late low ratios. Remove from this
+family its intersections with all cylinders meeting it in only countably
+many points. Only countably many points have been removed. Every
+neighbourhood of every remaining point contains uncountably many
+remaining points, so they survive each finite iteration.
+
+For (b), join paths of $K_N$ by \eqref{eq:near}, with tolerance $\eta$.
+Consider the components for finite chains of edges. Choosing one vertex
+from each of any finite collection of components gives an independent
+set. Thus there are at most $M$ components. No definability of the
+components is required.
+
+Draw an arrow $U\to V$ when some $P\in U$ is the limit of pairwise
+distinct $Q_i\in V$ with $n_i\to\infty$ and $r_{Q_i}(n_i)\le b$.
+A point of $D_b^{j+1}K_N$ can be approximated in this way by points of
+$D_b^jK_N$ in a single component. Indeed use the two witnesses, discard
+$P$ itself, and pass to a subsequence in one component. Convergence to
+$P$ allows the remaining terms to be taken distinct. Hence a point
+surviving $M$ steps gives a directed walk of length $M$ on at most
+$M$ vertices. It contains a directed cycle, possibly a loop.
+
+Choose a witnessing path $P$ for each arrow of this cycle. Begin on the
+first such path. At an arrow suppose the current tail follows its
+witnessing $P$. Choose a return $n$ of $P$ arbitrarily late, beyond all
+previously fixed bits, beyond $N$ and $|w|$, and so late that the
+cumulative return count discrepancy inherited from the earlier switches
+is at most $\eta n$. Two distinct approximants in the target component
+agree with $P$ through $n$ and have low times beyond $n$. At $n$ choose
+either approximant. Retain it through its low time and through the
+first disagreement between the two choices. This leaves a permanent
+binary distinction.
+
+The chosen approximant is in the component of the witnessing path for
+the next arrow. Connect them by a finite chain of undirected edges.
+For each edge choose a common return $n'$ as in \eqref{eq:near},
+beyond all bits that must be retained and so late that the inherited
+count discrepancy is at most $\eta n'$. After the switch the discrepancy
+from the new path is at most $2\eta n'$. It stays constant until the
+next switch since both walks start the new segment at zero. This same
+bound holds for switches to approximants, which even have identical
+prefixes through the switch. The required times exist because each tail
+has infinitely many returns and each edge supplies unboundedly many
+eligible times.
+
+Iterating around the cycle gives paths of return ratio at least
+$a-2\eta$ from the first switch on and at most $b+2\eta$ at infinitely
+many retained low times. The first path satisfies $B$, and after the
+first switch the lower bound preserves all its barriers.
+Lemma~\ref{lem:walk} preserves the height throughout.
+Different infinite sequences of choices give different paths.
+\end{proof}
+
+\section{Counting and selecting}
+\begin{theorem}\label{thm:window}
+For a fixed restriction $B$ as above, there are continuum many paths
+in $\Omega_y\cap B$ with $d(P)\in[l,u]$ if and only if
+\begin{equation}\label{eq:criterion}
+ \text{for every eligible }(a,b,\eta)\text{ there is an }N
+       \text{ with }D_b^{M(a,\eta)}K_N(y,a,B)\ne\varnothing ,
+\end{equation}
+where the triples are rational and satisfy
+$0<a<l\le u<b$, $0<\eta<a/4$ and $a-2\eta>c_j$ for all barriers.
+The answer is countable when this criterion fails.
+\end{theorem}
+\begin{proof}
+Necessity, even for uncountably many paths, is
+Proposition~\ref{prop:test}(a). For sufficiency take eligible triples
+with $a\to l$, $b\to u$ and $\eta\to0$. Part (b) gives at each step
+continuum many paths with dimension in the expanded interval.
+Choose one path at each step outside the countably many paths tail
+equivalent to any previously chosen one. Along a subsequence the
+dimensions tend to some $t\in[l,u]$. Lemma~\ref{lem:lim}, including
+its barriers, gives continuum many paths with that exact dimension.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:main}(ii)]
+For a fixed triple and $N$, the event in $y$ that $K_N$ meets a
+specified cylinder is closed, by projection of a compact set.
+Inductively, meeting a specified cylinder at iteration $j$ is a
+$\PP{2j+1}$ event. To test the next iterate in a cylinder $[s]$,
+require that for every $m\ge\max(1,|s|)$ there be two incompatible
+finite extensions of $s$ with a common prefix of length $m$, each
+exhibiting a low time at least $m$ within its length, whose cylinders
+both meet the preceding iterate. These witnesses are necessary.
+Conversely the tests at successive $m$ give nested nonempty compact
+subsets of the preceding iterate in $[s]$ satisfying the two-witness
+condition through $m$. Their intersection gives the required point.
+The two new countable quantifiers prove the rank bound.
+
+Consequently \eqref{eq:criterion} is $\PP{\omega}$ jointly in the
+parameters. For each fixed rational triple the eligibility conditions
+on $l,u$ have finite rank and the existential test on $N$ has finite
+rank bounded in terms of $M$. The bound need not be uniform in the
+triple.
+
+On a piece where a fixed eligible triple fails for every $N$, any path
+in the window belongs to some $K_N$ and has arbitrarily late low times.
+It must fall out at a finite step $j+1\le M$. At that step there is
+a prefix of length $m$ for which two distinct low witnesses in the
+$j$th iterate do not exist. Extend the prefix through a low time of the
+path, at or after $m$. Its cylinder meets the $j$th iterate in just
+that point, as any second point would share the low time. Thus all
+desired paths occur among the singleton intersections of cylinders
+with $D_b^j K_N$ for $j<M$.
+
+For each candidate, nonemptiness and uniqueness are finite-rank Borel
+tests, by checking cylinder hits and excluding two incompatible hits.
+Its bits are obtained by testing its subcylinders. The bounds on these
+ranks are uniform for this fixed triple. Testing the lower limit of
+the ratios against $l,u$ adds finitely many countable quantifiers,
+by comparison with rational numbers. We can therefore list the
+resulting paths with blanks. For a fixed triple the test for at least
+$k$ distinct entries uses a countable union over $k$-tuples and
+finitely many pairwise inequalities. The rank bound is independent
+of $k$ since finite intersections do not increase it. Taking differences, intersecting over $k$ for $\aleph_0$,
+and taking countable unions gives a finite rank bound on that piece even for
+an arbitrary collection of countable answers. Taking the union over
+all failing triples proves the claimed $\SSS{\omega}$ bound.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:main}(iii)]
+On the countable part use the first failing triple in a fixed listing
+and the enumeration above. On the continuum part recursively build
+a binary tree of restrictions, starting with no restrictions. At stage
+$j\ge1$ take two incompatible strictly longer prefixes whose restricted
+sets each still contain continuum many paths in the window. If no
+such pair existed, at each depth there would be only one cylinder with
+uncountably many of the paths, leaving at most one path and a countable
+union of countable sets.
+
+For each of the two prefixes impose the additional barrier
+$r_P(n)\ge c$ for all $n\ge N'$, with rational $l-2^{-j}<c<l$,
+$c>0$. Also require a time $n\ge j$ with $r_P(n)<u+2^{-j}$ and
+extend the prefix through that time. These choices give a countable cover
+of the paths in the window in the prefix. At least one new restricted
+set still has continuum many such paths. Choose the first valid
+finite data at every step, using Theorem~\ref{thm:window}. There are
+only countably many possible finite restrictions, and the tests are
+Borel. The low time is recorded in the new prefix.
+
+On a branch the nested closed restrictions have a unique limit path.
+All barriers and recorded low times persist. They force its dimension
+into $[l,u]$. The prefix tree gives a continuous injection for fixed
+parameters and a jointly Borel evaluation map. Converting to real
+representatives by $x(P)$ preserves injectivity because infinitely
+returning paths are not dyadic.
+\end{proof}
+
+\section{A common realization of both dimensions}
+\begin{theorem}\label{thm:universal}
+In every nonempty relatively open subinterval $I$ of $Y$ there is a
+Cantor set $E\subset I$ of irrational heights, of Assouad dimension
+zero, with the following property. For any zero-dimensional Polish
+space $X$ and any $f:X\to[0,1/2]$ the following are equivalent.
+\begin{enumerate}[label=\textup{(\alph*)}]
+\item $\{f>q\}$ is $F_\sigma$ for every rational $q$.
+\item There is a topological embedding $g:X\to E$ such that
+\[
+             f(x)=m(g(x))=\Delta(g(x)) \qquad(x\in X).
+\]
+\end{enumerate}
+Every height of $E$ has $\cfr$ uncountable local level sets attaining
+the common value, even when that value is zero.
+\end{theorem}
+
+\subsection{Two upper estimates}
+First, for $q\ge0$, $\{m>q\}$ is the countable union, over rational
+$a>q$ and $N\ge1$, of the compact sets of heights with $K_N(y,a,\C)$
+nonempty. Also $\{\Delta>q\}$ is $F_\sigma$. For rational $s>q$
+take the infimum of $\sum_i |J_i|^s$ over finite covers of $L(y)$ by
+open intervals with rational endpoints. The event that a given family
+covers the fibre is open: the complement is the continuous image under
+$T$ of the compact set missed in $[0,1]$. Thus a positive lower bound
+on the infimum is closed. The infimum vanishes exactly when the
+$s$-dimensional Hausdorff measure vanishes. In one direction take covers
+with arbitrarily small total cost, forcing every diameter small. In the
+other direction enlarge sets of a small-cost cover to rational open
+intervals with arbitrarily small additional cost and use compactness.
+Taking a union over positive rational lower bounds and $s>q$ proves
+the assertion and (b)$\Rightarrow$(a).
+
+For the second estimate write $y$ in base four, using the terminating
+expansion when possible. Write $z_n$ for the number of nonzero digits
+through position $n$. Split that prefix into constant runs of digits
+\w{2} and \w{0}, treating each other digit as a singleton. Write
+$\lambda_i$ for the lengths of these pieces.
+\begin{lemma}\label{lem:prefix}
+The number of binary prefixes of length $2n$ of points over $y$ is at
+most
+\[
+          2(n+1)(2n+1)\,2^{z_n}\prod_i(\lambda_i+1).
+\]
+\end{lemma}
+\begin{proof}
+A balanced segment between two returns has as its code precisely the
+intervening base-four digits of $y$, by \eqref{eq:aff}. The code is
+nonzero since its binary endpoint is strictly between zero and one.
+Hence there are at most $z_n$ returns. In a zero run there can be at
+most one. A return at a digit \w{2} forces the preceding even time to
+be a return or time zero. Indeed a positive excursion of length at
+least four ends in \w{11} from slope two, so the endpoint recurrence
+on these last two bits gives $h\mapsto 4h+8$. Its last base-four
+digit is zero. A complemented excursion has the same code. It follows
+that the return positions within a run of twos form an initial segment.
+Thus the product bounds the choices of return positions. Through the
+last recorded return the nonnegative prefix is determined by these
+positions and the height, by uniqueness for excursions. The signs
+have at most $2^{z_n}$ choices.
+
+For clarity we bound the unfinished segment as well. Starting at a
+fixed return, or at time zero, reflect to positive slope and require
+no new return through the prescribed length $p\le2n$. Its first bit,
+if present, is zero. At a genuine split with current slope $d\ge1$,
+the one choice requires $2A\ge d+1$. Thus the zero choice leaves
+$A'\ge d'=d+1$. From any positive slope with $A\ge d$, the next step
+retains $A'\ge d'$ by \eqref{eq:rec}, and at most one bit avoids a
+return and remains feasible. For $d=1$ a one returns. For $d\ge2$ a
+zero would give $2A\ge 2d>d+1+2/3$, impossible. So at every split one
+child has at most one continuation to the prescribed length.
+Induction bounds the number of unsigned unfinished words by $p+1$,
+with at most two orientations. This proves the bound, even without
+the spare factor $n+1$.
+\end{proof}
+
+\subsection{A sparse family of height codes}
+Choose a balanced binary prefix whose full vertical copy of $Y$ lies
+in $I$. To do so, start at a point with value in $I$, take an
+arbitrarily long binary prefix, and append enough identical bits to
+return to zero. The cell stays in the original small neighbourhood,
+and continuity gives the assertion. Its fixed base-four code just
+precedes the following construction.
+
+At stage $j\ge1$ choose one integer $1\le k_j\le j$ and write
+\begin{equation}\label{eq:stages}
+   \left(\w{2}^{k_j}\w{0}^{j-k_j}\right)^{L_j}
+             \ \w{202200}\ \w{1320},
+       \qquad L_j=2^{j^2}.
+\end{equation}
+Every word here is a height code of a balanced binary word. A
+\w{2} uses \w{01}. For $\ell\ge0$ the word
+$\w{2}\w{0}^{\ell}$ uses the positive excursion
+$\w{0}(\w{01})^\ell\w{1}$, whose endpoint integer is
+$2\cdot4^\ell$ by the recurrence. This gives exactly $k_j$ returns
+per repeated word of length $j$. The markers are checked by the same
+recurrence:
+\begin{center}
+\begin{tabular}{llrr}
+\toprule
+Height code & Nonnegative word & Endpoint integer & Returns\\
+\midrule
+\w{202200} & \w{001101001011} & 2208 & 3\\
+\w{202200} & \w{010000011111} & 2208 & 2\\
+\w{1320} & \w{00100111} & 120 & 1\\
+\bottomrule
+\end{tabular}
+\end{center}
+The choice between the first two words at every stage makes continuum
+many distinct absolute walks. If the initial prefix was signed, fold
+its excursions first.
+
+Let $E$ be the set of these heights. Digit \w{3} occurs infinitely
+often with gaps tending to infinity, so every height is irrational.
+Different parameter sequences give different expansions. The map
+from the compact product of the finite alphabets to $E$ is a
+homeomorphism, and this product is a Cantor space.
+
+Here are details of its small size. For each $\gamma>0$ all late
+stages have $\log_4 j\le\gamma(jL_j+10)$. In a window of $p$ digits
+after a fixed prefix, complete stages contribute at most
+$C_\gamma 4^{\gamma p}$ possibilities. At either end a partially read
+stage contributes at most $p+1$. If $j\le p$, this follows from the
+number of choices. If $j>p$, every digit in the window depending on
+$k_j$ is a threshold test on that single integer. Ordering the tests
+gives at most $p+1$ outcomes. Thus the number of continuations is
+bounded by $C_\gamma(p+1)^2 4^{\gamma p}$ uniformly in the initial
+depth. A ball of radius comparable to $4^{-n}$ meets only boundedly
+many depth-$n$ cells, and each cell of depth $n+p$ is covered by a
+bounded number of balls of comparable radius. Taking $\gamma$
+arbitrarily small gives Assouad dimension zero.
+
+For any sequence of parameters the common value is
+\begin{equation}\label{eq:common}
+ m(y)=\Delta(y)=\liminf_{j\to\infty}\frac{k_j}{2j}.
+\end{equation}
+Indeed the markers have zero density and a single incomplete repetition
+of length $j$ is negligible compared with the total length before
+stage $j$. At a stage end the new length dominates all the earlier
+ones. At intermediate positions the density of nonzero digits is a
+weighted average of previous and present densities, up to a term
+tending to zero. Hence $\liminf z_n/(2n)$ is the stated value.
+The constructed representatives have the same lower return ratio,
+since their return counts in each complete repetition equal the
+nonzero counts and there are only bounded errors per pair of markers.
+For the opposite bound the number of runs and singleton exceptions is
+$o(n)$: each complete repetition at stage $j$ contributes at most
+two pieces per $j$ digits, plus a bounded cost per stage.
+If there are $v$ pieces, concavity of the logarithm gives
+$\sum_i\log_2(\lambda_i+1)\le v\log_2(1+n/v)=o(n)$.
+Lemma~\ref{lem:prefix} and covers along the lower limit give the
+upper bound on $\Delta$, proving \eqref{eq:common}.
+
+\subsection{Realizing an arbitrary function}
+Assume (a). List closed sets $G_i$ with rational labels
+$v_i\in[0,1/2)$, $i\ge1$, by taking all closed pieces of all
+$\{f>v_i\}$ for rational thresholds in this range. In other words,
+each threshold is used for every piece in its closed decomposition.
+Empty closed sets can be added throughout.
+Then
+\[
+ f(x)=\sup\big(\{v_i:x\in G_i\}\cup\{0\}\big).
+\]
+Use refining countable clopen partitions of $X$ of mesh tending to
+zero in a compatible metric. These exist by taking successively
+smaller countable clopen covers, disjointizing in order and refining
+the preceding partition. Write $U_n(x)$ for the cell at stage $n$.
+For rational $0\le q<1/2$ let
+\[
+ m_{q,n}(x)=\min\big(\{i\le n:v_i>q,\ G_i\cap U_n(x)\ne\varnothing\}
+                         \cup\{n+1\}\big).
+\]
+These integers are locally constant and nondecreasing in $n$. At stage
+$n\ge2$ take $a_n(x)$ to be the smallest of the first $n$ rationals in
+a fixed list of these $q$ for which $m_{q,n}(x)>m_{q,n-1}(x)$, using
+$1/2$ if none increases.
+
+Then $\liminf_n a_n(x)=f(x)$. For $0\le r<f(x)$ choose a true
+witness $x\in G_i$ with $v_i>r$. Membership of $U_n(x)$ in the test
+of meeting each of the first $i$ closed sets stabilizes by closedness
+and shrinking mesh. Thus simultaneously for all $q\le r$ the minimum
+eventually no longer changes. If $f(x)<q<1/2$, the corresponding
+minimum tends to infinity and hence increases infinitely often.
+These two arguments include the endpoints.
+
+List a countable clopen basis of $X$ with repetitions, indexed by
+$j\ge2$. Choose $k_j\in[1,j]$ nearest to $2ja_j(x)$ subject to its
+parity recording membership of $x$ in basis element $j$. Break ties
+by the smaller integer. The discrepancy is at most two. Each choice
+is locally constant and the parity bits recover the basis, so the
+resulting map to the product, and hence to $E$, is a topological
+embedding. Equation~\eqref{eq:common} proves (b), completing
+Theorem~\ref{thm:universal}.
+
+\begin{proof}[Proof of Theorem~\ref{thm:main}(iv)]
+The strict upper level sets are $F_\sigma$ by the first estimate of
+this section. Intersecting over rational thresholds from below gives
+the $\PP{3}$ bound, and intersecting further with $\{h\le t\}$
+preserves it. For hardness, on an arbitrary zero-dimensional Polish
+space take a $\PP{3}$ set $A=\bigcap_{n\ge1}A_n$ with decreasing
+$F_\sigma$ sets $A_n$. Put
+\[
+ f(x)=\sup\big(\{t(1-1/n):x\in A_n\}\cup\{0\}\big).
+\]
+It satisfies Theorem~\ref{thm:universal}(a), never exceeds $t$,
+and equals $t$ precisely on $A$. This proves both reductions for
+$t>0$. For a given $F_\sigma$ set $A$ take $f=\tfrac12\mathbf1_A$.
+It reduces $A$ to the strict threshold whenever $t<1/2$.
+\end{proof}
+
+The same reductions give $\PP{3}$ hardness for having continuum many
+classes of dimension exactly $t$ and for having continuum many of
+dimension at least $t$, for each $0<t\le1/2$. The exact ranks of
+these counting events are left open. The realization theorem uses
+the same compact set for all the thresholds.
+
+\begin{thebibliography}{9}\small
+\bibitem{A} P.~C. Allaart,
+\href{https://doi.org/10.1007/s00605-014-0638-y}{Correction and strengthening
+of \emph{How large are the level sets of the Takagi function?}},
+Monatsh. Math. \textbf{175} (2014), 313--318.
+\href{https://arxiv.org/abs/1306.0167}{arXiv:1306.0167}.
+\bibitem{AK} P.~C. Allaart and K. Kawamura,
+\href{https://arxiv.org/abs/1110.1691}{The Takagi function: a survey},
+Real Anal. Exchange \textbf{37} (2011/12), 1--54.
+\bibitem{Kec} A.~S. Kechris,
+\href{https://doi.org/10.1007/978-1-4612-4190-4}{\emph{Classical
+Descriptive Set Theory}}, Graduate Texts in Mathematics 156, Springer, 1995.
+\bibitem{LM} J.~C. Lagarias and Z. Maddock,
+\href{https://arxiv.org/abs/1009.0855}{Level sets of the Takagi function:
+local level sets}, Monatsh. Math. \textbf{166} (2012), 201--238.
+\bibitem{G} J.~C. Lagarias and Z. Maddock,
+\href{https://iumj.org/article/5495/}{Level sets of the Takagi function:
+generic level sets}, Indiana Univ. Math. J. \textbf{60} (2011), 1857--1884.
+\end{thebibliography}
+\end{document}

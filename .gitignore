@@ -11,3 +11,6 @@ __pycache__/
 *.key
 Thumbs.db
 .DS_Store
+
+# Local builds and raw metadata for the December 15 literature review.
+/tmp/pdfs/lookup1215/

@@ -1,0 +1,881 @@
+% Stand-alone source. Run pdfLaTeX twice. Author and affiliation left open.
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[english]{babel}
+\usepackage{amsmath,amsthm}
+\usepackage{newtxtext,newtxmath}
+\usepackage[final]{microtype}
+\usepackage[margin=29mm,top=28mm,bottom=28mm,headheight=15pt,headsep=15pt]{geometry}
+\usepackage{booktabs,array,enumitem,mathtools}
+\usepackage{xcolor,fancyhdr,needspace}
+\definecolor{link}{HTML}{0A5D72}
+\usepackage[colorlinks,linkcolor=link,citecolor=link,urlcolor=link,
+ pdftitle={Counting uncountable local level sets of the Takagi function},
+ pdfsubject={Research draft in real analysis and descriptive set theory},
+ pdfdisplaydoctitle=true,bookmarksnumbered=true]{hyperref}
+\usepackage{bookmark}
+\setlength{\parindent}{1.32em}
+\setlist{leftmargin=*,itemsep=2pt,topsep=4pt}
+\setlength{\emergencystretch}{1.25em}
+\linespread{1.035}
+\raggedbottom
+\clubpenalty=10000
+\widowpenalty=10000
+\displaywidowpenalty=10000
+\allowdisplaybreaks[1]
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\footnotesize\scshape Counting uncountable local level sets}
+\fancyhead[R]{\small\thepage}
+\renewcommand{\headrulewidth}{.3pt}
+\fancypagestyle{first}{\fancyhf{}\renewcommand{\headrulewidth}{0pt}\fancyfoot[C]{\small\thepage}}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{prop}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{cor}[theorem]{Corollary}
+\numberwithin{equation}{section}
+\DeclareMathOperator{\dist}{dist}
+\newcommand{\N}{\mathbb N}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\Tr}{\mathsf{Tr}}
+\newcommand{\csp}{2^{\N}}
+\newcommand{\usp}{\N^{\N}}
+\newcommand{\cards}{\mathcal C}
+\newcommand{\SA}{\boldsymbol{\Sigma}^{1}_{1}}
+\newcommand{\PA}{\boldsymbol{\Pi}^{1}_{1}}
+\newcommand{\rest}{\mathbin{\upharpoonright}}
+\newcommand{\w}[1]{\ensuremath{\mathtt{#1}}}
+\newcommand{\paperdoi}[2]{\href{https://doi.org/#1}{#2}}
+\newcommand{\arx}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+\begin{document}
+\thispagestyle{first}
+\begin{center}
+{\small\scshape Research draft\quad$\cdot$\quad 15 December 2026\par}
+\vspace{11pt}
+{\LARGE\bfseries Counting uncountable local level sets\\[3pt]of the Takagi function\par}
+\end{center}
+\vspace{3pt}
+\begin{abstract}
+\noindent
+We count the uncountable local level sets at a given height of the classical
+Takagi function. Using the tree construction of a companion draft, we
+identify their canonical representatives with the branches of the input
+tree, by a homeomorphism that also respects the parameter. The sets of
+heights giving the different countable answers, including zero and
+countable infinity, form a complete sequence of coanalytic sets on one
+compact set of irrational heights of Hausdorff dimension zero. Even when
+the answer is known to be one, no Borel sequence of candidate points
+is guaranteed to meet the unique uncountable local level set.
+Separately, a finite digit calculation multiplies the answer by any
+prescribed positive integer. Hence each positive finite answer is absent
+from some open interval. For every positive integer $m$ we construct
+a rational height with exactly $m$ classes of each kind, finite and
+uncountable, and reduced denominator $3\cdot 2^h$ with $h=O(\log(m+1))$.
+\end{abstract}
+
+\section{The counting problem}
+
+Let $\N=\{0,1,\ldots\}$ and set
+\[
+ T(x)=\sum_{j=0}^{\infty}2^{-j}\dist(2^jx,\Z),\qquad
+ L(y)=\{x\in[0,1]:T(x)=y\}.
+\]
+Uniform convergence gives continuity. Two consecutive terms starting
+at $j=0$ have sum at most $1/2$, and pairing all terms gives $T\le 2/3$.
+Equality holds at $1/3$, so the range is $Y=[0,2/3]$.
+
+Lagarias and Maddock \cite{LM} partitioned a level set into local level
+sets. We use Allaart's convention \cite[Definition~1]{A}. For a binary
+sequence $b=(b_1,b_2,\ldots)$ put
+\[
+ \pi(b)=\sum_{i\ge1}b_i2^{-i},\qquad
+ \delta_n(b)=\sum_{i=1}^n(1-2b_i),\qquad \delta_0(b)=0.
+\]
+Use the terminating expansion at dyadic points of $[0,1)$. Two points of
+$[0,1)$ are in the same local level set if the absolute values of their
+walks $\delta_n$ agree for every $n$. This implies equality of their
+heights \cite[(3)]{A}. The endpoint $1$ has height zero and plays no
+role in the count. Write
+\[
+ \begin{split}
+ u(y)&=\#\{\text{uncountable local level sets contained in }L(y)\},\\
+ E_\kappa&=\{y\in Y:u(y)=\kappa\},\qquad
+ \cards=\{0,1,2,\ldots,\aleph_0\}.
+ \end{split}
+\]
+
+Allaart \cite[proof of Theorem~7]{A} established that each level set
+contains at most countably many finite local level sets. Thus $E_0$
+consists precisely of the heights with countable level set, including
+finite ones. The set
+\[
+ H=Y\setminus\bigcup_{\kappa\in\cards}E_\kappa
+\]
+is exactly Allaart's $S_\infty^{\mathrm{loc,uc}}$, the set of heights
+with uncountably many distinct local level sets. He proved that $H$
+is residual in $Y$ \cite[Theorem~8]{A}.
+
+An analytic set in a Polish space $X$ is a projection of a closed
+subset of $X\times\usp$. A coanalytic set is the complement of an
+analytic set. Following Camerlo \cite[Definition~1]{Cam}, call a family
+$(Q_\kappa)_{\kappa\in\cards}$ of pairwise disjoint coanalytic subsets
+of a Polish space $Z$ a \emph{complete sequence} if for any zero-dimensional
+Polish $X$ and any disjoint coanalytic sets $A_\kappa\subset X$ there is
+a single continuous map $f:X\to Z$ satisfying
+\[
+             f^{-1}(Q_\kappa)=A_\kappa\quad(\kappa\in\cards).
+\]
+We use the same source spaces and continuous reductions for completeness
+of a single analytic or coanalytic set.
+
+\begin{theorem}\label{thm:main}
+Assume the tree construction of \cite[Theorem~1.2, Proposition~2.1
+and Section~2.3]{Tree}. There is a compact set $K\subset(1/4,1/2)$
+of irrational heights, with $\dim_H K=0$, such that the following hold
+for both $Z=K$ and $Z=Y$.
+\begin{enumerate}[label=\textup{(\roman*)}]
+\item The sets $(E_\kappa\cap Z)_{\kappa\in\cards}$ form a complete
+sequence. Any two distinct members are Borel inseparable.
+\item Each nonempty union of members is $\PA$-complete, and
+$H\cap Z$ is $\SA$-complete.
+\item For each nonzero $\kappa\in\cards$ there is no sequence of relatively Borel
+maps $f_j:E_\kappa\cap Z\to[0,1]$ such that, at each $y$ in this domain,
+some $f_j(y)$ belongs to an uncountable local level set at $y$.
+\end{enumerate}
+\end{theorem}
+
+Here inseparability means that no Borel set contains one of the two sets
+and misses the other. In (iii) even a single candidate chosen from the
+unique uncountable class on $E_1$ would contradict the assertion.
+We specify the input from the companion research draft in
+Section~\ref{sec:trees}. The finite multiplication rule in
+Section~\ref{sec:intervals} and the rational constructions in
+Section~\ref{sec:rational} are independent of that input.
+
+\section{A Borel set of representatives}\label{sec:reps}
+
+A \emph{return} is a positive $n$ with $\delta_n(b)=0$. Define
+\[
+ \begin{aligned}
+ D_y&=\{b\in\csp:T(\pi(b))=y,\ \delta_n(b)\ge0\text{ for all }n\},\\
+ R_y&=\{b\in D_y:b\text{ has infinitely many returns}\}.
+ \end{aligned}
+\]
+The spaces of representatives carry the subspace topology of $\csp$.
+
+\begin{lemma}\label{lem:rep}
+The set $R_y$ has exactly one representative of each uncountable local
+level set at $y$, and no other elements. The relation
+$R=\{(y,b):b\in R_y\}$ is $G_\delta$ in $Y\times\csp$.
+\end{lemma}
+\begin{proof}
+Between consecutive zeros the sign of the walk is constant away from
+the endpoints. Finitely many returns therefore give only finitely many
+possible walks with the prescribed absolute values, including the choice
+of sign after the last return. Infinitely many returns allow independent
+signs on infinitely many excursions. All the resulting sequences have
+infinitely many returns and hence are never eventually constant.
+They represent distinct non-dyadic points at the same height. Taking
+the absolute value of the walk gives a walk with increments $\pm1$
+and determines exactly one nonnegative representative.
+
+The height equation and all nonnegativity tests are closed conditions.
+Each return test is clopen, and infinitely many returns means
+$\bigcap_{r\ge1}\bigcup_{n\ge r}\{\delta_n=0\}$.
+\end{proof}
+
+Thus $u(y)=|R_y|$. By Andretta and Camerlo
+\cite[Theorem~2.2(a),(b) of the preprint]{AC}, the exact
+countable-cardinality strata of a Borel relation between Polish spaces
+are coanalytic. In particular $E_{\aleph_0}$ is coanalytic, as is
+every $E_n$ for $n<\omega$. Their union is coanalytic, so $H$ is
+analytic. These upper bounds restrict to any compact subspace of $Y$.
+
+\section{Representatives and branches}\label{sec:trees}
+
+Let $\Tr$ be the space of trees on $\N$ containing the empty string
+$\varnothing$ and closed under taking prefixes. This is a compact
+subspace of $2^{\N^{<\N}}$. For $S\in\Tr$ write
+$[S]=\{a\in\usp:a\rest n\in S\text{ for all }n\}$.
+
+\subsection{The input from the companion draft}
+
+We use the specific map $y_0:\Tr\to(1/4,1/2)$ constructed in
+\cite[Theorem~1.2 and Section~2.3]{Tree}. The argument needs the prefix
+counts and the nonzero slopes at word boundaries. An abstract
+isomorphism of trees of return times alone would leave open how many
+different walks could have the same returns.
+
+For clarity we list the features used here. In the construction, the
+nonempty strings are tested in a fixed order with each parent preceding
+its children. Each test appends a finite word of height digits in base
+four. A horizontal prefix at a word boundary has twice as many binary
+digits as the number of base-four digits read so far.
+\begin{enumerate}[label=\textup{(\alph*)}]
+\item The initial word gives two horizontal prefixes at the root,
+both without a return. A negative test appends a word starting with
+$\w1$. A positive test appends a word starting with $\w3$ and creates
+one vertex $s$, with a new absolute return time $\tau_s$. The words
+are determined by the tests up to that stage. The height $y_0(S)$ is
+non-dyadic, and is irrational if $S$ is infinite.
+\item At a positive test each prefix at the parent has one extension
+staying there and two extensions going to the child. Only the latter
+make a return, exactly once, at time $\tau_s$. All other prefixes
+extend uniquely without a return. A negative test gives one extension
+without a return at every prefix.
+\item These lists exhaust all solutions, and all listed prefixes extend
+to solutions. At each boundary the absolute slope $|\delta_n|$ is
+strictly positive. Following compatible prefixes through all boundaries
+gives exactly one point of the level set.
+\end{enumerate}
+The finite input is \cite[Proposition~2.1]{Tree}. In particular the
+positive terminal slopes in (c) are the values $4^i$ attached to the
+active states. The infinite extension in (c) uses nested closed binary
+intervals of shrinking diameter. Dyadic endpoints cause no identifications,
+since $T$ takes dyadic values there. Agreement on the first $n$ tests
+gives at least $n$ common base-four digits. At the first different
+test the digits $\w1$ and $\w3$ distinguish the heights. Thus $y_0$
+is a continuous injection, hence an embedding by compactness.
+
+\subsection{Recovering the absolute walk}
+
+At each boundary, induction in (a)--(c) gives precisely $2^{j+1}$
+prefixes at a vertex $s$ of length $j$. Their entire list of returns
+up to that boundary is
+\[
+        H(s)=(\tau_{s\rest 1},\ldots,\tau_{s\rest j}),
+        \qquad H(\varnothing)=().
+\]
+The times of different vertices are distinct, so this list identifies
+the vertex.
+
+\begin{lemma}\label{lem:walk}
+At a fixed word boundary, all prefixes with list $H(s)$ have the same
+absolute walk up to that boundary.
+\end{lemma}
+\begin{proof}
+Choose a solution extending one of these prefixes. Reflect independently
+each of its $j$ complete excursions, and independently reflect the
+entire tail after the last return. Reflection means complementing the
+corresponding binary digits. For $j=0$ the tail is the whole walk.
+Each choice preserves the absolute walk and the height. The original
+solution is non-dyadic, and complementing either finitely many bits
+or all but finitely many bits preserves this property. By the
+positive terminal slope, the final segment already uses at least one
+bit before the boundary. The choices therefore give $2^{j+1}$
+distinct prefixes with this list. They exhaust the count above.
+\end{proof}
+
+For $S\in\Tr$ let $M(S)$ consist of all chains $C\subseteq S$ that
+contain the root and are closed under prefixes. We allow a chain to
+end at any vertex. Give $M(S)$ the topology inherited from
+$2^{\N^{<\N}}$, using characteristic functions.
+
+\begin{prop}\label{prop:chains}
+There is a homeomorphism preserving the first coordinate between
+\[
+ \{(S,b): S\in\Tr,\ b\in D_{y_0(S)}\}
+ \quad\text{and}\quad
+ \{(S,C): S\in\Tr,\ C\in M(S)\}.
+\]
+It sends representatives in $R_{y_0(S)}$ precisely to infinite chains.
+\end{prop}
+\begin{proof}
+Include the root in $C$. Include a nonroot $s$ if $s\in S$ and
+$\delta_{\tau_s}(b)=0$. By the rules above, each return moves to a
+direct child, and every such move makes a return. This gives a chain.
+Every finite chain is realized by following it and then staying at its
+last vertex. For an infinite chain, wait at each vertex until the next
+prescribed child is created and move to that child. Rule (c) gives a
+solution in either case. Replacing its walk by the absolute walk gives
+a nonnegative one with the same returns. This operation preserves
+non-dyadicity, since an eventually constant sequence of increments of
+the absolute walk would force the original increments to be eventually
+constant as well. Lemma~\ref{lem:walk} gives uniqueness of this
+nonnegative walk by taking arbitrarily late boundaries.
+
+For each $s$, the tests through its creation stage determine membership
+of $s$ in $S$ and, if present, the value $\tau_s$. Finitely many bits
+of $b$ then decide inclusion in $C$. The map is continuous, and its
+domain is compact because the equation and the nonnegativity
+conditions are closed. The target is Hausdorff, proving the assertion.
+\end{proof}
+
+The infinite chains identify homeomorphically with the branches
+$a\in[S]$ by $a\mapsto\{a\rest n:n\ge0\}$. Indeed each coordinate
+is a cylinder test, and membership of a given prefix specifies the
+corresponding cylinder in the inverse direction. This identification
+is continuous in both directions also when the tree varies.
+
+\begin{cor}\label{cor:param}
+There is an embedding $g:\Tr\to(1/4,1/2)$ onto a compact set $K$ of
+irrational heights of Hausdorff dimension zero, with a homeomorphism
+\[
+ \{(S,a):S\in\Tr,\ a\in[S]\}
+     \ \longrightarrow\ \{(y,b)\in R:y\in K\}
+\]
+taking the fiber at $S$ onto the fiber at $g(S)$. In particular,
+$u(g(S))=|[S]|$ for all $S$.
+\end{cor}
+\begin{proof}
+As in \cite[Section~2.4]{Tree}, set
+\[
+ P(S)=\{\varnothing\}\cup\{(0)^\frown s:s\in S\}
+       \cup\{(j):j\ge1\},\qquad g(S)=y_0(P(S)).
+\]
+This continuous injection of trees adds infinitely many leaves and
+prefixes each branch by a single zero. The inverse on its image reads
+the subtree below $(0)$. Apply Proposition~\ref{prop:chains} to
+$P(S)$ and use the preceding identification of infinite chains.
+Each $P(S)$ is infinite, giving irrationality.
+
+We recall the covering estimate of \cite{Tree}. If $b_j$ counts the
+mandatory one-letter leaves among the first $j$ tests, then
+$b_j\to\infty$. Each positive test increases the largest active index,
+initially at least $3$. Both word lengths in \cite[Proposition~2.1]{Tree}
+are at least the previous largest index. The first $n$ tests therefore
+cover $K=g(\Tr)$ by at most $2^n$ intervals of length at most
+$4^{-L_n}$, where $L_n=\sum_{j=0}^{n-1}(3+b_j)$.
+Since $L_n/n\to\infty$, their total $s$-cost tends to zero for every
+$s>0$.
+\end{proof}
+
+\begin{cor}\label{cor:pairs}
+For every nonempty compact zero-dimensional metrizable space $M$
+with a countable dense subset $D$, some non-dyadic height $y$ admits
+a homeomorphism of pairs
+\[
+              (M,D)\ \cong\ (D_y,D_y\setminus R_y).
+\]
+If $M$ is infinite, $y$ may be taken irrational.
+\end{cor}
+\begin{proof}
+Fix a compatible metric and enumerate $D$ without repetitions.
+Start with the clopen set $V_\varnothing=M$. At a vertex $s$ take
+the first point $q_s$ of $D\cap V_s$ and partition
+$V_s\setminus\{q_s\}$ into at most countably many nonempty clopen
+sets of diameter at most $2^{-|s|-1}$. To do so, cover it by
+countably many such clopen sets in $M$, subtract all earlier sets
+from each set in the list, and discard empty pieces. Assign the
+pieces to distinct children of $s$. This defines a tree $S$.
+
+The map $x\mapsto\{s:x\in V_s\}$ is continuous into $M(S)$.
+A finite chain ending at $s$ has the single preimage $q_s$.
+An infinite chain has a single preimage by compactness and shrinking
+diameters. Every point of $D$ eventually gets chosen, since otherwise
+infinitely many distinct earlier entries would be chosen on its path.
+This gives a homeomorphism with finite chains corresponding to $D$.
+Apply Proposition~\ref{prop:chains} at $y=y_0(S)$. For infinite $M$
+the dense set $D$ is infinite, and so is $S$.
+\end{proof}
+
+\section{Simultaneous reduction and Borel choice}\label{sec:reduction}
+
+Saint Raymond \cite[Theorem~27]{SR} proved completeness of the sequence
+of exact finite branch counts. To include the countably infinite
+count we use the clause of Camerlo's tree theorem concerning points
+outside the given sets.
+
+\begin{lemma}\label{lem:counts}
+For any disjoint coanalytic sets $(A_\kappa)_{\kappa\in\cards}$ in a
+zero-dimensional Polish space $X$ there is a continuous map
+$x\mapsto S(x)\in\Tr$ with
+\[
+ |[S(x)]|=
+ \begin{cases}
+   \kappa & x\in A_\kappa,\\
+   2^{\aleph_0} & x\notin\bigcup_{\kappa\in\cards}A_\kappa .
+ \end{cases}
+\]
+\end{lemma}
+\begin{proof}
+By \cite[Theorem~7.8]{Kec} we may take $X$ to be closed in $\usp$.
+Enumerate the nonzero members of $\cards$ without repetition as
+$\kappa_1,\kappa_2,\ldots$, and put $\kappa_0=0$.
+Apply \cite[Theorem~4]{Cam} to $(A_{\kappa_i})_{i\ge0}$.
+It gives continuously varying trees $T_i(x)$, indexed here by
+$i\ge1$, with the following properties.
+\begin{itemize}
+\item On $A_0$ all trees have no branches.
+\item On $A_{\kappa_i}$ for $i\ge1$, only $T_i(x)$ has a branch,
+and that branch is unique.
+\item Outside the union, every $T_i(x)$ has at least two branches.
+\end{itemize}
+Adjoin the empty root to any tree lacking it. This does not change the
+branch sets and sets the root coordinate constantly equal to one.
+
+Under a new root place $\kappa_i$ copies of $T_i(x)$ for each $i\ge1$.
+Use distinct first digits for all these copies, a countable collection.
+Reserve one more first digit for the equal-length product
+\[
+                     T_1(x)\times T_2(x)\times 2^{<\N}.
+\]
+Here a symbol is a triple coded by a natural number. A word belongs to
+the product if its coordinate words belong to the three factors.
+Every finite membership test uses finitely many tree coordinates,
+giving continuity of the resulting map $x\mapsto S(x)$.
+
+A branch chooses a single summand at its first digit. On each
+$A_{\kappa_i}$, including $A_0$, the product has no branches because
+at least one of its first two factors has none. The copies contribute
+exactly $\kappa_i$ branches. Outside the union, fixing one branch in
+each of the first two factors and varying the binary coordinate gives
+continuum many branches, the largest possible number. This product
+prevents a point outside the union from producing the countably
+infinite answer.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:main}]
+Compose the map in Lemma~\ref{lem:counts} with $g$ from
+Corollary~\ref{cor:param}. By $u(g(S))=|[S]|$ this single map
+reduces the entire sequence to the strata in $K$, and hence also to
+the strata in $Y$. Their coanalytic upper bounds were proved in
+Section~\ref{sec:reps}. Pairwise Borel inseparability follows from
+\cite[Lemma~2(4)]{Cam}.
+
+For a nonempty $J\subseteq\cards$, the union of the strata indexed
+by $J$ is coanalytic by closure under countable unions. Assign any
+coanalytic set to one index in $J$ and the empty set to every other
+index. The simultaneous reduction reduces that set to the union.
+Taking $J=\cards$ and passing to complements gives the assertion
+for $H\cap Z$.
+
+Finally, suppose the maps in (iii) exist. Convert each $f_j$ to its
+binary expansion, using the terminating expansion at dyadic points
+below $1$ and the all-ones expansion at $1$. Each bit is a Borel
+function of the point. A relatively Borel binary sequence on
+$E_\kappa\cap Z$ extends to a Borel map $F_j:Z\to\csp$ by extending
+the set where each bit equals one to a Borel set in $Z$.
+A successful candidate is non-dyadic and has infinitely many returns
+by Lemma~\ref{lem:rep}. Thus the Borel set
+\[
+  \bigcup_{j\in\N}\{y\in Z:T(\pi(F_j(y)))=y,\
+                         F_j(y)\text{ has infinitely many returns}\}
+\]
+contains $E_\kappa\cap Z$. It misses $E_0\cap Z$, since a walk with
+infinitely many returns belongs to an uncountable class whatever
+its signs. This is the forbidden separation.
+\end{proof}
+
+The condition on the chosen points is essential. For ordinary
+preimages the map $y\mapsto\min L(y)$ is Borel. For $0\le t\le1$
+its sublevel set at $t$ is the compact set $T([0,t])$.
+
+\section{Which counts can occur in an interval?}\label{sec:intervals}
+
+Write $I=(1/4,1/2)$. For a finite binary word $W$ let $[W]_2$ denote
+its integer value, and set
+\[
+                   p_W(\alpha)=2^{-|W|}([W]_2+\alpha).
+\]
+Thus the map $p_{\w{01}}$ takes $(0,1)$ onto $I$. Using real tails
+$\alpha$ ensures that every prefix operation below has a fixed meaning
+even at dyadic heights.
+
+\begin{prop}\label{prop:mult}
+For every positive integer $m$ there is an increasing affine map
+$h_m:I\to I$ such that $R_{h_m(y)}$ is homeomorphic to the disjoint
+union of $m$ copies of $R_y$ for every $y\in I$. In particular
+$u(h_m(y))=m\,u(y)$.
+\end{prop}
+
+\begin{proof}
+At a horizontal prefix with slope $d\ge0$ consider the residual equation
+\[
+              F_d(t):=T(t)+dt=k+\theta,\qquad 0<\theta<1,
+\]
+where $k$ is an integer. Start at $(d,k)=(0,0)$. Reading vertical bit
+$a$ means $\theta=(a+\theta')/2$. Choosing horizontal bit $b$ means
+$t=(b+t')/2$. The identity
+$2F_d((b+t')/2)=(d+1)b+F_{d+1-2b}(t')$ gives the rule
+\begin{equation}\label{eq:step}
+          d'=d+1-2b,\qquad k'=2k+a-(d+1)b .
+\end{equation}
+For nonnegative walks retain both choices passing $0\le k'\le d'$,
+with their multiplicities. These conditions are necessary by
+$0\le F_{d'}\le d'+2/3$ for $d'\ge0$. In particular from $d=0$
+only the horizontal bit zero can be retained. We keep boundary states
+$k'=d'$ until subsequent tests discard them. The intermediate tails
+all lie in $(0,1)$ when the final tail does.
+
+The height prefix $\w{01}$ gives just the state $A=(2,1)$, via the
+unique nonnegative horizontal prefix $\w{00}$. Put $B=(6,5)$ and take the four words
+\[
+ \begin{array}{ll}
+ G=\w{1000011111}, & X=\w{10011101},\\
+ F=\w{100001000001110101}, & V=\w{1111}.
+ \end{array}
+\]
+The words $X,V$ also occur in \cite[lines 264--273]{Loc}. Here we keep
+only nonnegative walks. The table gives the full calculation by
+\eqref{eq:step}. In the count column the $i$th digit is the number
+of surviving prefixes after $2i$ bits. The last column gives all new
+return times relative to the start of the word.
+
+\begin{center}
+\small
+\begin{tabular}{@{}cccccc@{}}
+\toprule
+Word & Start & Counts & Final horizontal word & End & Returns\\
+\midrule
+$G$ & $A$ & \w{23222} & \w{0111001010} & $A$ & $4$\\
+    &     &           & \w{1000000011} & $B$ & ---\\
+    & $B$ & \w{11111} & \w{1101011110} & $A$ & ---\\
+\midrule
+$X$ & $A$ & \w{2111} & \w{10000100} & $B$ & ---\\
+    & $B$ & \w{1111} & \w{11011101} & $A$ & ---\\
+\midrule
+$F$ & $A$ & \w{232332222} & \w{011100010000001101} & $B$ & $4$\\
+    &     &               & \w{100000000110111100} & $B$ & ---\\
+    & $B$ & \w{111111111} & \w{110101100101110101} & $A$ & ---\\
+\midrule
+$V$ & $A$ & \w{11} & \w{1010} & $A$ & ---\\
+    & $B$ & \w{11} & \w{1111} & $A$ & ---\\
+\bottomrule
+\end{tabular}
+\end{center}
+To reproduce a row, start with the given state and the empty horizontal
+word. For each bit $a$ of the vertical word replace each entry by its
+children with $b=0,1$, dropping exactly those with $k'<0$ or $k'>d'$.
+Append $b$ to the horizontal word and record the step if $d'=0$.
+For example, after the first four bits of $G$ or $F$ from $A$, the
+three words $\w{0110},\w{0111},\w{1000}$ end at $(2,2),(0,0),(4,0)$.
+
+Assign a prefix weight $z^j$ for $j$ returns. The table acts linearly
+on formal sums of states, with concatenations read from left to right.
+In particular
+\begin{equation}\label{eq:words}
+ \begin{array}{c|cccc}
+       &G&X&F&V\\ \hline
+  A    &zA+B&B&(1+z)B&A\\
+  B    &A&A&A&A
+ \end{array}
+\end{equation}
+Thus $GX$ sends $A$ to $A+zB$ and fixes $B$. The word
+$W_m=(GX)^{m-1}V$ sends $A$ to $(1+(m-1)z)A$.
+At $z=1$ this is exactly $m$ copies of $A$. Define
+\[
+ h_m\big(p_{\w{01}}(\alpha)\big)
+       = p_{\w{01}W_m}(\alpha),\qquad 0<\alpha<1.
+\]
+All $m$ terminal prefixes admit precisely the same tails as the
+original horizontal prefix $\w{00}$. Indeed the residual equation is
+$F_2(t)=1+\alpha$ and the walk on each tail starts at $2$, must stay
+nonnegative and must return to zero infinitely often. Finitely many
+earlier returns do not affect this test. Conversely, any such tail
+gives a solution at each retained prefix by the identity preceding
+\eqref{eq:step}. Replacing $\w{00}$ by each terminal horizontal
+prefix gives the claimed homeomorphisms onto disjoint relatively
+clopen pieces. Distinct prefixes cannot represent the same local class,
+since their walks are already nonnegative. Every resulting sequence
+has infinitely many returns, so no point admits two expansions.
+\end{proof}
+
+For each finite $n>0$, the nonempty open interval $h_{n+1}(I)$ misses
+$E_n$. In particular the full sequence in Theorem~\ref{thm:main}
+cannot be complete on every open interval. On the other hand,
+$h_m(K)$ carries the complete sequence indexed by the counts
+$m\kappa$, $\kappa\in\cards$, with $m\aleph_0=\aleph_0$.
+
+\subsection{A conditional conclusion for arbitrary intervals}
+
+Only the next statement uses an additional synchronization assertion
+from a project note \cite[lines 241--250]{Loc}. We isolate the
+hypothesis to specify its role. Call $(d,k)$ interior if $0\le k<d$.
+
+\medskip
+\noindent\textbf{Synchronization hypothesis.}
+For every finite nonempty collection of interior states with positive
+even slopes there is a common finite vertical word such that, from
+each state and for every non-dyadic remaining tail in $(0,1)$, all
+solutions pass through one horizontal extension. This extension stays
+at positive slope and ends at $A=(2,1)$. Every solution of the terminal
+equation lifts along the extension.
+\medskip
+
+\begin{cor}\label{cor:local}
+Assume the synchronization hypothesis and the tree input of
+Theorem~\ref{thm:main}. Every open interval $J$ meeting $(0,2/3)$
+contains a compact set $K_J$ of irrational heights of Hausdorff
+dimension zero on which $(E_{m\kappa}\cap K_J)_{\kappa\in\cards}$
+is a complete sequence for some positive integer $m=m(J)$.
+In particular $E_0$ and $E_{\aleph_0}$ are Borel inseparable there,
+and $H\cap K_J$ is complete analytic in $K_J$.
+\end{cor}
+\begin{proof}
+Choose a binary word $P$ of positive even length with
+$p_P([0,1])\subset J\cap(0,2/3)$. Apply \eqref{eq:step} through $P$
+and append the vertical bits $\w{11}$. At the end of $P$ the unread
+tail is greater than $3/4$, so $k=d$ is impossible by $T\le2/3$.
+Every remaining state is interior with positive even slope.
+At least one prefix survives to such a state. Indeed take a non-dyadic
+height with prefix $P\w{11}$, take any preimage, and replace its walk
+by its absolute value. This gives a non-dyadic preimage with nonnegative
+walk.
+
+For an interior state there is exactly one interior successor. In
+\eqref{eq:step} take $b=0$ if $2k+a\le d$ and $b=1$ otherwise.
+The only additional possible successor is a boundary state at
+$2k+a=d+1$ with $b=0$. On the first bit of $\w{11}$ this would have
+slope $e=d+1\ge3$ and remaining tail greater than $1/2$. It cannot
+occur, since $T(t)\le 1-t+1/3$ gives $F_e(t)\le e+1/3$.
+On the second bit the incoming slope is odd, so $2k+1=d+1$
+is impossible. Thus each interior prefix has one surviving extension
+through $\w{11}$, again at an interior state of positive even slope.
+Let $m$ count these prefixes with multiplicity.
+
+Take the common word $W$ of the hypothesis for their distinct states.
+For $y=p_{\w{01}}(\alpha)\in K$, put
+\[
+                q(y)=p_{P\w{11}W}(\alpha).
+\]
+The tail $\alpha$ is irrational. After $W$ each of the $m$ prefixes
+has the same terminal equation and the same walk constraints as in
+Proposition~\ref{prop:mult}. Their positive-slope extensions are
+nonnegative, and distinct prefixes give different representatives.
+It follows that $u(q(y))=m\,u(y)$ for $y\in K$. The map $q$ is the
+restriction of an affine similarity with rational coefficients, so
+$K_J=q(K)$ has the stated metric and arithmetic properties.
+Composition with $q$ gives the simultaneous reduction, and the last
+two claims follow as in Theorem~\ref{thm:main}.
+\end{proof}
+
+
+\section{Rational heights with a prescribed count}\label{sec:rational}
+
+The following results use only the binary identities of Section~\ref{sec:intervals}.
+Allaart \cite[end of Section~4]{Dist} related the size of an individual
+local level set to its Takagi expansion. Jiang, Ying and Zhang
+\cite[Theorem~3.8]{JYZ} expressed the total number of local level sets
+as a limit of finite counts outside an exceptional set. Here we
+construct fibers with a prescribed common number of finite and
+uncountable classes.
+
+\begin{theorem}\label{thm:rational}
+For each integer $m\ge1$ there are infinitely many rational heights of
+reduced denominator $3\cdot 2^h$ having exactly $m$ uncountable local
+level sets and exactly $m$ finite ones. In each construction below the
+number $N$ of isolated points also equals the number of pairwise
+disjoint, equally scaled copies of $L(2/3)$ making up the rest of
+the level set. The following choices are possible.
+\begin{enumerate}[label=\textup{(\roman*)}]
+\item One can take $h=18m-9$ and $N=4m-2$.
+\item For $m\ge2$ write $m-1=\sum_{i=0}^{\ell}\epsilon_i2^i$,
+where $\epsilon_\ell=1$ and $\epsilon_i\in\{0,1\}$. One can take
+\[
+       h=19+26\ell+2\sum_{i<\ell}\epsilon_i
+         \le 19+28\ell,\qquad
+       N=2+4\sum_{i=0}^{\ell}\epsilon_i3^i.
+\]
+\end{enumerate}
+In either construction $h$ can also be increased by any even
+nonnegative integer while retaining the same counts.
+\end{theorem}
+
+\begin{proof}
+The seed is
+\[
+ y_*=\frac{37}{96}=0.\w{01}\,\w{1000}\,
+                      \overline{\w{10}}\quad\text{in base two}.
+\]
+Lagarias and Maddock \cite[Table~1, p.~16 of the preprint]{LM}
+already list the point $11/96$ at this height. We need all the
+solutions. After the initial $\w{01}$ the state is $A$. The calculation
+following the table in Section~\ref{sec:intervals} gives three states
+after $\w{1000}$. The remaining tail is $2/3$. A boundary state
+$(d,d)$ with $d>0$ is impossible, since $T(t)\le1-t+1/3$ implies
+$F_d(t)\le d+1/3$. This leaves precisely
+\[
+         \w{0111}\longrightarrow(0,0),\qquad
+         \w{1000}\longrightarrow(4,0).
+\]
+The first makes a return at the last bit. The second makes none.
+For the repeated height pair $\w{10}$ the same rule gives all
+surviving transitions
+\[
+ (0,0)\xrightarrow{\w{01}}(0,0),\qquad
+ (4,0)\xrightarrow{\w{00}}(6,2),\qquad
+ (6,2)\xrightarrow{\w{01}}(6,2),
+\]
+where arrows carry horizontal bits. The only discarded boundary
+at the end of a pair is $(2,2)$ from $(0,0)$. Iteration gives actual
+solutions, since the residual values stay bounded and the error
+after $j$ pairs is bounded by a constant times $4^{-j}$.
+Consequently the seed has one representative with infinitely many
+returns and one with none. The same computation at $(0,0)$ shows
+that $L(2/3)$ consists of all independent choices of $\w{01}$ and
+$\w{10}$ in successive pairs.
+
+Insert a finite word $W$ after the initial $\w{01}$, writing
+\[
+               y_W=p_{\w{01}W}(13/24).
+\]
+Suppose $W$ sends $A$ to $P(z)A$ in \eqref{eq:words}. Each of the
+$P(1)$ terminal nonnegative prefixes gives one class of each kind,
+by the seed calculation. For a prefix with $j$ returns, its finite
+class has $2^{j+1}$ points, from the signs of the $j$ excursions and
+the final infinite segment. Its other continuation makes one more
+return at the end of $\w{0111}$. The $2^{j+1}$ choices of signs up to
+this last boundary give as many whole copies of $L(2/3)$, since the
+slope is then zero. Each copy has scale $2^{-(6+|W|)}$.
+No endpoint is shared since $y_W$ is non-dyadic. This gives a finite
+disjoint union of compact sets and individual points. The copies
+have no isolated points because one can change arbitrarily late
+pairs. Hence the number of isolated points and the number of copies
+both equal $2P(2)$.
+
+Writing $a=[\w{01}W]_2$ gives
+\[
+                    y_W=\frac{24a+13}{3\cdot 2^{5+|W|}}.
+\]
+The numerator is odd and congruent to $1$ modulo $3$. For (i) take
+$W=W_m$, so $|W|=18(m-1)+4$ and $P(z)=1+(m-1)z$.
+
+For (ii) start with $G$, then process the digits
+$\epsilon_{\ell-1},\ldots,\epsilon_0$ in this order. For digit zero
+append $FX$, and for digit one append $FG$. Finally append $V$.
+After $G$ the formal sum is $zA+B$. By \eqref{eq:words}, at digit
+$\epsilon$ the update is
+\[
+       vA+B\ \longmapsto\
+       \big((1+z)v+\epsilon z\big)A+B .
+\]
+Thus the final polynomial and length are
+\[
+ P(z)=1+z\sum_{i=0}^{\ell}\epsilon_i(1+z)^i,\qquad
+ |W|=10+26\ell+2\sum_{i<\ell}\epsilon_i+4.
+\]
+Evaluation at $1$ and $2$ gives (ii). In either construction, append
+any number of copies of $\w{11}$ to $W$. The first pair of $V$ shows
+that this fixes $A$ with one continuation and no return. Each additional
+pair increases the reduced denominator exponent by two.
+\end{proof}
+
+\begin{prop}\label{prop:cost}
+The least possible odd part of a reduced denominator with $u(y)>0$
+is $3$. If the denominator is $3\cdot2^h$ and $u(y)=m$ for an integer $m\ge2$, then
+$h$ is odd and $h\ge 1+2\log_2 m$. Thus within odd part $3$ the
+logarithmic order in Theorem~\ref{thm:rational}(ii) is optimal.
+\end{prop}
+\begin{proof}
+A return after $2j$ bits gives a balanced horizontal prefix $w$, a
+horizontal tail $t$, and the identity
+\[
+       4^j y=c(w)+T(t),\qquad c(w)=4^jT(0.w)\in\Z.
+\]
+This follows by iterating the one-bit identity before \eqref{eq:step}.
+If $y$ is dyadic, a sufficiently late return forces $T(t)$ to be an
+integer, hence zero. Then $t=0$ or $1$, precluding infinitely many
+returns. Theorem~\ref{thm:rational} realizes odd part $3$.
+
+We refine the balanced-prefix test of \cite[lines 1282--1294]{Odd}
+by counting nonnegative walks. Set $p=\lceil h/2\rceil$.
+Beyond the first $p$ base-four digits the height has constant digit
+$1$ or $2$, since the fractional part of $4^py$ is $1/3$ or $2/3$.
+At a nonnegative return the final horizontal pair is either $\w{01}$
+from slope zero or $\w{11}$ from slope two. The contributions of
+these pairs to $c(w)$ modulo $4$ are respectively $2$ and
+$8\equiv0$, by two applications of \eqref{eq:step}.
+Since $0\le T(t)<1$, this residue is the $j$th base-four digit of $y$.
+
+Infinitely many returns therefore require the constant digit $2$.
+From any return beyond $p$ pairs one can remove a final $\w{01}$
+and obtain the preceding return, continuing back to $p$ pairs.
+Taking arbitrarily late returns proves that each representative has
+a balanced prefix of length $2p$ followed by $(\w{01})^\infty$.
+If $p=0$, this gives at most one representative. For $p>0$ the
+integer $c(w)$ at length $2p$ is even. Hence
+$y=(3c(w)+2)/(3\cdot4^p)$ has $h<2p$, forcing $h=2p-1$.
+
+For a fixed $y$ the return positions among the first $p-1$ pairs
+determine this prefix uniquely. To see this, split at the prescribed
+returns. The integer code of each complete excursion is determined
+by the corresponding base-four digits of $y$, since at every return
+the slope resets to zero and the remaining height is less than one.
+Two nonnegative excursions of the same length with the same code
+must coincide. Indeed, evaluate them with tails zero. Starting from
+any positive slope $d$ on either excursion, its remaining value of
+$F_d$ is at most $d$. This follows by backward induction from value
+zero at the final return, using
+$(d+1)/2\le d$ and $(d+1+d-1)/2=d$ for the two possible steps.
+At a first different bit, the common slope $d$ is positive. The
+choice zero thus gives remaining value at most $(d+1)/2$, while the
+choice one gives strictly more. In the latter case at least one
+further one is necessary before the common end, since the two paths
+cannot first differ at their last step. The strictly positive tail
+then gives the strict inequality. This contradiction proves uniqueness.
+
+There are at most $2^{p-1}$ choices of return positions. Consequently
+$m\le2^{p-1}=2^{(h-1)/2}$, as claimed.
+\end{proof}
+
+\begingroup
+\small
+\begin{thebibliography}{99}
+\bibitem{A}
+P.~C. Allaart,
+\paperdoi{10.1007/s00605-014-0638-y}{Correction and strengthening of
+``How large are the level sets of the Takagi function?''}
+\emph{Monatsh. Math.} \textbf{175} (2014), 313--318.
+\arx{1306.0167v2}. Numbering follows the preprint.
+
+\bibitem{AC}
+A. Andretta and R. Camerlo,
+\paperdoi{10.1007/s40879-018-0238-9}{Analytic sets of reals and the
+density function in the Cantor space},
+\emph{Eur. J. Math.} \textbf{5} (2019), 49--80.
+\arx{1705.02285v2}.
+
+\bibitem{Cam}
+R. Camerlo,
+\paperdoi{10.4064/fm224-1-1}{Complete sequences of coanalytic sets},
+\emph{Fund. Math.} \textbf{224} (2014), 1--16.
+
+\bibitem{Kec}
+A.~S. Kechris,
+\paperdoi{10.1007/978-1-4612-4190-4}{\emph{Classical Descriptive Set
+Theory}}, Graduate Texts in Mathematics \textbf{156}, Springer, 1995.
+
+\bibitem{LM}
+J.~C. Lagarias and Z. Maddock,
+\paperdoi{10.1007/s00605-012-0399-4}{Level sets of the Takagi function:
+local level sets},
+\emph{Monatsh. Math.} \textbf{166} (2012), 201--238.
+\arx{1009.0855v7}.
+
+\bibitem{SR}
+J. Saint Raymond,
+\paperdoi{10.4064/fm194-3-4}{Complete pairs of coanalytic sets},
+\emph{Fund. Math.} \textbf{194} (2007), 267--281.
+
+\bibitem{Tree}
+\href{https://github.com/jackelinemontalvo221-cyber/takagi-level-sets/blob/e1c1fa0fd928b6c18076c4c516d84d15fb99b3f5/output/pdf/Takagi-non-Borel-v2/Takagi-level-sets.pdf}{\emph{The descriptive complexity of Takagi level sets}},
+companion research draft~2, 13 December 2026, revision \texttt{e1c1fa0}.
+
+\bibitem{Loc}
+\href{https://github.com/jackelinemontalvo221-cyber/takagi-level-sets/blob/b2efffe56d9d61d55e95d3390cdc8e96f1ed88d1/\%E8\%AE\%A1\%E7\%AE\%97/\%E9\%AB\%98\%E5\%BA\%A6\%E9\%9B\%86\%E5\%90\%88\%E5\%B1\%80\%E9\%83\%A8\%E5\%8C\%96.md}{\emph{Countably infinite level sets with finitely many accumulation
+points in every open interval of heights}},
+project note in Chinese, 13 December 2026, revision \texttt{b2efffe}.
+Line references refer to the Markdown source.
+
+\bibitem{Dist}
+P.~C. Allaart,
+\href{https://arxiv.org/abs/1107.0712v2}{On the distribution of the
+cardinalities of level sets of the Takagi function},
+\emph{J. Math. Anal. Appl.} \textbf{388} (2012), 1117--1129.
+\arx{1107.0712v2}.
+
+\bibitem{JYZ}
+L. Jiang, T.-T. Ying and Y.-Y. Zhang,
+\href{https://arxiv.org/abs/2610.08572v1}{Local level sets of the
+Takagi--van der Waerden function}, preprint, 2026.
+\arx{2610.08572v1}.
+
+\bibitem{Odd}
+\href{https://github.com/jackelinemontalvo221-cyber/takagi-level-sets/blob/e1c1fa0fd928b6c18076c4c516d84d15fb99b3f5/progress.md}{\emph{Takagi level sets, project research log}},
+section on denominators with odd part three, in Chinese,
+13 December 2026, revision \texttt{e1c1fa0}.
+Line references refer to the Markdown source.
+\end{thebibliography}
+\endgroup
+\end{document}
